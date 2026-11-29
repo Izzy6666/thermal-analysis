@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -1099,7 +1099,7 @@
       "authors": [
         "N. Makhaldiani",
         "Marine Donadze",
-        "G. Tatishvili",
+        "G. T. Tatishvili",
         "N. Gergauli",
         "L. Targamadze",
         "G. Maghradze",
@@ -1126,7 +1126,7 @@
       "authors": [
         "Jamoliddin Kushokov",
         "A.A. Mamataliyev",
-        "Shafaat S. Namazov",
+        "Shafaat Sattarovich Namazov",
         "S.A. Buriyev",
         "I. A. Bozorov",
         "G.B. Bekjanova"
@@ -1802,7 +1802,7 @@
       "title": "Chromophore expansion controls photochemistry and energy storage in coordination crystals",
       "authors": [
         "Jeffrey Feng",
-        "Victoria Pham-Tran",
+        "Victoria N. P. Pham-Tran",
         "Brianna N. Mandarino",
         "Kayley R. Owens",
         "Oscar R. Protić",
