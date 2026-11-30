@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -1620,8 +1620,8 @@
       "journal": "International Journal of Engineering",
       "doi": "https://doi.org/10.5829/ije.2027.40.06c.08",
       "url": "https://doi.org/10.5829/ije.2027.40.06c.08",
-      "abstract": "Because of its many industrial uses, inquiry of natural convective heat transfer in enclosures has long garnered significant intreset. By computationally analyzing the combined impact of heated ocillated cylinder inside a trapezoidal cavity and the non-Newtonian rheology of a Cu-Al2O3 hybrid nanofluid on NCHT, the current work sets itself apart from earlier studies. The effects of the Rayleigh number 103≤Ra≤106, the oscillation amplitude of the heated cylinder 0.05h≤A≤0.3h , and the power-law index 0.7≤n≤1.3 on the average Nusselt number, Nuavg are examined using a finite-element numerical scheme.The outcomes indicate that increasing the oscillation amplitude from 0.05h to 0.3h, under conditions of Ra=105 and n=0.7, enhances the time-averaged mean Nusselt number by 28%. Moreover, the improvement in the time-averaged Nusselt number resulting from increasing the Rayleigh number from 103 to 106 is 25% greater at n=0.7 compared to the case with n=1.3.",
-      "summary": "Because of its many industrial uses, inquiry of natural convective heat transfer in enclosures has long garnered significant intreset. The effects of the Rayleigh number 103≤Ra≤106, the oscillation amplitude of the heated cylinder 0.05h≤A≤0.3h , and the power-law index 0.7≤n≤1.3 on the average Nusselt number, Nuavg are examined using a finite-element numerical scheme.The outcomes indicate that increasing the oscillation amplitude from 0.05h to 0.3h, under conditions of Ra=105 and n=0.7, enhances the time-averaged mean Nusselt number by 28%. Moreover, the improvement in the time-averaged Nusselt number resulting from increasing the Rayleigh number from 103 to 106 is 25% greater at n=0.7 compared to the case with n=1.3.",
+      "abstract": "Because of its many industrial uses, inquiry of natural convective heat transfer in enclosures has long garnered significant intreset. By computationally analyzing the combined impact of heated ocillated cylinder inside a trapezoidal cavity and the non-Newtonian rheology of a Cu-Al2O3 hybrid nanofluid on NCHT, the current work sets itself apart from earlier studies. The effects of the Rayleigh number 103≤Ra≤106, the oscillation amplitude of the heated cylinder 0.05h≤A≤0.3h , and the power-law index 0.7≤n≤1.3 on the average Nusselt number, Nuavg are examined using a finite-element numerical scheme. The outcomes indicate that increasing the oscillation amplitude from 0.05h to 0.3h, under conditions of Ra=105 and n=0.7, enhances the time-averaged mean Nusselt number by 28%. Moreover, the improvement in the time-averaged Nusselt number resulting from increasing the Rayleigh number from 103 to 106 is 25% greater at n=0.7 compared to the case with n=1.3.",
+      "summary": "Because of its many industrial uses, inquiry of natural convective heat transfer in enclosures has long garnered significant intreset. The outcomes indicate that increasing the oscillation amplitude from 0.05h to 0.3h, under conditions of Ra=105 and n=0.7, enhances the time-averaged mean Nusselt number by 28%. Moreover, the improvement in the time-averaged Nusselt number resulting from increasing the Rayleigh number from 103 to 106 is 25% greater at n=0.7 compared to the case with n=1.3.",
       "techniques": [
         "热分析"
       ],
@@ -1891,6 +1891,29 @@
         "新能源与储能"
       ],
       "application_hint": "可关注材料筛选、热安全评价、相变储能或电池失效分析。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7166187862",
+      "title": "Effectiveness of nonpharmacological interventions according to dementia severity: a systematic review",
+      "authors": [
+        "Eun Kyu Ji",
+        "Ha Yeong Jung",
+        "Kwon JaeSung"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Dementia & Neuropsychologia",
+      "doi": "https://doi.org/10.1590/1980-5764-dn-2026-0546",
+      "url": "https://doi.org/10.1590/1980-5764-dn-2026-0546",
+      "abstract": "Despite the importance of nonpharmacological interventions in dementia care, systematic evidence regarding their effectiveness across different severity levels remains insufficient. Establishing stage-specific clinical evidence is essential for optimizing therapeutic outcomes and guiding clinical practice. This systematic review aimed to classify nonpharmacological interventions applied to individuals with dementia based on their therapeutic approach and to analyze their effectiveness according to disease severity, thereby providing clinical evidence for practice. A comprehensive literature search was conducted across nine databases for studies published up to August 2024. Ten randomized controlled trials with a Physiotherapy Evidence Database (PEDro) score ≥8 were included. The interventions were categorized into five approaches: cognitive; physical; multimodal; emotional and behavioral; and stimulus. Each study was analyzed in terms of dementia severity, intervention content, assessment tools, and outcomes. The cognitive approach effectively improved cognitive function and quality of life in individuals with mild to moderate dementia. Physical and multimodal interventions were broadly applicable across all severity levels, demonstrating positive effects on physical function and emotional stability. Emotional and behavioral interventions alleviated behavioral and psychological symptoms in patients with moderate-to-severe dementia. The stimulation approach was excluded because it did not meet the predefined inclusion threshold (PEDro score ≥8). These findings suggest that the potential effectiveness of nonpharmacological interventions may vary by dementia severity. Tailoring approaches to functional levels appears essential to optimize outcomes. This review highlights the relationship between intervention type and dementia severity, providing a foundation for evidence-based practice in clinical settings.",
+      "summary": "Despite the importance of nonpharmacological interventions in dementia care, systematic evidence regarding their effectiveness across different severity levels remains insufficient. These findings suggest that the potential effectiveness of nonpharmacological interventions may vary by dementia severity. This review highlights the relationship between intervention type and dementia severity, providing a foundation for evidence-based practice in clinical settings.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "其他潜在应用"
+      ],
+      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -7688,28 +7711,6 @@
         "其他潜在应用"
       ],
       "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7168235106",
-      "title": "Analysis of heat transfer due to steady MHD flow in a porous channel with Navier slip and convective boundary",
-      "authors": [
-        "Taiwo S. Yusuf",
-        "Vampah T. Peter"
-      ],
-      "publication_date": "2026-11-12",
-      "journal": "Multiscale and Multidisciplinary Modeling Experiments and Design",
-      "doi": "https://doi.org/10.1007/s41939-026-01280-0",
-      "url": "https://doi.org/10.1007/s41939-026-01280-0",
-      "abstract": "Abstract This paper investigates the flow and heat transfer characteristics of a magnetohydrodynamic fluid flow in a porous channel. Model equations are derived from the Navier-Stokes equation and the energy equation. The energy equation in this study incorporates viscous dissipation, internal heat generation/absorption, and Joule heating. By applying suitable transformations, the conservative momentum and energy equation are transformed into non-linear ordinary differential equations (ODEs). A closed form solution to the model equations was obtained. By taking into account characteristics like Biot number, Reynolds number, Brinkman number, Magnetic parameter, and others, the investigation on the normalized shear stress at the walls, temperature profiles were possible with aid of Tables and graphical presentations. For practical and engineering purposes, local Nusselt number, skin friction and mass flow rate of the physical constraints was tabulated. This gives important insights about the systems behavior under various settings. The graphical results indicate that the velocity profile exhibits a decrease as the magnetic parameter, Reynolds number and upper wall slip increase. Temperature decreases as Peclet number and slip parameters increase. Heat source/sink and Joule heating were observed to significantly influence the temperature field while the Biot number acts as a modifier in the temperature field as it dictates points of reversals near the convective wall.",
-      "summary": "Abstract This paper investigates the flow and heat transfer characteristics of a magnetohydrodynamic fluid flow in a porous channel. For practical and engineering purposes, local Nusselt number, skin friction and mass flow rate of the physical constraints was tabulated. The graphical results indicate that the velocity profile exhibits a decrease as the magnetic parameter, Reynolds number and upper wall slip increase.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "电子与封装"
-      ],
-      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
