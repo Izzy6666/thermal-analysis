@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -93,6 +93,34 @@
         "热安全与失效分析"
       ],
       "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注分解起始、反应顺序、放热风险与寿命预测。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7240534702",
+      "title": "Comparing immunohistochemistry, in situ hybridization, and in situ reverse transcription PCR for porcine reproductive and respiratory syndrome virus detection",
+      "authors": [
+        "Dinko Novosel",
+        "Andreja Jungić",
+        "Charlotte Kristine Hjulsager",
+        "Rodolfo Ocadiz‐Delgado",
+        "Elízabeth Álvarez-Ríos",
+        "Patricio Gariglio",
+        "Lars Erik Larsen"
+      ],
+      "publication_date": "2027-01-15",
+      "journal": "Croatian veterinary journal",
+      "doi": "https://doi.org/10.46419/cvj.58.1.10",
+      "url": "https://doi.org/10.46419/cvj.58.1.10",
+      "abstract": "Porcine reproductive and respiratory syndrome remains a significant challenge in swine health despite extensive research efforts. Traditional diagnostic methods, such as immunohistochemistry and in situ hybridization, are often limited in sensitivity due to the high genetic diversity of the virus. This study evaluates in situ reverse transcription PCR (IS-RT-PCR) as a more sensitive alternative for detecting low viral loads in formalin-fixed paraffin-embedded tissues. Through a comparative analysis of immunohistochemistry, in situ hybridization, and IS-RT-PCR, we determined that while immunohistochemistry offers rapid results at a lower cost, it failed to differentiate between viral genotypes. In situ hybridization provides slightly improved sensitivity compared to immunohistochemistry but is similarly hampered by the virus's genetic variability. In contrast, IS-RT-PCR demonstrated superior sensitivity and specificity, successfully detecting viral RNA even in samples that tested negative by the two traditional methods. These findings suggest that IS-RT-PCR is a valuable diagnostic tool for the precise detection and localisation of this syndrome in tissue samples, particularly in cases with low viral burden or ambiguous results from standard methods.",
+      "summary": "Porcine reproductive and respiratory syndrome remains a significant challenge in swine health despite extensive research efforts. In contrast, IS-RT-PCR demonstrated superior sensitivity and specificity, successfully detecting viral RNA even in samples that tested negative by the two traditional methods. These findings suggest that IS-RT-PCR is a valuable diagnostic tool for the precise detection and localisation of this syndrome in tissue samples, particularly in cases with low viral burden or ambiguous results from standard methods.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "电子与封装",
+        "医药与生物材料"
+      ],
+      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注晶型、相容性、变性、冻干或材料稳定性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -884,7 +912,7 @@
         "Gregory Hope Soegiantoro",
         "Ruri Agung Wahyuono",
         "Saidah Altway",
-        "A. S. Ahmad Fauzi"
+        "Aynul Sakinah Ahmad Fauzi"
       ],
       "publication_date": "2027-01-01",
       "journal": "International Journal of Engineering",
@@ -1806,7 +1834,7 @@
         "Brianna N. Mandarino",
         "Kayley R. Owens",
         "Oscar R. Protić",
-        "William Robert Elliott",
+        "William R. Elliott",
         "Peter J. Pallister",
         "Katherine M. Marczenko"
       ],
@@ -1914,6 +1942,30 @@
         "其他潜在应用"
       ],
       "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7221541451",
+      "title": "Toward bio-circular, fully organic batteries from non-toxic and bio-derived materials",
+      "authors": [
+        "Veronica F. Michel",
+        "Tina Curtins",
+        "Oliver von Grünigen",
+        "Markus Niederberger"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "RSC Sustainability",
+      "doi": "https://doi.org/10.1039/d6su00449k",
+      "url": "https://doi.org/10.1039/d6su00449k",
+      "abstract": "The development of biodegradable energy storage systems is essential for enabling the deployment of environmental monitoring devices that can degrade after stable operation.",
+      "summary": "The development of biodegradable energy storage systems is essential for enabling the deployment of environmental monitoring devices that can degrade after stable operation.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "循环利用与可持续材料"
+      ],
+      "application_hint": "可关注回收料鉴别、组成定量、热解路线和批次稳定性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -7650,62 +7702,6 @@
       "summary": "This work aims to establish a direct, climate-relevant comparison between MOF-801 and Al-fumarate, for AWH applications. MOF-801 demonstrated higher water uptake at moderate humidity (0.247 g H 2 O g − 1 at 40% RH and 20°C), while Al-fumarate showed enhanced performance under more humid conditions (0.278 g H 2 O g − 1 at 80% RH and 25°C). Both materials were further evaluated in four-month field tests in contrasting humid (Rasht) and arid (Isfahan) climates to assess cycling stability.",
       "techniques": [
         "TGA"
-      ],
-      "categories": [
-        "其他潜在应用"
-      ],
-      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7166689290",
-      "title": "Plasticize Me Sweetly: Sugar-Based Plasticizers for Poly(lactic acid)",
-      "authors": [
-        "Andrea Pasquale",
-        "Martina Galatini",
-        "Giacomo Damonte",
-        "Anamaria Todea",
-        "Laura Cipolla",
-        "Dario Cavallo",
-        "Alessandro Pellis"
-      ],
-      "publication_date": "2026-11-12",
-      "journal": "ACS Sustainable Chemistry & Engineering",
-      "doi": "https://doi.org/10.1021/acssuschemeng.6c08407",
-      "url": "https://doi.org/10.1021/acssuschemeng.6c08407",
-      "abstract": "Abstract Carbohydrates are among the most abundant biopolymers in the world and offer a promising source for the synthesis of value-added chemicals. Galactaric acid is an attractive biobased building block that has not yet been fully exploited. Currently, regulatory, sustainability, safety-by-design, and performance requirements for polymer additives are becoming increasingly strict. As a result, innovation in this field must be accelerated to develop new materials with enhanced properties. With this objective, new sugar-based plasticizers based on galactaric acid have been synthesized. Poly(lactic acid) (PLA) was selected as a brittle, biobased polymer, to evaluate the ability of these additives to improve its mechanical properties. The best additive led to an increase of the elongation at break up to 260% when compared to the starting PLA. Experimental results have been supported by computational studies and show how small modifications in the molecular structure can influence both the synthesis and the performance of these additives.",
-      "summary": "Abstract Carbohydrates are among the most abundant biopolymers in the world and offer a promising source for the synthesis of value-added chemicals. As a result, innovation in this field must be accelerated to develop new materials with enhanced properties. Experimental results have been supported by computational studies and show how small modifications in the molecular structure can influence both the synthesis and the performance of these additives.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "高分子与复合材料",
-        "热安全与失效分析"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注分解起始、反应顺序、放热风险与寿命预测。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7166719510",
-      "title": "In silico evaluation of multilocus DNA barcodes for Aspergillus species identification",
-      "authors": [
-        "Oktay Rodoplu",
-        "Ayşen İkkan",
-        "Büşra Çalışır",
-        "Seçil Ak Aksoy",
-        "İmran Sağlık",
-        "Esra Kazak",
-        "Ezgi Demirdöğen",
-        "Beyza Ener"
-      ],
-      "publication_date": "2026-11-12",
-      "journal": "Frontiers in Bioinformatics",
-      "doi": "https://doi.org/10.3389/fbinf.2026.1980733",
-      "url": "https://doi.org/10.3389/fbinf.2026.1980733",
-      "abstract": "Accurate species-level identification of Aspergillus is clinically important because closely related species may differ in virulence and antifungal susceptibility. However, quantitative comparisons of commonly used DNA barcode loci remain limited. This study compared the discriminatory capacities of the internal transcribed spacer (ITS), β-tubulin ( benA ), and calmodulin ( CaM ) loci across selected Aspergillus reference genome assemblies using an in silico multilocus approach. Whole-genome sequences representing 180 Aspergillus species were retrieved from the NCBI RefSeq and GenBank databases. Barcode regions were extracted in silico using published primer pairs, and 57 species meeting the inclusion criteria for all three primary loci were evaluated for sequence variation and candidate-species reduction patterns. Principal coordinate analysis was used to visualize genetic relationships, while cyp51A was examined as an illustrative supplementary analysis for the selected Aspergillus flavus/A. austwickii reference-sequence pair, which remained indistinguishable across the three primary loci. PCoA revealed clustering associated with Aspergillus section classification, with the first two coordinates accounting for 20.4% and 18.2% of the variation represented by positive eigenvalues. PERMANOVA of the combined multilocus distance matrix showed that section membership accounted for 82.7% of the variation (R 2 = 0.827, pseudo-F = 17.475, P < 0.001). Reference-based candidate-species analysis using a ≥99% operational sequence identity threshold demonstrated differences in discriminatory performance among loci, while sensitivity analyses at ≥99.5%, ≥99.8%, and 100% showed that resolution was partly threshold-dependent. ITS showed the lowest discriminatory capacity. At ≥99%, benA and CaM each resolved 43 of 57 species to a single candidate, although benA yielded a smaller mean candidate-set size. The combined use of benA and CaM provided the strongest resolution, resolving 47 of 57 species to a single candidate, while performance at more stringent thresholds was marker-dependent. An illustrative cyp51A analysis revealed additional nucleotide differences between the selected A. flavus/A. austwickii reference sequences. Overall, discriminatory performance depended on the locus, targeted region, primer pair, reference database composition, and analytical approach, suggesting that in silico assessment may help prioritize informative barcode regions for subsequent sequence-based studies.",
-      "summary": "Barcode regions were extracted in silico using published primer pairs, and 57 species meeting the inclusion criteria for all three primary loci were evaluated for sequence variation and candidate-species reduction patterns. Reference-based candidate-species analysis using a ≥99% operational sequence identity threshold demonstrated differences in discriminatory performance among loci, while sensitivity analyses at ≥99.5%, ≥99.8%, and 100% showed that resolution was partly threshold-dependent. Overall, discriminatory performance depended on the locus, targeted region, primer pair, reference database composition, and analytical approach, suggesting that in silico assessment may help prioritize informative barcode regions for subsequent sequence-based studies.",
-      "techniques": [
-        "热分析"
       ],
       "categories": [
         "其他潜在应用"
