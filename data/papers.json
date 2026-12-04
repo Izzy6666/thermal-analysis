@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-04",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -1966,6 +1966,62 @@
         "循环利用与可持续材料"
       ],
       "application_hint": "可关注回收料鉴别、组成定量、热解路线和批次稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7124146264",
+      "title": "Spatiotemporal variability in wastewater-derived carbapenem-resistance genes from diverse municipal sources in the Laurentian great lakes catchment",
+      "authors": [
+        "Ethan Harrop",
+        "Qiudi Geng",
+        "Ryland Corchis-Scott",
+        "Mackenzie Beach",
+        "Owen Corchis-Scott",
+        "John W. Norton",
+        "Andrea Elisabeth Busch",
+        "Shannon Belleau"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Environmental Science Advances",
+      "doi": "https://doi.org/10.1039/d6va00140h",
+      "url": "https://doi.org/10.1039/d6va00140h",
+      "abstract": "Wastewater gene loads of five carbapenemase genes were measured at five sites from June 2023–June 2024. Gene loads showed more variation between sites than seasons and the effects of environmental factors were examined.",
+      "summary": "Wastewater gene loads of five carbapenemase genes were measured at five sites from June 2023–June 2024. Gene loads showed more variation between sites than seasons and the effects of environmental factors were examined.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "循环利用与可持续材料"
+      ],
+      "application_hint": "可关注回收料鉴别、组成定量、热解路线和批次稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7224087541",
+      "title": "Photochemical activity of functionalized benzophenones immobilized on mesoporous silica",
+      "authors": [
+        "Dominique Mouysset",
+        "Lilian Redoute",
+        "Ami Takada",
+        "Kiyoshi Miyata",
+        "Ken Onda",
+        "Emily Bloch",
+        "Jean‐Simon Suppo",
+        "Eric Besson"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Materials Chemistry Frontiers",
+      "doi": "https://doi.org/10.1039/d6qm00657d",
+      "url": "https://doi.org/10.1039/d6qm00657d",
+      "abstract": "This work explores the modulation of the photophysical properties of benzophenone through silica confinement, resulting in enhanced photocatalytic performance and up to a two-fold increase in α-cyanation yield compared to the homogeneous analog.",
+      "summary": "This work explores the modulation of the photophysical properties of benzophenone through silica confinement, resulting in enhanced photocatalytic performance and up to a two-fold increase in α-cyanation yield compared to the homogeneous analog.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "电子与封装"
+      ],
+      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -7658,55 +7714,6 @@
         "电子与封装"
       ],
       "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7164022238",
-      "title": "Controlled Component Segregation in Vapor-Deposited Organic Semiconductor Glass Mixtures",
-      "authors": [
-        "Shinian Cheng",
-        "Yejung Lee",
-        "Lian Yu",
-        "M. D. Ediger",
-        "Dean M. DeLongchamp",
-        "Camille E. Bishop"
-      ],
-      "publication_date": "2026-11-12",
-      "journal": "Chemistry of Materials",
-      "doi": "https://doi.org/10.1021/acs.chemmater.6c02280",
-      "url": "https://doi.org/10.1021/acs.chemmater.6c02280",
-      "abstract": "Abstract Multicomponent vapor-deposited organic glasses are essential in organic electronic applications, but achieving controlled component segregation at the nano/mesoscale remains a challenge, hindering the rational development of high-performance devices. In this study, we investigate binary organic semiconductor mixtures of TPD (N,N′-Bis(3-methylphenyl)-N,N′-diphenylbenzidine) and TCTA (Tris(4-carbazoyl-9-ylphenyl)amine). Despite being miscible in the bulk liquid state, the co-deposited glassy films of these two organic semiconductors exhibit a range of segregation behaviors, from homogeneous to clearly phase-separated structures. We employed differential scanning calorimetry and resonant soft X-ray scattering (RSoXS) to study the component segregation behavior and used the National Institute of Standards and Technology RSoXS Simulation Suite, paired with Atomic Force Microscopy, to interpret the energy-dependent RSoXS spectra. Our results indicate that component segregation in co-deposited TPD/TCTA films is due to a kinetically-arrested nucleation-and-growth mechanism, in contrast to the segregation mechanism of a previously reported TPD/DO37 (disperse orange 37) mixture which is strongly immiscible in bulk. This work provides a demonstration of tunable molecular aggregation in organic semiconductor glasses, enabling access to a continuum of morphologies from homogeneously mixed to segregated phases.",
-      "summary": "Abstract Multicomponent vapor-deposited organic glasses are essential in organic electronic applications, but achieving controlled component segregation at the nano/mesoscale remains a challenge, hindering the rational development of high-performance devices. In this study, we investigate binary organic semiconductor mixtures of TPD (N,N′-Bis(3-methylphenyl)-N,N′-diphenylbenzidine) and TCTA (Tris(4-carbazoyl-9-ylphenyl)amine). Our results indicate that component segregation in co-deposited TPD/TCTA films is due to a kinetically-arrested nucleation-and-growth mechanism, in contrast to the segregation mechanism of a previously reported TPD/DO37 (disperse orange 37) mixture which is strongly immiscible in bulk.",
-      "techniques": [
-        "DSC"
-      ],
-      "categories": [
-        "电子与封装"
-      ],
-      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7165672191",
-      "title": "Energy-efficient atmospheric water harvesting using MOF-801 and microwave-synthesized Al-fumarate: linking micro–mesoporous structure to sorption and regeneration behavior",
-      "authors": [
-        "Ayda Naghavi",
-        "Fereshteh Raouf",
-        "Reza Ghasemzadeh"
-      ],
-      "publication_date": "2026-11-12",
-      "journal": "Environmental Science and Pollution Research",
-      "doi": "https://doi.org/10.1007/s11356-026-38348-w",
-      "url": "https://doi.org/10.1007/s11356-026-38348-w",
-      "abstract": "Abstract Atmospheric water harvesting (AWH) has emerged as a promising route to mitigate freshwater scarcity in arid and semi-arid regions. Existing studies typically evaluate individual metal–organic frameworks (MOFs) under limited conditions, leaving a gap in comparative assessments that link pore architecture to sorption behavior. This work aims to establish a direct, climate-relevant comparison between MOF-801 and Al-fumarate, for AWH applications. The sorbents were synthesized and characterized using XRD, FTIR, BET, SEM, and TGA to elucidate their structural and textural properties. Water vapor adsorption–desorption performance was quantified under controlled relative humidity and temperature, supported by thermodynamic analysis of the isosteric heat of adsorption. MOF-801 demonstrated higher water uptake at moderate humidity (0.247 g H 2 O g − 1 at 40% RH and 20°C), while Al-fumarate showed enhanced performance under more humid conditions (0.278 g H 2 O g − 1 at 80% RH and 25°C). Both sorbents were regenerated at ~ 80°C, corresponding to an energy requirement of 1.2–1.5 MJ L − 1 . Thermodynamic analysis indicated a higher initial isosteric heat of adsorption (Q st ) for MOF-801, consistent with stronger water-framework interactions in drier atmospheres, whereas Al-fumarate exhibited a flatter Q st profile favorable for humid conditions. Both materials were further evaluated in four-month field tests in contrasting humid (Rasht) and arid (Isfahan) climates to assess cycling stability. The results providing practical guidelines for selecting energy-efficient MOFs tailored to specific climatic conditions",
-      "summary": "This work aims to establish a direct, climate-relevant comparison between MOF-801 and Al-fumarate, for AWH applications. MOF-801 demonstrated higher water uptake at moderate humidity (0.247 g H 2 O g − 1 at 40% RH and 20°C), while Al-fumarate showed enhanced performance under more humid conditions (0.278 g H 2 O g − 1 at 80% RH and 25°C). Both materials were further evaluated in four-month field tests in contrasting humid (Rasht) and arid (Isfahan) climates to assess cycling stability.",
-      "techniques": [
-        "TGA"
-      ],
-      "categories": [
-        "其他潜在应用"
-      ],
-      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
