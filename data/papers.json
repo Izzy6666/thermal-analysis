@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -2022,6 +2022,34 @@
         "电子与封装"
       ],
       "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7204497334",
+      "title": "Overview of the consumer products, lights, environmental air cleaning in normal conditions (CLEAN) home indoor field study",
+      "authors": [
+        "Marina E. Vance",
+        "Kelvin H. Bates",
+        "Sean Benjamin",
+        "Darrah Boyle",
+        "Evan R. Coffey",
+        "Douglas A. Day",
+        "Joost de Gouw",
+        "Anne V. Handschy"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Environmental Science Atmospheres",
+      "doi": "https://doi.org/10.1039/d6ea00156d",
+      "url": "https://doi.org/10.1039/d6ea00156d",
+      "abstract": "The Consumer products, Lights, Environmental Air cleaning in Normal conditions (CLEAN) study was an experimental field campaign in a residence in Boulder, Colorado USA focused on indoor air quality and chemistry.",
+      "summary": "The Consumer products, Lights, Environmental Air cleaning in Normal conditions (CLEAN) study was an experimental field campaign in a residence in Boulder, Colorado USA focused on indoor air quality and chemistry.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "其他潜在应用"
+      ],
+      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -7686,34 +7714,6 @@
         "其他潜在应用"
       ],
       "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7148678813",
-      "title": "Toward chemically accurate quantum simulations on quantum hardware: A quantum-HPC hybrid approach",
-      "authors": [
-        "Anurag K. S. V.",
-        "Ashish Patra",
-        "Manas Mukherjee",
-        "Alok Shukla",
-        "Sai Shankar P.",
-        "Ruchika Bhat",
-        "Radhika T. S. L.",
-        "Jaiganesh G"
-      ],
-      "publication_date": "2026-11-12",
-      "journal": "The Journal of Chemical Physics",
-      "doi": "https://doi.org/10.1063/5.0354467",
-      "url": "https://doi.org/10.1063/5.0354467",
-      "abstract": "We report one of the most comprehensive experimental demonstrations to date of quantum-computing-based molecular simulation on IQM's Sirius 24-qubit superconducting quantum processor, using up to 16 operational qubits. We employ Sample-based Quantum Diagonalization (SQD) with the Local Unitary Cluster Jastrow (LUCJ) Ansatz to compute ground-state energies of benchmark molecular systems, including H2, LiH, BeH2, H2O, and NH3. We further introduce the linear-CNOT unitary coupled-cluster singles and doubles Ansatz within the SQD framework, reducing the classical pre-computation overhead at the cost of increased quantum circuit depth and demonstrate its effectiveness by accurately recovering the ground-state energies of H2, LiH, and BeH2. A comparative analysis of the two Ansätze is presented, highlighting their respective merits, demerits, and practical use cases in near-term quantum simulations. In addition, we perform one-dimensional potential energy surface (1D-PES) scans for H2 and HeH+ using STO-3G and 6-31G basis sets and for LiH and BeH2 using STO-3G. We also report the first experimental generation of a full two-dimensional potential energy surface (2D-PES) map, consisting of a 32 × 32 grid in bond length and bond angle, for the water molecule in the STO-3G basis on IQM quantum hardware. Beyond small-molecule benchmarks, we integrate Density Matrix Embedding Theory (DMET) with SQD(LUCJ) to obtain chemically accurate 4-electron-in-4-orbital active-space energies for eight ligand-like molecules, as well as for the pharmacologically relevant amantadine molecular system, representing the first of such experimental demonstrations. Across all studies, the majority of quantum-computed energies agree with reference full configuration interaction results and with DMET-complete active space CI energies for embedded systems, to within chemical accuracy for the chosen basis sets. These results demonstrate the robustness of quantum sampling-based classical diagonalization approaches while highlighting the promise of hybrid embedding strategies combined with near-term Ansätze for advancing quantum chemistry toward classically intractable molecular systems and establishing their practicality on current quantum hardware.",
-      "summary": "We report one of the most comprehensive experimental demonstrations to date of quantum-computing-based molecular simulation on IQM's Sirius 24-qubit superconducting quantum processor, using up to 16 operational qubits. Across all studies, the majority of quantum-computed energies agree with reference full configuration interaction results and with DMET-complete active space CI energies for embedded systems, to within chemical accuracy for the chosen basis sets. These results demonstrate the robustness of quantum sampling-based classical diagonalization approaches while highlighting the promise of hybrid embedding strategies combined with near-term Ansätze for advancing quantum chemistry toward classically intractable molecular systems and establishing their practicality on current quantum hardware.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "电子与封装"
-      ],
-      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
