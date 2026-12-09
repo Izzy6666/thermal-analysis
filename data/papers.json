@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -2043,6 +2043,106 @@
       "url": "https://doi.org/10.1039/d6ea00156d",
       "abstract": "The Consumer products, Lights, Environmental Air cleaning in Normal conditions (CLEAN) study was an experimental field campaign in a residence in Boulder, Colorado USA focused on indoor air quality and chemistry.",
       "summary": "The Consumer products, Lights, Environmental Air cleaning in Normal conditions (CLEAN) study was an experimental field campaign in a residence in Boulder, Colorado USA focused on indoor air quality and chemistry.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "其他潜在应用"
+      ],
+      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7154411375",
+      "title": "Nature-inspired hyperuniform nanohole patterning for robust broadband absorption enhancement in perovskite solar cells",
+      "authors": [
+        "Arpan Sur",
+        "K. Nath",
+        "Ahmed Zubair"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Nanoscale Advances",
+      "doi": "https://doi.org/10.1039/d6na00570e",
+      "url": "https://doi.org/10.1039/d6na00570e",
+      "abstract": "Nature-inspired hyperuniform disorder offers a promising route to broadband light trapping in ultrathin perovskite solar cells by avoiding narrowband, illumination-sensitive responses commonly associated with periodic nanophotonic textures. Here, we introduce a nature-inspired hyperuniform nanohole architecture integrated into the front glass of a planar MAPbI3 perovskite solar cell, serving as a junction-preserving strategy to enhance optical absorption and photovoltaic performance. Compared with planar and periodic textures, the hyperuniform architecture reduced front-side reflection, strengthened near-interface electromagnetic fields, and improved long-wavelength coupling into the absorber, thereby increasing the effective optical path length without altering the electronically active interfaces. To quantify these effects, we employed a coupled multiphysics framework that integrates three-dimensional finite-difference time-domain (FDTD) optical simulations with drift-diffusion electrical modeling. The optimized design exhibited broadband absorption enhancement, weak polarization dependence, and strong angular tolerance at the maximum-power point, while suppressing interference-driven spectral oscillations and reducing sensitivity to patterned-layer thickness. Relative to the planar structure, the hyperuniform architecture increased the short-circuit current density from 21.57 to 23.92 mA cm-2 and improved the power conversion efficiency from 21.03% to 23.62%, while maintaining V oc at 1.13 V and preserving a high fill factor of 87.66%. The improvement was reproducible across independent pattern realizations, and stochastic radius-variation analysis indicated a positive enhancement in photocurrent under fabrication-relevant dimensional disorder. These results establish front-substrate hyperuniform nanohole patterning as a promising, junction-preserving light-management strategy for high-performance perovskite photovoltaics.",
+      "summary": "Nature-inspired hyperuniform disorder offers a promising route to broadband light trapping in ultrathin perovskite solar cells by avoiding narrowband, illumination-sensitive responses commonly associated with periodic nanophotonic textures. The improvement was reproducible across independent pattern realizations, and stochastic radius-variation analysis indicated a positive enhancement in photocurrent under fabrication-relevant dimensional disorder. These results establish front-substrate hyperuniform nanohole patterning as a promising, junction-preserving light-management strategy for high-performance perovskite photovoltaics.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "电子与封装"
+      ],
+      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7160510809",
+      "title": "CPO-27-Ni as a surface mounted metal–organic framework prepared by sequential deposition",
+      "authors": [
+        "Terje Didriksen",
+        "Martin Fleissner Sunding",
+        "Donald M. Evans",
+        "Gonzalo Castiella-Ona",
+        "Salah Amedi",
+        "Vetle Øversjøen",
+        "Jesil Jose",
+        "Firehun Tsige Dullo"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Nanoscale Advances",
+      "doi": "https://doi.org/10.1039/d6na00430j",
+      "url": "https://doi.org/10.1039/d6na00430j",
+      "abstract": "Metal-organic frameworks mounted on surfaces (SURMOFs) are important in various devices, and their preparation is in demand. To this end, we report the first automated, sequential deposition of CPO-27-Ni on gold- and alumina-coated dies. A linear relationship between the SURMOF's infrared band intensities and the number of deposition cycles is in line with layer-by-layer growth. An ethanol : water mixture and base added to the linker solution were key to successful assembly. Controlled growth up to 40 cycles was demonstrated for CPO-27-Ni@Au. A surface-enhanced Raman effect was demonstrated for CPO-27-Ni grown on a thin gold layer deposited on top of a silicon substrate decorated with gold nanoparticles. Angular crystals up to a few hundred nm were prepared at 50 °C, and smoother films were prepared at 30 °C than at 50 °C. The automated, sequential deposition sequences were enabled using a modified, low-cost 3D printer.",
+      "summary": "Metal-organic frameworks mounted on surfaces (SURMOFs) are important in various devices, and their preparation is in demand. A surface-enhanced Raman effect was demonstrated for CPO-27-Ni grown on a thin gold layer deposited on top of a silicon substrate decorated with gold nanoparticles. The automated, sequential deposition sequences were enabled using a modified, low-cost 3D printer.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "其他潜在应用"
+      ],
+      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7161718256",
+      "title": "Investigating ball milled Na–Fe–O–P based homogeneous mixtures for Na-ion batteries",
+      "authors": [
+        "Tyler M. Roy",
+        "Emily A. Morgan",
+        "Sharon K. Gray",
+        "Russell Lee Leonard",
+        "Carol Putman",
+        "Jacqueline A. Johnson"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "RSC Mechanochemistry",
+      "doi": "https://doi.org/10.1039/d6mr00059b",
+      "url": "https://doi.org/10.1039/d6mr00059b",
+      "abstract": "Mechanochemical synthesis of Na–Fe–O–P materials for use in Na-ion batteries was explored. Electroactive mixtures of nanocrystalline alluaudite and maricite NaFePO 4 were successfully synthesized.",
+      "summary": "Mechanochemical synthesis of Na–Fe–O–P materials for use in Na-ion batteries was explored. Electroactive mixtures of nanocrystalline alluaudite and maricite NaFePO 4 were successfully synthesized.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "其他潜在应用"
+      ],
+      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7220684860",
+      "title": "Performance Evaluation and Entropy Generation Analysis of Low Integral Longitudinal Finned Tubes in Double Pipe Heat Exchangers",
+      "authors": [
+        "Hayder Abdulrazaq",
+        "Zena Khalefa Kadhim",
+        "Hussain Hamoud Al-Kayiem"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Energy Engineering",
+      "doi": "https://doi.org/10.32604/ee.2026.088889",
+      "url": "https://doi.org/10.32604/ee.2026.088889",
+      "abstract": "Heat exchangers are widely used across heating and cooling systems in many engineering applications. Improving their thermal performance depends strongly on the flow and heat-transfer behavior of the working fluids. Adding extended surfaces is an effective method to enhance heat transfer. This study analyzes flow and heat-transfer characteristics on finned surfaces. It investigates the influence of low integral longitudinal fins, which are placed on the annulus side of a counterflow double-tube heat exchanger. Numerical simulations were used to evaluate heat transfer, Nusselt number, thermal performance factor, and entropy generation via ANSYS Fluent 2022R1, with respect to finned and plain inner tubes. Hot water in the inner tube was modeled under turbulent conditions, while the cold water in the annulus was simulated for both laminar and turbulent regimes. Results show that the low-integral longitudinal-finned tube improves performance relative to the plain tube; heat transfer rate and Nusselt number increased by up to about 6.5% and 13%, respectively, at the same flow rates. The design also raised the average overall performance by roughly 1.2 at higher hot water temperatures (~70°C) and larger mass flow rates. However, the finned configuration produced higher entropy generation up to about 40% more at higher hot water flow rates and inlet temperature, indicating increased thermodynamic irreversibility despite the heat transfer gains.",
+      "summary": "Heat exchangers are widely used across heating and cooling systems in many engineering applications. Numerical simulations were used to evaluate heat transfer, Nusselt number, thermal performance factor, and entropy generation via ANSYS Fluent 2022R1, with respect to finned and plain inner tubes. Results show that the low-integral longitudinal-finned tube improves performance relative to the plain tube; heat transfer rate and Nusselt number increased by up to about 6.5% and 13%, respectively, at the same flow rates.",
       "techniques": [
         "热分析"
       ],
@@ -7608,112 +7708,6 @@
         "循环利用与可持续材料"
       ],
       "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注回收料鉴别、组成定量、热解路线和批次稳定性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7226010445",
-      "title": "Soil organic matter quality in agrivoltaic systems: contrasting responses of SOM pools and microbial carbon utilization",
-      "authors": [
-        "Martin Brtnický",
-        "Jiří Holátko",
-        "Petra Procházková",
-        "Jan Vopravil",
-        "David Hájek",
-        "Oldřich Látal",
-        "Petr Novak",
-        "Antonín Kintl"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Frontiers in Soil Science",
-      "doi": "https://doi.org/10.3389/fsoil.2026.1993729",
-      "url": "https://doi.org/10.3389/fsoil.2026.1993729",
-      "abstract": "Introduction Agrivoltaic (APV) systems can modify soil microclimate, but their short-term Q9 effects on soil organic matter (SOM) and microbial functioning remain incompletely understood. Methods We assessed SOM fractions and microbial activity in permanent grassland and raspberry shrubland under and outside APV over two years (2024–2025), sampling two soil depths. Three replicate plots represented each vegetation × APV combination. Thermogravimetric SOM fractions and oxidizable carbon were evaluated alongside dehydrogenase activity, basal respiration, substrate-induced respiration (SIR), and microbial functional diversity (MFD). Results Responses varied among vegetation types, APV conditions, depths, years, and measured variables. SIR responses showed significant interactions among all four factors, indicating context-dependent patterns rather than a uniform APV effect. Changes in oxidizable carbon and thermogravimetric SOM fractions were selective, while MFD showed lower-order effects but no four-way interaction. Exploratory PCA showed that associations among microbial indicators and SOM fractions varied across vegetation–APV combinations and soil depths. Discussion The results reveal treatment- and year-dependent differences already within this short observation period. They support the hypothesis that microbial indicators and SOM fractions may respond differently to APV conditions, a possibility that requires testing through longer-term monitoring.",
-      "summary": "Introduction Agrivoltaic (APV) systems can modify soil microclimate, but their short-term Q9 effects on soil organic matter (SOM) and microbial functioning remain incompletely understood. Exploratory PCA showed that associations among microbial indicators and SOM fractions varied across vegetation–APV combinations and soil depths. Discussion The results reveal treatment- and year-dependent differences already within this short observation period.",
-      "techniques": [
-        "TGA"
-      ],
-      "categories": [
-        "其他潜在应用"
-      ],
-      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7160529007",
-      "title": "Sorbates from 1,1-Dialkylsubstituted Alkenes and 3-Haloacrylic Esters via Pd(II)-Isohypsic Catalysis: Focus on Terpenes",
-      "authors": [
-        "Marco Di Matteo",
-        "Tullio Crovetto",
-        "Luís F. Veiros",
-        "Giovanni Poli",
-        "Alexandre Pradal"
-      ],
-      "publication_date": "2026-11-12",
-      "journal": "The Journal of Organic Chemistry",
-      "doi": "https://doi.org/10.1021/acs.joc.6c01598",
-      "url": "https://doi.org/10.1021/acs.joc.6c01598",
-      "abstract": "Limonene and other 1,1-dialkylsubstituted alkenes undergo a regioselective Pd(II)-catalyzed C-H/C-X coupling with (E) and (Z)-3-bromoacrylates affording 4,4-disubstituted sorbate derivatives as mixtures of geometrical isomers (16 examples). This coupling, unknown to date for the synthesis of 1,3-dienes, follows a mechanism distinct from the well-known Mizoroki-Heck, and works where the Mizoroki-Heck fails. Density functional theory (DFT) computations allowed to propose a plausible mechanism for this transformation.",
-      "summary": "Limonene and other 1,1-dialkylsubstituted alkenes undergo a regioselective Pd(II)-catalyzed C-H/C-X coupling with (E) and (Z)-3-bromoacrylates affording 4,4-disubstituted sorbate derivatives as mixtures of geometrical isomers (16 examples). This coupling, unknown to date for the synthesis of 1,3-dienes, follows a mechanism distinct from the well-known Mizoroki-Heck, and works where the Mizoroki-Heck fails. Density functional theory (DFT) computations allowed to propose a plausible mechanism for this transformation.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "其他潜在应用"
-      ],
-      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W4414563759",
-      "title": "Acute Kidney Injury Disrupts Cardiac Remodeling via SerpinA3N",
-      "authors": [
-        "Pramod S. Gowda",
-        "Stanley Qu",
-        "Nadezhda N. Zheleznova",
-        "M.X. Li",
-        "Nohely Hernandez Soto",
-        "Lei Wang",
-        "Nathan Hall",
-        "Runze Ni"
-      ],
-      "publication_date": "2026-11-12",
-      "journal": "Journal of the American Heart Association",
-      "doi": "https://doi.org/10.1161/jaha.125.046513",
-      "url": "https://doi.org/10.1161/jaha.125.046513",
-      "abstract": "Background Cardiorenal syndrome type 3 describes cardiac injury triggered by acute kidney injury (AKI). AKI caused by ischemia reperfusion injury represents a model for kidney injury during kidney transplant. It is well known that kidney transplant recipients are at increased risk to develop cardiac fibrosis; however, the molecular mechanisms linking renal injury to myocardial remodeling or cardiac fibrosis remain unclear. Methods Using a C57BL/6J mouse model of ischemia reperfusion injury–AKI, we combined proteomics and RNA seqencing transcriptomics to define early cardiac responses. We validated the proteomics and RNA sequencing data with quantitative polymerase chain reaction, ELISA, cytokine array, and western blotting for profibrotic and injury markers. We assessed SerpinA3N function using a granzyme B activity assay kit and XAV939, an inhibitor of SerpinA3N. Ingenuity pathway analysis further confirmed serine protease activity inhibition and increased expression of cardiac fibrosis–related genes after AKI. Results Successful establishment of renal ischemia reperfusion injury causing AKI, followed by significant induction of cardiac injury. AKI significantly upregulated SerpinA3N in the heart while suppressing serine protease (granzyme B) activity. Concomitantly, AKI hearts displayed elevated profibrotic genes ( FN1, COL1A1, TGF‐β1 ), mitochondrial dysfunction, and heightened inflammatory signaling. In vitro, inhibition of SerpinA3N with XAV939 restored granzyme B activity, confirming direct suppression by SerpinA3N. Conclusions We conclude that SerpinA3N serves as a key mediator of cardiorenal syndrome type 3 pathogenesis, by inhibiting granzyme B, which promotes profibrotic remodeling in the heart following AKI. Targeting SerpinA3N could be a potential therapeutic approach that restores balanced extracellular matrix turnover and mitigates cardiac fibrosis.",
-      "summary": "Background Cardiorenal syndrome type 3 describes cardiac injury triggered by acute kidney injury (AKI). Methods Using a C57BL/6J mouse model of ischemia reperfusion injury–AKI, we combined proteomics and RNA seqencing transcriptomics to define early cardiac responses. Results Successful establishment of renal ischemia reperfusion injury causing AKI, followed by significant induction of cardiac injury.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "高分子与复合材料",
-        "电子与封装"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7130511287",
-      "title": "No evidence of elevated mercury in sessile coastal biota exposed to Greenland glacial runoff",
-      "authors": [
-        "Jakob Thyrring",
-        "Dorte Krause‐Jensen",
-        "Birgit Olesen",
-        "Poul Bjerregaard"
-      ],
-      "publication_date": "2026-11-12",
-      "journal": "AMBIO",
-      "doi": "https://doi.org/10.1007/s13280-026-02494-9",
-      "url": "https://doi.org/10.1007/s13280-026-02494-9",
-      "abstract": "Abstract Melting glaciers have been claimed to be a significant and unaccounted-for source of mercury (Hg) in Greenland, raising concerns for communities, ecosystem health, and economics. Here we demonstrate, however, consistently low Hg concentrations in sessile organisms across >100 km spatial gradients and decadal time scales in three Southwest Greenland fjords exposed to glacial melt. Average Hg concentrations ranged 21.6–53.4 ng g −1 dw in the blue mussel Mytilus edulis , <7 ng g −1 dw in the macroalga Fucus vesiculosus , and 5.7–20.2 ng g −1 dw in Ascophyllum nodosum . These Hg concentrations in biota are low relative to international thresholds and detection limits and showed no temporal relationship with glacial and freshwater runoff. Our results therefore provide no evidence that Greenland glacial runoff is associated with elevated Hg concentrations in sessile coastal biota. Combined with previous studies on Hg in Greenland’s coastal zone, there is now substantial evidence against the claim that the Greenland Ice Sheet has implications for Hg budgets and coastal ecosystems.",
-      "summary": "Abstract Melting glaciers have been claimed to be a significant and unaccounted-for source of mercury (Hg) in Greenland, raising concerns for communities, ecosystem health, and economics. Our results therefore provide no evidence that Greenland glacial runoff is associated with elevated Hg concentrations in sessile coastal biota. Combined with previous studies on Hg in Greenland’s coastal zone, there is now substantial evidence against the claim that the Greenland Ice Sheet has implications for Hg budgets and coastal ecosystems.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "其他潜在应用"
-      ],
-      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
