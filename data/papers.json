@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -2143,6 +2143,116 @@
       "url": "https://doi.org/10.32604/ee.2026.088889",
       "abstract": "Heat exchangers are widely used across heating and cooling systems in many engineering applications. Improving their thermal performance depends strongly on the flow and heat-transfer behavior of the working fluids. Adding extended surfaces is an effective method to enhance heat transfer. This study analyzes flow and heat-transfer characteristics on finned surfaces. It investigates the influence of low integral longitudinal fins, which are placed on the annulus side of a counterflow double-tube heat exchanger. Numerical simulations were used to evaluate heat transfer, Nusselt number, thermal performance factor, and entropy generation via ANSYS Fluent 2022R1, with respect to finned and plain inner tubes. Hot water in the inner tube was modeled under turbulent conditions, while the cold water in the annulus was simulated for both laminar and turbulent regimes. Results show that the low-integral longitudinal-finned tube improves performance relative to the plain tube; heat transfer rate and Nusselt number increased by up to about 6.5% and 13%, respectively, at the same flow rates. The design also raised the average overall performance by roughly 1.2 at higher hot water temperatures (~70°C) and larger mass flow rates. However, the finned configuration produced higher entropy generation up to about 40% more at higher hot water flow rates and inlet temperature, indicating increased thermodynamic irreversibility despite the heat transfer gains.",
       "summary": "Heat exchangers are widely used across heating and cooling systems in many engineering applications. Numerical simulations were used to evaluate heat transfer, Nusselt number, thermal performance factor, and entropy generation via ANSYS Fluent 2022R1, with respect to finned and plain inner tubes. Results show that the low-integral longitudinal-finned tube improves performance relative to the plain tube; heat transfer rate and Nusselt number increased by up to about 6.5% and 13%, respectively, at the same flow rates.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "其他潜在应用"
+      ],
+      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7125387796",
+      "title": "Flash recycling of waste cement",
+      "authors": [
+        "Qiming Liu",
+        "Chanyeong Park",
+        "Yi Cheng",
+        "Samira Hossain",
+        "Justin Sharp",
+        "Ralph S. Abdel Nour",
+        "Haoxin Ye",
+        "Kai Gong"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Energy & Environmental Science",
+      "doi": "https://doi.org/10.1039/d6ee05413g",
+      "url": "https://doi.org/10.1039/d6ee05413g",
+      "abstract": "Electrified flash recycling regenerates alite-rich cement from waste hydrated cement pastes within 60 s, restoring clinker-level reactivity while reducing energy use and CO 2 emissions compared with conventional cement production.",
+      "summary": "Electrified flash recycling regenerates alite-rich cement from waste hydrated cement pastes within 60 s, restoring clinker-level reactivity while reducing energy use and CO 2 emissions compared with conventional cement production.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "循环利用与可持续材料"
+      ],
+      "application_hint": "可关注回收料鉴别、组成定量、热解路线和批次稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7165644049",
+      "title": "The interplay between composition and structure in (A 2+)(Mn(C 2 N 3) 3) 2 perovskite-type coordination polymers",
+      "authors": [
+        "Sebastian A. Hallweger",
+        "Prakriti Kayastha",
+        "Keith T. Butler",
+        "Gregor Kieslich"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Dalton Transactions",
+      "doi": "https://doi.org/10.1039/d6dt01769j",
+      "url": "https://doi.org/10.1039/d6dt01769j",
+      "abstract": "Coordination polymers with the general formula (A2+)(Mn(C2N3)3)2 are structurally related to (A+)Mn(C2N3)3 molecular perovskites. In these, divalent A2+ cations bridge adjacent pseudo-cubes in the ReO3-type (Mn(C2N3)3)- network, providing a new handle for tuning structure-property relations. Here we report three new (A2+)(Mn(C2N3)3)2 compounds, including polymorphism. We use this expanded dataset of (A2+)(Mn(C2N3)3)2 compounds to extract composition-structure trends, focusing on the role of chemical modifications of the A-site cation on structural distortions of the 3D (Mn(C2N3)3)- network. Based on factors such as the ligand-to-metal binding mode, dispersive interactions, and the octahedral and network distortions across the series, we show that the 3D (Mn(C2N3)3)- network readily adapts to small chemical changes on the A-site for energy minimizing purposes. Our results provide a step-forward in rationalizing the link between A-site chemistry and structural distortions in the 3D (Mn(C2N3)3)- network, a prerequisite for integrating negative thermal expansion or improper ferroelectricity through distortion design.",
+      "summary": "Coordination polymers with the general formula (A2+)(Mn(C2N3)3)2 are structurally related to (A+)Mn(C2N3)3 molecular perovskites. Based on factors such as the ligand-to-metal binding mode, dispersive interactions, and the octahedral and network distortions across the series, we show that the 3D (Mn(C2N3)3)- network readily adapts to small chemical changes on the A-site for energy minimizing purposes. Our results provide a step-forward in rationalizing the link between A-site chemistry and structural distortions in the 3D (Mn(C2N3)3)- network, a prerequisite for integrating negative thermal expansion or improper ferroelectricity through distortion design.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "高分子与复合材料",
+        "医药与生物材料"
+      ],
+      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注晶型、相容性、变性、冻干或材料稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7223011886",
+      "title": "Development of bio-based flame-retardant polyurethane",
+      "authors": [
+        "Anthony Chun Yin Yuen",
+        "Daniel J. Davidson",
+        "Ho-Yin TSE",
+        "Huaimin Wang",
+        "Di Wu",
+        "Raffel Dharma Patria",
+        "Yongxin Chen",
+        "Yunkai Tan"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Chemical Society Reviews",
+      "doi": "https://doi.org/10.1039/d6cs00748a",
+      "url": "https://doi.org/10.1039/d6cs00748a",
+      "abstract": "Polyurethane (PU) is a ubiquitous polymer in modern life across the world yet its inherent flammability and the severe toxicological impacts of traditional halogenated flame retardants (FRs) present critical safety and environmental challenges. This review comprehensively examines the framework shift from petrochemical-based, additive-reliant PUs toward inherently flame-retardant, bio-based polyurethanes and non-isocyanate polyurethanes (NIPUs). Herein we introduce an integrative \"Structure-Property-Sustainability\" framework that systematically connects molecular design, flame-retardant performance, material properties, industrial applicability, and lifecycle sustainability. We thoroughly analyze the molecular engineering of renewable feedstocks, such as lignin, chitosan, proteins, phytic acid and tannins, to promote robust condensed-phase charring and thermal shielding. We further explore advanced composite architectures, including layer-by-layer (LbL) nanocoatings and microencapsulation, designed to decouple fire performance from mechanical degradation. Furthermore, this review broadens its scope beyond conventional combustion performance to evaluate lifecycle impacts and techno-economic feasibility underscoring that sustainability hinges on chemical circularity in addition to the replacement of fossil resources with bio-based alternatives. By mapping the relationships between monomer structure, fire behaviour, and industrial scalability, this review delineates the critical research gaps and future trajectories required to transition bio-based FR PUs and NIPUs into commercially viable, next-generation sustainable materials.",
+      "summary": "Polyurethane (PU) is a ubiquitous polymer in modern life across the world yet its inherent flammability and the severe toxicological impacts of traditional halogenated flame retardants (FRs) present critical safety and environmental challenges. We further explore advanced composite architectures, including layer-by-layer (LbL) nanocoatings and microencapsulation, designed to decouple fire performance from mechanical degradation. Furthermore, this review broadens its scope beyond conventional combustion performance to evaluate lifecycle impacts and techno-economic feasibility underscoring that sustainability hinges on chemical circularity in addition to the replacement of fossil resources with bio-based alternatives.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "热安全与失效分析",
+        "高分子与复合材料"
+      ],
+      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。 可关注配方比较、结构—性能关系、固化和老化评价。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7223173762",
+      "title": "Predictive design of greener ultrafast chromatography for accelerated discovery and development chemistry",
+      "authors": [
+        "Devin M. Makey",
+        "Rodell C. Barrientos",
+        "Andrew McGrath",
+        "Dan Lehnherr",
+        "Andrew N. Singh",
+        "Eli J. Larson",
+        "Emmanuel Appiah‐Amponsah",
+        "Erik L. Regalado"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "RSC Sustainability",
+      "doi": "https://doi.org/10.1039/d6su00712k",
+      "url": "https://doi.org/10.1039/d6su00712k",
+      "abstract": "Predictive in silico retention modeling enables streamlined design of ultrafast chromatographic methods, reducing experimental method development, solvent consumption, instrument time, and energy use while preserving critical analytical information.",
+      "summary": "Predictive in silico retention modeling enables streamlined design of ultrafast chromatographic methods, reducing experimental method development, solvent consumption, instrument time, and energy use while preserving critical analytical information.",
       "techniques": [
         "热分析"
       ],
@@ -7600,114 +7710,6 @@
         "热安全与失效分析"
       ],
       "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7226007980",
-      "title": "Aloe vera-mediated green-synthesized silver nanoparticles enhance physiological performance and yield in bread wheat",
-      "authors": [
-        "Ayesha Tabassum",
-        "Shoaib Akhtar",
-        "Minhas Elahi",
-        "Malica Younas",
-        "Kashif Naeem",
-        "Umar Masood Quraishi"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Discover Plants.",
-      "doi": "https://doi.org/10.1007/s44372-026-01008-x",
-      "url": "https://doi.org/10.1007/s44372-026-01008-x",
-      "abstract": "Green-synthesized silver nanoparticles (GS-AgNPs) have emerged as promising nano-biostimulant for improving crop productivity; however, their physiological effects under field conditions remain insufficiently understood. This study synthesized Aloe vera-mediated GS-AgNPs and characterized them using UV-Vis spectroscopy, FTIR, DLS, zeta potential, XRD, SEM, and EDX analyses. The synthesized GS-AgNPs exhibited concentration-dependent antioxidants, antifungal, antihemolytic, and phytostimulatory activities. Their agronomic potential was evaluated through foliar application at 5, 10, and 15 ppm to four bread wheat cultivars under field conditions. GS-AgNP application significantly enhanced growth, photosynthetic pigments, antioxidant defense, nitrogen metabolism, nutrient accumulation, grain nutritional quality, and yield in a cultivar-dependent manner. The 15 ppm treatment produced the greatest responses for several measured traits, although some trait-specific maxima occurred at 10 ppm. Grain yield in Borlaug-16 increased from 2.35 ± 0.11 to 6.93 ± 1.10 g plant −1 , corresponding to a 194.9% increase, while biological yield in Wafaq-23 increased by 94.25%, chlorophyll a in Zincol-16 by 216.4%, carotenoids in Wafaq-23 by 274.3%, urease activity in Zincol-16 by 169.3%, protein content in Borlaug-16 by 63.1%, and stem phosphorus in Wafaq-23 by 222.5%. Malondialdehyde, hydrogen peroxide, proline, and electrolyte leakage were reduced by 50.0%, 33.0%, 50.7%, and 26.6%, respectively. Multivariate analyses revealed strong associations among physiological, biochemical, nutritional, and yield-related traits. Collectively, low-dose Aloe vera-mediated GS-AgNPs improved wheat performance with no apparent phytotoxic effects under the tested conditions and concentrations, highlighting their potential as nano-biostimulant for wheat production.",
-      "summary": "Green-synthesized silver nanoparticles (GS-AgNPs) have emerged as promising nano-biostimulant for improving crop productivity; however, their physiological effects under field conditions remain insufficiently understood. Their agronomic potential was evaluated through foliar application at 5, 10, and 15 ppm to four bread wheat cultivars under field conditions. Collectively, low-dose Aloe vera-mediated GS-AgNPs improved wheat performance with no apparent phytotoxic effects under the tested conditions and concentrations, highlighting their potential as nano-biostimulant for wheat production.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "新能源与储能",
-        "医药与生物材料"
-      ],
-      "application_hint": "可关注材料筛选、热安全评价、相变储能或电池失效分析。 可关注晶型、相容性、变性、冻干或材料稳定性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7226008088",
-      "title": "Development and stability evaluation of extemporaneously compounded nimodipine oral suspension",
-      "authors": [
-        "Adham Elshamy",
-        "Hasnaa Osama",
-        "Afsaneh Lavasanifar",
-        "Forugh Sanaee",
-        "Jiangnan Hu",
-        "Yifu Chu",
-        "Lingyun Chen",
-        "Sherif Hanafy Mahmoud"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Journal of Pharmacy & Pharmaceutical Sciences",
-      "doi": "https://doi.org/10.3389/jpps.2026.17227",
-      "url": "https://doi.org/10.3389/jpps.2026.17227",
-      "abstract": "Background Aneurysmal subarachnoid hemorrhage (aSAH) is a devastating neurological emergency often complicated by delayed cerebral ischemia. While nimodipine remains the only approved pharmacological intervention proven to improve clinical outcomes in this population, significant pharmacokinetic variability and administration challenges in dysphagic patients severely compromise its consistent clinical efficacy. Purpose To formulate an extemporaneously compounded nimodipine oral suspension and to systematically evaluate its physicochemical stability and feeding tube compatibility. Methods A compounded nimodipine suspension was prepared in 1:1 ORA-Plus® and ORA-Sweet® vehicles and stored under refrigerated and room temperature conditions for 28 days. Chemical stability was quantified via high-performance liquid chromatography (HPLC). Physical stability was evaluated by measuring pH, particle size, sedimentation volume, zeta potential, and viscosity. Administration feasibility was tested using standard enteral feeding tubes. Results The compounded formulation maintained chemical stability (90%–110% recovery) for 3 weeks refrigerated and 4 weeks at room temperature. Compared to the crude dispersion prepared by crushing tablets in water, the compounded suspension demonstrated a more negative baseline zeta potential (−21.43 ± 1.89 mV vs. −8.42 ± 2.28 mV, p < 0.001) and higher sedimentation volume (0.99 ± 0.01 vs. 0.26 ± 0.04, p < 0.001), confirming enhanced homogeneity and dispersibility. Rheological analysis confirmed a shear-thinning profile ideal for enteral delivery. Furthermore, feeding tube administration yielded >98% drug recovery without occlusion. Conclusion The compounded nimodipine suspension in this study provides a feasible alternative for enteral nimodipine administration. Future studies are needed to evaluate the formulation’s bioavailability.",
-      "summary": "Purpose To formulate an extemporaneously compounded nimodipine oral suspension and to systematically evaluate its physicochemical stability and feeding tube compatibility. Physical stability was evaluated by measuring pH, particle size, sedimentation volume, zeta potential, and viscosity. Results The compounded formulation maintained chemical stability (90%–110% recovery) for 3 weeks refrigerated and 4 weeks at room temperature.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "医药与生物材料"
-      ],
-      "application_hint": "可关注晶型、相容性、变性、冻干或材料稳定性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7226008942",
-      "title": "Next-Generation Bioactive Coatings: Physicochemical, Antioxidant, and Antimicrobial Properties of ZnO-Enriched Plantago major L. Seed Mucilage Films",
-      "authors": [
-        "Mehmet Zülfü Çoban",
-        "Zehra Akıncı",
-        "Özlem Emir Çoban"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Coatings",
-      "doi": "https://doi.org/10.3390/coatings16111350",
-      "url": "https://doi.org/10.3390/coatings16111350",
-      "abstract": "This study investigated the reinforcement of Plantago major L. seed mucilage-based films with zinc oxide (ZnO) nanoparticles and the effects of loading level on film performance. The ZnO-free control (PM) and films containing 0.5%, 1.0%, and 1.5% ZnO were compared in terms of physical, mechanical, thermal, structural, antioxidant, and antibacterial properties. At 1.5% ZnO, tensile strength increased from 28.70 ± 0.45 to 51.09 ± 0.12 MPa (a 78.0% increase), whereas elongation at break decreased from 24.72% ± 0.40% to 16.78% ± 0.29%. In the same group, moisture content decreased from 31.14% ± 0.10% to 24.32% ± 0.16%, and water-holding capacity declined from 3.51 ± 0.04 to 2.88 ± 0.03 g/g, while film thickness increased from 0.160 ± 0.002 to 0.292 ± 0.003 mm. DPPH radical-scavenging activity increased from 3.47% ± 0.07% to 39.70% ± 0.31%. At the highest ZnO level, the inhibition areas measured against Escherichia coli and Staphylococcus aureus were 20.54 ± 0.53 and 16.09 ± 0.33 mm2, respectively. DSC analysis showed decreasing reported transition temperatures and increasing endothermic transition enthalpy. SEM images revealed more pronounced surface heterogeneity at higher loading levels, whereas the characteristic bands of the polysaccharide film structure were retained in the FTIR spectra. These findings demonstrate that ZnO incorporation enhances the mechanical strength and measured bioactive responses of mucilage films, suggesting their potential as bioactive materials for food packaging applications. However, further studies are needed to evaluate their performance and safety under actual food packaging conditions.",
-      "summary": "This study investigated the reinforcement of Plantago major L. These findings demonstrate that ZnO incorporation enhances the mechanical strength and measured bioactive responses of mucilage films, suggesting their potential as bioactive materials for food packaging applications. However, further studies are needed to evaluate their performance and safety under actual food packaging conditions.",
-      "techniques": [
-        "DSC"
-      ],
-      "categories": [
-        "热安全与失效分析",
-        "食品与脂质"
-      ],
-      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。 可关注脂肪结晶、相变、氧化稳定性与加工窗口。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7226010242",
-      "title": "The role of rubber and label disruptors in the re-processing of polyester from PET-rich textile Wastes",
-      "authors": [
-        "Eva Sykacek",
-        "Robert Rihl",
-        "Wolfgang Schlager",
-        "Harald Willhelm",
-        "Alexander Roller",
-        "Clemens Schwarzinger",
-        "Christian B. Schimper",
-        "Andreas Mautner"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Waste Management",
-      "doi": "https://doi.org/10.1016/j.wasman.2026.115983",
-      "url": "https://doi.org/10.1016/j.wasman.2026.115983",
-      "abstract": "From a global perspective, the share of post-consumer textile waste subjected to recycling amounts to a mere 0.5 %, whereas most textile waste ends up in landfills or incineration. Often this is the consequence of apparel being composed of fiber blends, e.g. cotton/polyester. Recycling of such mixed textile waste at their end-of-life is challenging because of elementary differences in the structure and chemical properties of the constituents. Moreover, small fractions of impurities and contaminants as well as residues from the other fiber type(s), have commonly to be accepted to some extent. In particular, minor elements of apparel, for instance labels or rubber bands, can usually not be completely removed with reasonable effort because of chemical similarities with the main textile fibers. Consequently, during re-processing and compounding of recovered polymers, such elements and disruptors are inevitably present and are hypothesized to play a major role in the mechanical performance of recycled polymers. In this study the impact of potential disruptors commonly present in mixed fiber waste, in particular labels and rubber bands, on the mechanical performance of recovered polymers was investigated. Model formulations of polyester obtained from PET-rich waste streams with known fractions of disruptors were thermo-mechanically re-processed on a conical, co-rotating laboratory scale twin screw extruder and their mechanical properties characterized. Whereas labels had only a small impact on the mechanical performance of recovered polyester, rubber present during extrusion caused a decrease in tensile strength by more than 40 % from 63 to 36 MPa. This was assigned to degradation processes taking place in-situ at processing temperatures, resulting in chain scission and influencing the crystallization behavior.",
-      "summary": "From a global perspective, the share of post-consumer textile waste subjected to recycling amounts to a mere 0.5 %, whereas most textile waste ends up in landfills or incineration. In this study the impact of potential disruptors commonly present in mixed fiber waste, in particular labels and rubber bands, on the mechanical performance of recovered polymers was investigated. This was assigned to degradation processes taking place in-situ at processing temperatures, resulting in chain scission and influencing the crystallization behavior.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "高分子与复合材料",
-        "循环利用与可持续材料"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注回收料鉴别、组成定量、热解路线和批次稳定性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
