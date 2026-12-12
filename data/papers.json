@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-12",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -46,6 +46,30 @@
         "其他潜在应用"
       ],
       "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7250398179",
+      "title": "Numerical Investigation of Heat Transfer Characteristics of NaCl–KCl–ZnCl₂ Ternary Chloride Molten Salt Mixture for Next-generation Solar Tower Receivers",
+      "authors": [
+        "M. Nacer Bey",
+        "D. Akrour",
+        "M. Merzouk",
+        "M. Amirat"
+      ],
+      "publication_date": "2027-02-01",
+      "journal": "Journal of Applied Fluid Mechanics",
+      "doi": "https://doi.org/10.47176/jafm.20.2.4941",
+      "url": "https://doi.org/10.47176/jafm.20.2.4941",
+      "abstract": "The present numerical work examines the turbulent heat exchange and hydraulic behavior of the ternary chloride molten salt mixture NaCl-KCl-ZnCl2 with a molar composition (13.8 - 41.9 - 44.3 %mol). This fluid is considered a promising medium for heat transfer and thermal energy storage in upcoming concentrated solar power (CSP) projects. Then, a numerical model was developed and validated against available experimental data with an average error of up to 8.76% to study the heat transfer performance of this mixture at high temperatures. Next, the study aimed to investigate the effect of non-uniform heat flux distributions on heat transfer and friction characteristics compared to uniform heating conditions. The results show that non-uniform distributions of solar heat flux induce localized hot spots on the walls with minimal impact on overall thermo-hydraulic performance, exhibiting deviations of less than ±2% in Nusselt number and friction factor compared to uniform heat flux. Therefore, standard correlations for uniformly heated tubes can be reliably applied under realistic non-uniform solar conditions. Finally, among the evaluated correlations for heat transfer characteristics, the formula developed by Qiu et al. (2019) showed high agreement with present numerical results, with a variation of less than ±2%. This indicates that this correlation is capable of providing accurate predictions regarding the convection properties of the eutectic chloride molten salt under the studied conditions.",
+      "summary": "The results show that non-uniform distributions of solar heat flux induce localized hot spots on the walls with minimal impact on overall thermo-hydraulic performance, exhibiting deviations of less than ±2% in Nusselt number and friction factor compared to uniform heat flux. Finally, among the evaluated correlations for heat transfer characteristics, the formula developed by Qiu et al. (2019) showed high agreement with present numerical results, with a variation of less than ±2%.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "电子与封装"
+      ],
+      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -191,6 +215,30 @@
       "url": "https://doi.org/10.68252/seete.23",
       "abstract": "Energy demand for commercial refrigeration continues to rise alongside the global transition toward environmentally benign natural refrigerants, while conventional cooling systems for refrigerated display cabinets (RDCs) remain heavily dependent on electricity and synthetic refrigerants. This study investigates the utilization of the refrigeration effect arising from the pressure reduction of LPG (a propane-butane mixture) prior to combustion, known as a half-cycle refrigeration system, as an alternative cooling source for a small-scale (192 L) beverage RDC. Liquid LPG is expanded isenthalpically through an expansion valve into an evaporator placed inside the RDC, while the resulting LPG vapor is routed to a burner. Testing was conducted for 60 minutes with data logged at 1-minute intervals using PT100 RTD sensors, PSAN pressure transducers, and humidity sensors connected to an Autonics data acquisition system. Results show the system reaches quasi-steady state within ±10 minutes on the refrigerant side, with an actual cooling power of ±263 W based on the measured LPG mass flow rate (3.07 kg/h) and a specific refrigeration effect of ±309 kJ/kg. Although only ±1.23% of this cooling capacity was utilized as net RDC air energy reduction, indicating a substantial parasitic heat load from suboptimal insulation, the test RDC successfully reached the operating temperature range of commercial minimarket RDCs (5.4–8.3 °C, verified via thermal imaging) within the test duration. These findings thermodynamically demonstrate that the otherwise-wasted LPG refrigeration effect has potential as a supplementary (pre-cooling/auxiliary) cooling system for small-to-medium beverage RDCs, particularly for businesses that already consume LPG routinely, while pointing toward further research on insulation optimization and frost management for broader commercial application.",
       "summary": "Energy demand for commercial refrigeration continues to rise alongside the global transition toward environmentally benign natural refrigerants, while conventional cooling systems for refrigerated display cabinets (RDCs) remain heavily dependent on electricity and synthetic refrigerants. Results show the system reaches quasi-steady state within ±10 minutes on the refrigerant side, with an actual cooling power of ±263 W based on the measured LPG mass flow rate (3.07 kg/h) and a specific refrigeration effect of ±309 kJ/kg. These findings thermodynamically demonstrate that the otherwise-wasted LPG refrigeration effect has potential as a supplementary (pre-cooling/auxiliary) cooling system for small-to-medium beverage RDCs, particularly for businesses that already consume LPG routinely, while pointing toward further research on insulation optimization and frost management for broader commercial application.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "热安全与失效分析",
+        "循环利用与可持续材料"
+      ],
+      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。 可关注回收料鉴别、组成定量、热解路线和批次稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7249520394",
+      "title": "Biomass Cofiring in Indonesia’s Coal Power Transition: A Systematic Literature Review of Feedstock, Technical Performance, Environmental Impact, and Policy",
+      "authors": [
+        "Muji Setiyo",
+        "Bayu Aji Saputro",
+        "Francis Boluwaji Elehinafe"
+      ],
+      "publication_date": "2027-01-02",
+      "journal": "Scientific Experiences in Energy and Thermal Engineering",
+      "doi": "https://doi.org/10.68252/seete.39",
+      "url": "https://doi.org/10.68252/seete.39",
+      "abstract": "Biomass cofiring in existing coal-fired power plants (CFPPs) is Indonesia’s fastest-deployed renewable option, but the evidence on what it can deliver is spread across combustion, forestry, life cycle and policy research. This systematic review, reported under PRISMA 2020, screened 2,101 Scopus records in two stages: keyword rules with manual reading, followed by an AI-assisted second screening of all rule-based exclusions. Fifty-four peer-reviewed studies (2023–2026) were included, coded from full texts and appraised by evidence class. The evidence base is dominated by laboratory and simulation work: 25 studies are laboratory or drop-tube tests and 8 are computational fluid dynamics (CFD) models, whereas only 8 use measured data from commercial units. Plant evidence covers 3–5% biomass in pulverised-coal (PC) and circulating fluidised-bed (CFB) units, with boiler-efficiency or fuel-consumption changes below 0.5 percentage points, and up to 100% in one 7 MW stoker boiler. Laboratory and CFD studies indicate fuel-specific ash limits that are often acceptable at 5–25 wt% and no derating in a 600 MW PC boiler up to about 30 wt%, but these results are not yet confirmed by long-term operation. Plant-level life cycle studies report 0.13–19.8% lower global warming potential at 0.65–11.8 wt% biomass; the spread reflects system boundaries, avoided-decay credits and transport rather than combustion alone, and no study models land-use change. Supply is the binding constraint: only about 31% of waste-biomass energy remains after competing uses, regional surpluses lie outside Java, and biomass costs more per unit of energy than price-capped coal. Under the current cap-and-trade-and-tax scheme (IDR 30 per kg CO2e above the cap, about USD 2 per tonne), cofiring is profitable for roughly a fifth of fleet capacity. The review concludes that cofiring in Indonesia is a low-ratio, transitional measure. Raising its contribution requires long-term plant monitoring, procurement and logistics instruments alongside carbon pricing, and full-chain assessment that includes land-use change.",
+      "summary": "Biomass cofiring in existing coal-fired power plants (CFPPs) is Indonesia’s fastest-deployed renewable option, but the evidence on what it can deliver is spread across combustion, forestry, life cycle and policy research. Laboratory and CFD studies indicate fuel-specific ash limits that are often acceptable at 5–25 wt% and no derating in a 600 MW PC boiler up to about 30 wt%, but these results are not yet confirmed by long-term operation. The review concludes that cofiring in Indonesia is a low-ratio, transitional measure.",
       "techniques": [
         "热分析"
       ],
@@ -2260,6 +2308,449 @@
         "其他潜在应用"
       ],
       "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7150997600",
+      "title": "Recyclable semi-EV sulphur cured natural rubber elastomer composites",
+      "authors": [
+        "Thomas Griggs",
+        "Anureet Kaur",
+        "Meet M. Fefar",
+        "Keizo Akutagawa",
+        "Ton Peijs",
+        "Biqiong Chen",
+        "James J. C. Busfield"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Industrial Chemistry and Materials",
+      "doi": "https://doi.org/10.1039/d5im00385g",
+      "url": "https://doi.org/10.1039/d5im00385g",
+      "abstract": "Chemical inhibition of the disulphide metathesis demonstrates highly promising results for the recycling of sulphur crosslinked natural rubber composites.",
+      "summary": "Chemical inhibition of the disulphide metathesis demonstrates highly promising results for the recycling of sulphur crosslinked natural rubber composites.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "高分子与复合材料",
+        "循环利用与可持续材料"
+      ],
+      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注回收料鉴别、组成定量、热解路线和批次稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7153023066",
+      "title": "Chitosan/poly(trimethylene carbonate) and its derivative nanofibers: fabrication, neutralization, characterization, and enzymatic degradation",
+      "authors": [
+        "Anchan Khankhuean",
+        "Nalinthip Chanthaset",
+        "Ryohei Ikura",
+        "Hiroharu Ajiro"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Nanoscale",
+      "doi": "https://doi.org/10.1039/d6nr01990k",
+      "url": "https://doi.org/10.1039/d6nr01990k",
+      "abstract": "Electrospun chitosan/poly(trimethylene carbonate) (CS/PTMC) nanofibers were developed and systematically investigated in terms of fabrication, neutralization, structural characteristics, mechanical properties, surface behavior, and enzymatic degradation. The effects of PTMC content and carboxyl-functionalized PTMC derivatives on electrospinnability and fiber morphology were first evaluated through electrospinning behavior and scanning electron microscopy. A post-electrospinning neutralization treatment using ammonium hydroxide in ethanol effectively reduced residual trifluoroacetic acid while preserving the nanofibrous morphology and PTMC component. Thermal and structural analyses showed that PTMC incorporation improved thermal stability and altered the crystalline organization of the CS matrix, while differential scanning calorimetry suggested the formation of PTMC-rich domains at higher PTMC content. The incorporation of PTMC also increased surface hydrophobicity and improved the tensile strength of the nanofiber mats. Mechanical testing demonstrated a maximum tensile strength of 3.50 ± 0.42 MPa and an elongation at break of 9.95 ± 1.26% at a 30% PTMC blending ratio. The blend containing 30% PTMC showed greater mass retention than neat CS after 14 days under dual lipase/lysozyme conditions, with mass losses of approximately 6% and 22%, respectively. Overall, the results demonstrate that PTMC incorporation provides an effective strategy for tailoring the morphology, structure, mechanical performance, surface properties, and degradation behavior of CS-based nanofibrous materials.",
+      "summary": "Electrospun chitosan/poly(trimethylene carbonate) (CS/PTMC) nanofibers were developed and systematically investigated in terms of fabrication, neutralization, structural characteristics, mechanical properties, surface behavior, and enzymatic degradation. Thermal and structural analyses showed that PTMC incorporation improved thermal stability and altered the crystalline organization of the CS matrix, while differential scanning calorimetry suggested the formation of PTMC-rich domains at higher PTMC content. Overall, the results demonstrate that PTMC incorporation provides an effective strategy for tailoring the morphology, structure, mechanical performance, surface properties, and degradation behavior of CS-based nanofibrous materials.",
+      "techniques": [
+        "DSC"
+      ],
+      "categories": [
+        "热安全与失效分析",
+        "高分子与复合材料"
+      ],
+      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。 可关注配方比较、结构—性能关系、固化和老化评价。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7154257516",
+      "title": "Zeolite-confined ionic liquid enables on-demand active bromine generation for thermally robust and reduced-dosage antimicrobial materials",
+      "authors": [
+        "Jingkun Zhang",
+        "Hao Ling",
+        "Haidi Liu",
+        "Yiyang Gong",
+        "Guangxin Ma",
+        "Ning Han",
+        "Hongyan He",
+        "Yunfa Chen"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Industrial Chemistry and Materials",
+      "doi": "https://doi.org/10.1039/d6im00093b",
+      "url": "https://doi.org/10.1039/d6im00093b",
+      "abstract": "Confining ionic liquids within zeolite cages activates Br − anions for in situ Br 2 generation, achieving synergistic antimicrobial efficacy with superior thermal stability and reduced dosage. Graphical abstract image partly designed using AI.",
+      "summary": "Confining ionic liquids within zeolite cages activates Br − anions for in situ Br 2 generation, achieving synergistic antimicrobial efficacy with superior thermal stability and reduced dosage. Graphical abstract image partly designed using AI.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "热安全与失效分析"
+      ],
+      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7160291946",
+      "title": "Hemicellulose integration enhances lignin valorization to sustainable high-performance potassium fulvic-like fertilizer",
+      "authors": [
+        "Kaixia Liang",
+        "Jiale Yu",
+        "Jialong Lv",
+        "Qi Tang",
+        "Zhiqian Meng",
+        "Meng Liu",
+        "Zhimin Chen",
+        "Lihang Guan"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Industrial Chemistry and Materials",
+      "doi": "https://doi.org/10.1039/d6im00110f",
+      "url": "https://doi.org/10.1039/d6im00110f",
+      "abstract": "Synthesis of sustainable high-performance lignin-based fulvic acid fertilizer via catalytic hydrothermal humification.",
+      "summary": "Synthesis of sustainable high-performance lignin-based fulvic acid fertilizer via catalytic hydrothermal humification.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "其他潜在应用"
+      ],
+      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7161043627",
+      "title": "Chiral recognition and efficient enantiopurification of l -lactic acid by diastereomeric crystallization",
+      "authors": [
+        "Yuanyuan Shen",
+        "Ying Liu",
+        "Zexiang Ding",
+        "Jiaqi Li",
+        "Rundao Chen",
+        "Feng Zhou",
+        "Lihang Chen",
+        "Sun Qimei"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Industrial Chemistry and Materials",
+      "doi": "https://doi.org/10.1039/d6im00074f",
+      "url": "https://doi.org/10.1039/d6im00074f",
+      "abstract": "Chiral aromatic amine diastereomeric crystallization of l -LA enables highly enantioselective purification, with an integrated process for efficient solvent and resolving agent recycling.",
+      "summary": "Chiral aromatic amine diastereomeric crystallization of l -LA enables highly enantioselective purification, with an integrated process for efficient solvent and resolving agent recycling.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "食品与脂质",
+        "循环利用与可持续材料"
+      ],
+      "application_hint": "可关注脂肪结晶、相变、氧化稳定性与加工窗口。 可关注回收料鉴别、组成定量、热解路线和批次稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7161941307",
+      "title": "Anisotropic crystallization kinetics and interfacial dynamics of the phase-change material Sb 2 S 3",
+      "authors": [
+        "Souvik Chakraborty",
+        "Wen-Qing Li",
+        "Yun Liu"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Materials Advances",
+      "doi": "https://doi.org/10.1039/d6ma01400c",
+      "url": "https://doi.org/10.1039/d6ma01400c",
+      "abstract": "Antimony sulfide, a crucial phase change material, undergoes heterogeneous crystallization with different crystal facets. The study finds its crystal growth is highly directional primarily controlled by atomic interfaces, rather than atomic mobility.",
+      "summary": "Antimony sulfide, a crucial phase change material, undergoes heterogeneous crystallization with different crystal facets. The study finds its crystal growth is highly directional primarily controlled by atomic interfaces, rather than atomic mobility.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "食品与脂质",
+        "新能源与储能"
+      ],
+      "application_hint": "可关注脂肪结晶、相变、氧化稳定性与加工窗口。 可关注材料筛选、热安全评价、相变储能或电池失效分析。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7165189699",
+      "title": "Enzyme-deoxygenated photoiniferter polymerization for the high-throughput discovery of ultrahigh molecular weight polymer adhesives",
+      "authors": [
+        "Sumeet Kumar Das",
+        "Lily E. Diodati",
+        "Krushna Mishra",
+        "Muskan",
+        "Amado Luis K. Orden",
+        "Prajakatta Mulay",
+        "Michael E. Harris",
+        "Brent S. Sumerlin"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Chemical Science",
+      "doi": "https://doi.org/10.1039/d6sc05848e",
+      "url": "https://doi.org/10.1039/d6sc05848e",
+      "abstract": "Despite the long-standing recognition that ultrahigh molecular weight (UHMW) polymers give rise to chain-length-derived emergent material properties, the synthesis of functional UHMW polymers remains synthetically challenging due to oxygen-mediated radical quenching and chain growth limitations in conventional polymerization methodologies. In this study, we introduce an enzyme-deoxygenated photoiniferter polymerization (Enz-PI) that eliminates oxygen sensitivity from photoiniferter polymerization by incorporating a glucose oxidase-mediated in situ oxygen-scavenging pathway. Enz-PI allows controlled synthesis of UHMW polymers with low dispersity without using specialized deoxygenation techniques, while maintaining enzyme stability for subsequent chain extension reactions. The mild, oxygen-tolerant conditions also facilitate high-throughput polymerization in low-volume formats, enabling the creation of a chemically diverse UHMW binary copolymer library. The adhesion performance characterization of these UHMW copolymers reveals composition-dependent and synergistic adhesion behaviors, highlighting the interplay between interfacial interactions and bulk energy dissipation in UHMW polymer adhesion. This work offers a framework for oxygen-tolerant access to UHMW polymers and rapid discovery of functional polymer adhesives.",
+      "summary": "Despite the long-standing recognition that ultrahigh molecular weight (UHMW) polymers give rise to chain-length-derived emergent material properties, the synthesis of functional UHMW polymers remains synthetically challenging due to oxygen-mediated radical quenching and chain growth limitations in conventional polymerization methodologies. Enz-PI allows controlled synthesis of UHMW polymers with low dispersity without using specialized deoxygenation techniques, while maintaining enzyme stability for subsequent chain extension reactions. The adhesion performance characterization of these UHMW copolymers reveals composition-dependent and synergistic adhesion behaviors, highlighting the interplay between interfacial interactions and bulk energy dissipation in UHMW polymer adhesion.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "高分子与复合材料",
+        "电子与封装"
+      ],
+      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7166813418",
+      "title": "Structural order boosts spin polarization and chiral enhancement in MOF catalysts for oxygen evolution reaction",
+      "authors": [
+        "Alessio Nicolini",
+        "Martina Campi",
+        "Anu Gupta",
+        "Lara Gigli",
+        "Valeria Iacomini",
+        "Roberto Biagi",
+        "Marco Borsari",
+        "Adele Mucci"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Inorganic Chemistry Frontiers",
+      "doi": "https://doi.org/10.1039/d6qi02239a",
+      "url": "https://doi.org/10.1039/d6qi02239a",
+      "abstract": "A Ni 2+ MOF with chiral side chains in its voids produces spin-polarized currents via CISS and has higher OER catalytic activity than its achiral analogue. This effect is stronger than in less crystalline materials embedding more chiral side chains.",
+      "summary": "A Ni 2+ MOF with chiral side chains in its voids produces spin-polarized currents via CISS and has higher OER catalytic activity than its achiral analogue. This effect is stronger than in less crystalline materials embedding more chiral side chains.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "其他潜在应用"
+      ],
+      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7167502702",
+      "title": "A generic solvothermal defluorination method for carboxylate and sulfonate PFAS",
+      "authors": [
+        "Neal Strijckmans",
+        "Wouter Stuyck",
+        "Floris Hooyberghs",
+        "Thibeau Coppée",
+        "Gjani Hulaj",
+        "Aline Lauwers",
+        "Galahad O’Rourke",
+        "Rob Ameloot"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Chemical Science",
+      "doi": "https://doi.org/10.1039/d6sc03001g",
+      "url": "https://doi.org/10.1039/d6sc03001g",
+      "abstract": "We report a solvothermal method that enables complete mineralization of structurally diverse per- and polyfluoroalkyl substances (PFAS) under substantially milder conditions than established hydrothermal treatments. The method's scope includes perfluorocarboxylic acids (PFCAs), perfluorosulfonic acids (PFSAs), and the perfluoroether carboxylic acid (PFECA) GenX. At 220 °C and with 8 M KOH, the addition of alcohol co-solvents (50 vol% methanol) markedly enhances defluorination, enabling >99% conversion of PFAS to inorganic fluoride. Performing the reactions in sealed pressure batch reactors ensures closed fluorine mass balances and prevents loss of hazardous fluorinated gases, allowing complete recovery of inorganic fluoride. Alcohol co-solvents promote mineralization through a dual role by enhancing retention of volatile fluorinated intermediates in the reactive liquid phase and enabling hydride-assisted degradation pathways. The method is further demonstrated on PFAS-loaded granular activated carbon (GAC), achieving high mineralization yields in a real-life waste matrix. Combined multinuclear NMR, FTIR and chromatographic analyses identify in detail intermediates and reaction networks in this PFAS destruction approach.",
+      "summary": "We report a solvothermal method that enables complete mineralization of structurally diverse per- and polyfluoroalkyl substances (PFAS) under substantially milder conditions than established hydrothermal treatments. The method's scope includes perfluorocarboxylic acids (PFCAs), perfluorosulfonic acids (PFSAs), and the perfluoroether carboxylic acid (PFECA) GenX. The method is further demonstrated on PFAS-loaded granular activated carbon (GAC), achieving high mineralization yields in a real-life waste matrix.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "电子与封装",
+        "热安全与失效分析"
+      ],
+      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注分解起始、反应顺序、放热风险与寿命预测。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7169659963",
+      "title": "VAR fabric chemically anchored onto covalently multi-modified carbon nanotubes with improved ultraviolet-shielding and antibacterial properties",
+      "authors": [
+        "Rubén Cantón-Vitoria",
+        "Efstathios Tonis",
+        "Antonia Kagkoura",
+        "Nikolaos S. Heliopoulos",
+        "Raúl Arenal",
+        "Georgios C. Vougioukalakis",
+        "Nikos Tagmatarchis"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Nanoscale",
+      "doi": "https://doi.org/10.1039/d6nr03364d",
+      "url": "https://doi.org/10.1039/d6nr03364d",
+      "abstract": "In this study, we functionalized multi-walled carbon nanotubes (MWCNTs) using diazonium salts with three different components, each terminating in distinct amine-protected groups. This approach allows for selective deprotection and subsequent functionalization with target molecules. Specifically, after the first and second deprotection steps, the amines were coupled with benzotriazole and employed as nucleation centers for the growth of silver nanoparticles, respectively. The subsequent deprotected sites on multi-modified MWCNTs were able to react with VAR fabrics, specifically with the cellulose component. The resulting material is a hybrid in which all the target species are covalently bound, coating and interconnecting the VAR fibers. IR and Raman spectroscopy proved to be essential for understanding the chemical nature, while TEM and EDX revealed the morphology of the material. The resulting functionalized VAR fabric exhibits remarkable properties, including movement tracking, hydrophobicity, and preservation of the mechanical strength as well as thermal stability due to the presence of MWCNTs, UV shielding provided by benzotriazole, and antibacterial activity enhanced by silver nanoparticles. The ultimate strength and IR spectroscopy, employed as representative evaluation techniques, confirm the stability of the material for three years and after a washing cycle of 6 hours at 80 °C, while the retention of Ag nanoparticles was confirmed by SEM imaging. This modified VAR fabric is of great interest for the fabrication of textiles designed for harsh conditions, such as sports apparel, as it helps preserve the textile integrity and contributes to the protection of users through its multifunctional properties.",
+      "summary": "In this study, we functionalized multi-walled carbon nanotubes (MWCNTs) using diazonium salts with three different components, each terminating in distinct amine-protected groups. The resulting functionalized VAR fabric exhibits remarkable properties, including movement tracking, hydrophobicity, and preservation of the mechanical strength as well as thermal stability due to the presence of MWCNTs, UV shielding provided by benzotriazole, and antibacterial activity enhanced by silver nanoparticles. The ultimate strength and IR spectroscopy, employed as representative evaluation techniques, confirm the stability of the material for three years and after a washing cycle of 6 hours at 80 °C, while the retention of Ag nanoparticles was confirmed by SEM imaging.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "热安全与失效分析",
+        "高分子与复合材料"
+      ],
+      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。 可关注配方比较、结构—性能关系、固化和老化评价。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7204848442",
+      "title": "Predictive design of greener ultrafast chromatography for accelerated discovery and development chemistry",
+      "authors": [
+        "Devin M. Makey",
+        "Rodell C. Barrientos",
+        "Andrew McGrath",
+        "Dan Lehnherr",
+        "Andrew N. Singh",
+        "Eli J. Larson",
+        "Emmanuel Appiah‐Amponsah",
+        "Erik L. Regalado"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "RSC Sustainability",
+      "doi": "https://doi.org/10.1039/d6su00712k",
+      "url": "https://doi.org/10.1039/d6su00712k",
+      "abstract": "Predictive in silico retention modeling enables streamlined design of ultrafast chromatographic methods, reducing experimental method development, solvent consumption, instrument time, and energy use while preserving critical analytical information.",
+      "summary": "Predictive in silico retention modeling enables streamlined design of ultrafast chromatographic methods, reducing experimental method development, solvent consumption, instrument time, and energy use while preserving critical analytical information.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "其他潜在应用"
+      ],
+      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7211931825",
+      "title": "Photothermally curable dual-dynamic-bond self-healing elastomers for high-toughness DLP 3D printing",
+      "authors": [
+        "Tongyi Wu",
+        "Ruiqi Liang",
+        "Meng Wang",
+        "Qiaoling Zhang",
+        "Rong Li",
+        "Zhiwei Zhang",
+        "Qiu Chen",
+        "Guoqiao Lai"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Industrial Chemistry and Materials",
+      "doi": "https://doi.org/10.1039/d6im00214e",
+      "url": "https://doi.org/10.1039/d6im00214e",
+      "abstract": "High-strength and tough self-healing elastomers for DLP 3D printing constructed via photothermal stepwise curing with dual dynamic covalent bonds and hierarchical hydrogen bond networks.",
+      "summary": "High-strength and tough self-healing elastomers for DLP 3D printing constructed via photothermal stepwise curing with dual dynamic covalent bonds and hierarchical hydrogen bond networks.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "高分子与复合材料"
+      ],
+      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7212164175",
+      "title": "Synergistic ionic cross-linking and DOPO-derived phase protection for mechanically robust and fire-safe poly(thioctic acid) supramolecular networks",
+      "authors": [
+        "Zichuan Zhang",
+        "Jingwen Wang",
+        "Xinyuan Wang",
+        "Yan Wu",
+        "Bin Zou",
+        "Yifan Zhou",
+        "Longfei Han",
+        "Yapeng Zheng"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "RSC Applied Interfaces",
+      "doi": "https://doi.org/10.1039/d6lf00247a",
+      "url": "https://doi.org/10.1039/d6lf00247a",
+      "abstract": "A poly(thioctic acid) supramolecular network is engineered via ionic cross-linking and DOPO incorporation, delivering enhanced mechanical robustness and fire safety through stronger intermolecular interactions and protective char formation.",
+      "summary": "A poly(thioctic acid) supramolecular network is engineered via ionic cross-linking and DOPO incorporation, delivering enhanced mechanical robustness and fire safety through stronger intermolecular interactions and protective char formation.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "热安全与失效分析"
+      ],
+      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7213322190",
+      "title": "Nitrile geometry as an architectural code for Cu 10 nanocluster metal–organic frameworks",
+      "authors": [
+        "Ayumu Kondo",
+        "Riki Nakatani",
+        "Sreelakshmi K. S.",
+        "Tsukasa Irie",
+        "Yunosuke Arai",
+        "Yuya Sugawara",
+        "Tokuhisa Kawawaki",
+        "Saikat Das"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Nanoscale",
+      "doi": "https://doi.org/10.1039/d6nr03513b",
+      "url": "https://doi.org/10.1039/d6nr03513b",
+      "abstract": "Atomically precise nanoclusters offer molecularly defined metal architectures, yet their conversion into extended frameworks remains difficult because reticulation must impose long-range order without erasing the structural adaptability of the multinuclear node. Here, we show that nitrile geometry can function as an architectural code for Cu10 nanocluster metal-organic frameworks (NCMOFs). Rather than relying on conventional pyridyl donors, we employ sterically minimal aryl nitriles that combine distinct donor-electronic characteristics with sharply defined coordination vectors. Natural population analysis confirms that nitrile N atoms possess less negative partial charges than representative pyridyl donors, consistent with distinct localized electronic environments rather than directly establishing relative Lewis basicity or Cu-N bond strength. Using terephthalonitrile (TPN), isophthalonitrile (IPN), and 1,3,5-tricyanobenzene (TCB), we obtain four crystallographically distinct frameworks-Cu10TPN-1D, Cu10IPN-2D, Cu10IPN-1D, and Cu10TCB-2D-through diffusion-controlled assembly of a common Cu-thiolate precursor. Single-crystal structures reveal that the Cu-N interface remains comparatively constrained, while Cu⋯Cu, Cu-S, and especially Cu-O metrics reorganize to accommodate different linker vectors and lattice demands. Strikingly, the same 120° IPN linker affords either 1D or 2D connectivity under different crystallization conditions, demonstrating that linker geometry defines an accessible connectivity landscape rather than a predetermined topology. These results establish a broader design principle for NCMOFs: directional information can be encoded in a geometrically precise nitrile linker, while structural compliance is retained within the nanocluster node, enabling adaptive multinuclear units to translate molecular geometry into distinct reticular states.",
+      "summary": "Atomically precise nanoclusters offer molecularly defined metal architectures, yet their conversion into extended frameworks remains difficult because reticulation must impose long-range order without erasing the structural adaptability of the multinuclear node. Single-crystal structures reveal that the Cu-N interface remains comparatively constrained, while Cu⋯Cu, Cu-S, and especially Cu-O metrics reorganize to accommodate different linker vectors and lattice demands. These results establish a broader design principle for NCMOFs: directional information can be encoded in a geometrically precise nitrile linker, while structural compliance is retained within the nanocluster node, enabling adaptive multinuclear units to translate molecular geometry into distinct reticular states.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "电子与封装",
+        "食品与脂质"
+      ],
+      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注脂肪结晶、相变、氧化稳定性与加工窗口。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7213969462",
+      "title": "A hybrid degradable fixation system integrating 3D-printed anchors and melatonin-releasing nanofibers for osteoporotic bone",
+      "authors": [
+        "Cheng-Ying Liu",
+        "Wakako Araki",
+        "Man-Chen Hsu",
+        "Thi My Huyen Nguyen",
+        "Yung-Heng Hsu"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "RSC Applied Polymers",
+      "doi": "https://doi.org/10.1039/d6lp00265j",
+      "url": "https://doi.org/10.1039/d6lp00265j",
+      "abstract": "A hybrid fixation system integrating 3D-printed PLA anchors and melatonin-releasing PLGA nanofibers significantly enhances pedicle screw pull-out strength in osteoporotic bone while providing sustained drug release.",
+      "summary": "A hybrid fixation system integrating 3D-printed PLA anchors and melatonin-releasing PLGA nanofibers significantly enhances pedicle screw pull-out strength in osteoporotic bone while providing sustained drug release.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "高分子与复合材料",
+        "医药与生物材料"
+      ],
+      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注晶型、相容性、变性、冻干或材料稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7214054497",
+      "title": "Cooperation of tunable surface affinity and local flexibility for gas capture",
+      "authors": [
+        "Peng Tan",
+        "Yuanyuan Han",
+        "Qian Song",
+        "Zhou Jiang",
+        "Yu-Tao Pan",
+        "Yu-Fei Zang",
+        "Xin-Cheng Meng",
+        "Hao Xue"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Industrial Chemistry and Materials",
+      "doi": "https://doi.org/10.1039/d5im00160a",
+      "url": "https://doi.org/10.1039/d5im00160a",
+      "abstract": "Light-responsive Rh-MOPs leverage azobenzene isomerization and long-chain-induced flexibility to reversibly tune C 3 H 6 affinity, achieving efficient adsorption modulation for propylene capture.",
+      "summary": "Light-responsive Rh-MOPs leverage azobenzene isomerization and long-chain-induced flexibility to reversibly tune C 3 H 6 affinity, achieving efficient adsorption modulation for propylene capture.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "电子与封装"
+      ],
+      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -7236,480 +7727,6 @@
         "高分子与复合材料"
       ],
       "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。 可关注配方比较、结构—性能关系、固化和老化评价。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225988061",
-      "title": "Dual‐Component Phytic Acid/Gallic Acid System for Enhancing Flame Retardancy and Multifunctional Packaging Performance of Polyvinyl Alcohol Films",
-      "authors": [
-        "Dengwang Lai",
-        "Mengyao Nan",
-        "Cheng Cao",
-        "Wang Yin",
-        "Yuejun Liu",
-        "Jun Yang"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Journal of Applied Polymer Science",
-      "doi": "https://doi.org/10.1002/app.71800",
-      "url": "https://doi.org/10.1002/app.71800",
-      "abstract": "ABSTRACT Although polyvinyl alcohol (PVA) exhibits excellent film‐forming ability, transparency, and biodegradability, its inherent flammability limits its applications. In this study, phytic acid (PA) and gallic acid (GA) were employed as a synergistic flame‐retardant system to prepare flame‐retardant PVA composite films via solution blending. The flame‐retardant properties and underlying mechanisms of the films were systematically investigated and characterized via limiting oxygen index (LOI), UL‐94 vertical burning tests, thermogravimetric analysis (TG), cone calorimetry (FTT), scanning electron microscopy (SEM), Raman spectroscopy, and related techniques. At a PA:GA mass ratio of 3:1, the composite film achieved a UL‐94 VTM‐0 rating at a total loading as low as 10 wt%. At the highest loading tested (20 wt%), the LOI reached 47%, the peak heat release rate decreased by 81.2% relative to neat PVA, and the char residue at 600°C increased to 28.8%. Mechanistically, PA and GA enable a spatially differentiated mechanism involving “condensed‐phase char formation” and “gas‐phase flame inhibition,” as well as a temporally coordinated sequence of “char formation followed by flame suppression,” thereby enhancing the flame retardancy of the composite films. The composite film also exhibited a transmittance of 94.9% at 550 nm, an elongation at break of 590.207%, and the PA/GA system showed antibacterial activity against Escherichia coli .",
-      "summary": "ABSTRACT Although polyvinyl alcohol (PVA) exhibits excellent film‐forming ability, transparency, and biodegradability, its inherent flammability limits its applications. The flame‐retardant properties and underlying mechanisms of the films were systematically investigated and characterized via limiting oxygen index (LOI), UL‐94 vertical burning tests, thermogravimetric analysis (TG), cone calorimetry (FTT), scanning electron microscopy (SEM), Raman spectroscopy, and related techniques. The composite film also exhibited a transmittance of 94.9% at 550 nm, an elongation at break of 590.207%, and the PA/GA system showed antibacterial activity against Escherichia coli .",
-      "techniques": [
-        "DSC",
-        "TGA"
-      ],
-      "categories": [
-        "热安全与失效分析",
-        "高分子与复合材料"
-      ],
-      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。 可关注配方比较、结构—性能关系、固化和老化评价。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225990174",
-      "title": "Vertical Microbial Stratification in a Three-Layer Biotrickling Filter Strengthens Simultaneous Anammox and Denitrification for Synergistic Decontamination of Trimethylamine and Nitric Oxide in Combustion Flue-Gas-Heated Sludge-Drying Off-Gas",
-      "authors": [
-        "Yuan Zeng",
-        "Xiu-Qin Tan",
-        "Jia-Hua Wu",
-        "Lulu Sun",
-        "Han-Biao Yang",
-        "Zhen‐Shan Huang",
-        "She-Jun Chen",
-        "Zaishan Wei"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "ACS ES&T Engineering",
-      "doi": "https://doi.org/10.1021/acsestengg.6c00614",
-      "url": "https://doi.org/10.1021/acsestengg.6c00614",
-      "abstract": "Abstract Co-treatments of trimethylamine (TMA) and nitric oxide (NO) in sludge drying off-gas receive little attention. Hitherto, TMA biofiltration shows limited nitrogen elimination; microbial collaboration in biofilters is conventionally attributed to horizontal biofilm stratification. This work elucidates vertical microbial stratification-driven simultaneous anammox-denitrification (SAD) in a three-layer biotrickling filter for decontamination of TMA and NO (loads: 44 gTMA m–3 h–1, 219 gNO m–3 h–1; 2–8% O2). Optimal removal efficiency of TMA and NO at 2% O2 attained 99% and 96%, respectively, equivalent to 71% and 29%, 25% and 38%, and 3% and 29% at the bottom, middle, and top layers. 91% of C and 99% of N were mineralized to CO2 and N2. From bottom to top, TMA declined but NO enhanced in performance, causing a C/N drop; dominant genera shifted from TMA-degrading denitrifiers to anammox bacteria; O2 mass transfer weakened; TMA removal pathway shifted from aerobic degradation to denitrifying degradation, while that of NO shifted from denitrification to anammox. These effects became more prominent at lower O2 levels. Along bed height, denitrification and anammox sequentially played leading roles in SAD: TMA was degraded to CO2 and NH3 with O2 then NO; NO was reduced to N2 with TMA then NH3. Vertical stratification gradually upgraded the removal progress toward thorough decontamination. This study provides new insights that vertical stratification can act as a driving force of functional synergy in biofiltration systems.",
-      "summary": "Abstract Co-treatments of trimethylamine (TMA) and nitric oxide (NO) in sludge drying off-gas receive little attention. Hitherto, TMA biofiltration shows limited nitrogen elimination; microbial collaboration in biofilters is conventionally attributed to horizontal biofilm stratification. From bottom to top, TMA declined but NO enhanced in performance, causing a C/N drop; dominant genera shifted from TMA-degrading denitrifiers to anammox bacteria; O2 mass transfer weakened; TMA removal pathway shifted from aerobic degradation to denitrifying degradation, while that of NO shifted from denitrification to anammox.",
-      "techniques": [
-        "TMA"
-      ],
-      "categories": [
-        "热安全与失效分析"
-      ],
-      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225992236",
-      "title": "Digital health interventions for promoting physical activity and improving anthropometric indicators in postpartum women: a systematic review and meta-analysis",
-      "authors": [
-        "Liting Song",
-        "Meng Gao",
-        "Hongfei Dong",
-        "Jia Li",
-        "Xinyue Yan",
-        "Xiaochen Fu",
-        "Liquan Yin",
-        "Zhuo Xu"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Frontiers in Medicine",
-      "doi": "https://doi.org/10.3389/fmed.2026.1954265",
-      "url": "https://doi.org/10.3389/fmed.2026.1954265",
-      "abstract": "Background The postpartum period is often characterized by insufficient physical activity and unfavorable anthropometric changes, which may increase women's long-term health risks. Digital health interventions (DHIs) represent a flexible and accessible strategy for promoting healthy behaviors during this period. However, their effectiveness in improving physical activity and anthropometric outcomes among postpartum women remains uncertain. Methods PubMed, Web of Science, Embase, Scopus, and the Cochrane Library were systematically searched from inception to March 25, 2026. Randomized controlled trials were eligible if they evaluated DHIs in postpartum women and reported at least one physical activity-related or anthropometric outcome. Random-effects meta-analyses were conducted, and pooled effect estimates were expressed as standardized mean differences (SMDs) with 95% confidence intervals (CIs). Results Twenty-one trials involving 4,121 participants were included. DHIs were associated with a small increase in moderate-to-vigorous physical activity (MVPA; SMD = 0.21, 95% CI: 0.07 to 0.34) and reductions in body weight (SMD = −0.36, 95% CI: −0.55 to −0.17), body mass index (BMI; SMD = −0.45, 95% CI: −0.83 to −0.07), waist circumference (SMD = −0.34, 95% CI: −0.59 to −0.08), and waist-to-hip ratio (SMD = −0.59, 95% CI: −1.05 to −0.11). No statistically significant effects were observed for total physical activity (TPA; SMD = 0.14, 95% CI: −0.00 to 0.29) or physical activity self-efficacy (SMD = −0.04, 95% CI: −0.25 to 0.17), although evidence for these outcomes was limited. Exploratory subgroup analyses suggested potential improvements in MVPA and BMI with human-assisted interventions and reductions in weight-related outcomes with certain intervention types. However, these findings should be interpreted cautiously. Conclusion DHIs may provide a flexible and accessible approach to increasing MVPA and improving selected anthropometric outcomes among postpartum women. However, the observed effects were generally modest, and the certainty of evidence varied across outcomes, with substantial heterogeneity in several analyses. Further high-quality RCTs with larger sample sizes and longer follow-up periods are needed to confirm these findings and determine the optimal intervention components and long-term effectiveness of DHIs. Systematic Review Registration https://www.crd.york.ac.uk/PROSPERO/view/CRD420261346240 , PROSPERO identifier CRD420261346240.",
-      "summary": "Background The postpartum period is often characterized by insufficient physical activity and unfavorable anthropometric changes, which may increase women's long-term health risks. Results Twenty-one trials involving 4,121 participants were included. Exploratory subgroup analyses suggested potential improvements in MVPA and BMI with human-assisted interventions and reductions in weight-related outcomes with certain intervention types.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "其他潜在应用"
-      ],
-      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225992870",
-      "title": "Chromium pollution and its effects on soil health, microbial diversity, and sugarcane production in the Vellore sugarcane belt: a metagenomic and geochemical assessment",
-      "authors": [
-        "Gowtham Sornam",
-        "M. P. Sugumaran",
-        "Ettiyagounder Parameswari",
-        "A. R. U. Pragadeesh",
-        "Thangavel Kalaiselvi",
-        "Rajaprakasam Sudhagar",
-        "M Elayarajan",
-        "K M Selva"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "World Journal of Microbiology and Biotechnology",
-      "doi": "https://doi.org/10.1007/s11274-026-05402-1",
-      "url": "https://doi.org/10.1007/s11274-026-05402-1",
-      "abstract": "Abstract Disposal of tannery effluent has elevated soil chromium (Cr) across the Vellore sugarcane belt of southern India, yet its integrated consequences for soil health, bacterial communities and sugarcane productivity remain poorly characterised. Nine composite soil samples from a recognised tannery-affected belt were pre-stratified into High, Low and Near-threshold Cr sites. Soils and irrigation water were geochemically characterised for total and speciated heavy metals and profiled by full length (V1-V9) 16​S rRNA gene amplicon sequencing on an Oxford Nanopore GridION. Soil total Cr increased from 29.10 ± 0.14 to 180.51 ± 2.95 mg kg − 1 , the alkaline-extractable Cr (VI) fraction rising from 2.92 ± 0.09 to 52.07 ± 0.11 mg kg⁻¹ and co-occurring Cd and Ni increasing across strata. Soil pH shifted alkaline (7.74 to 8.48), organic carbon declined by up to 31.7% and exchangeable Ca and Mg by up to 40.4%. Tissue Cr followed root > shoot > leaf but peaked at Near-threshold rather than High Cr sites, indicating bioavailability-driven uptake. Cane and stalk fresh weight declined 25.8–31.3% at High Cr sites, whereas sucrose, Brix, purity and fibre remained largely unchanged. Alpha diversity followed a threshold structured rather than linear dose response, with observed richness in High Cr levels reduced to 74–76% that in Low Cr levels alongside parallel declines in Shannon diversity and Pielou’s evenness. NMDS resolved three non-overlapping community clusters. A Cr-resilient core ( Sphingomonas panacis , Nitrospira lenta ) persisted alongside elevated prediction of azoR/acpD and chrA abundance, defining a chromium-tolerance signature in tannery-impacted sugarcane soils.",
-      "summary": "Abstract Disposal of tannery effluent has elevated soil chromium (Cr) across the Vellore sugarcane belt of southern India, yet its integrated consequences for soil health, bacterial communities and sugarcane productivity remain poorly characterised. NMDS resolved three non-overlapping community clusters. A Cr-resilient core ( Sphingomonas panacis , Nitrospira lenta ) persisted alongside elevated prediction of azoR/acpD and chrA abundance, defining a chromium-tolerance signature in tannery-impacted sugarcane soils.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "高分子与复合材料",
-        "医药与生物材料"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注晶型、相容性、变性、冻干或材料稳定性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225994984",
-      "title": "Efficient and Reusable Polymer Supported Copper(II) and Vanadium(IV) Complexes of 4-(Furan-2-ylmethyleneamino)benzoic Acid as Catalysts for the Oxidation of Phenol",
-      "authors": [
-        "Umesh Kumar",
-        "Praveen Kumar Gupta",
-        "Amit Kumar"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Asian Journal of Chemistry",
-      "doi": "https://doi.org/10.14233/ajchem.2026.36990",
-      "url": "https://doi.org/10.14233/ajchem.2026.36990",
-      "abstract": "This study reports the synthesis, characterization and catalytic evaluation of polymer supported Cu(II) and V(IV) complexes for the oxidation of phenol. The heterogeneous catalysts were prepared by covalently immobilizing 4-(furan-2-ylmethyleneamino)benzoic acid onto chloromethylated polystyrene followed by coordination with the respective metal ions. Elemental analysis, spectroscopic characterization and ligand-to-metal stoichiometry confirmed successful complex formation, with metal loadings of 1.40-1.41 mmol g–1. The vanadium complex exhibited square-pyramidal geometry with a V=O bond, while the copper complex having a square-planar geometry. The catalytic activity was evaluated using H2O2 and tert.-butyl hydroperoxide (TBHP) as oxidants under varying reaction conditions. The Cu(II) catalyst with TBHP achieved a maximum phenol conversion of 94.9% and catechol selectivity of 76.3% under optimized conditions. X-ray diffraction, BET analysis, and thermogravimetric analysis revealed a predominantly amorphous, mesoporous structure with a specific surface area of 54.05 m2 g–1 and thermal stability up to approximately 335 ºC. Spectroscopic analysis confirmed structural stability after repeated catalytic use, while atomic absorption spectroscopy revealed negligible metal leaching over five cycles. These results establish the potential of polymer-supported Cu(II) and V(IV) complexes as reusable heterogeneous catalysts for phenol oxidation.",
-      "summary": "The catalytic activity was evaluated using H2O2 and tert.-butyl hydroperoxide (TBHP) as oxidants under varying reaction conditions. X-ray diffraction, BET analysis, and thermogravimetric analysis revealed a predominantly amorphous, mesoporous structure with a specific surface area of 54.05 m2 g–1 and thermal stability up to approximately 335 ºC. Spectroscopic analysis confirmed structural stability after repeated catalytic use, while atomic absorption spectroscopy revealed negligible metal leaching over five cycles.",
-      "techniques": [
-        "TGA"
-      ],
-      "categories": [
-        "高分子与复合材料",
-        "热安全与失效分析"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注分解起始、反应顺序、放热风险与寿命预测。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225995670",
-      "title": "Management Control Optimization under Managerial Overconfidence: A Principal–Agent Model of Business Development Decisions",
-      "authors": [
-        "Yu-Min Wei"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Journal of Decision Science and Optimization",
-      "doi": "https://doi.org/10.55578/jdso.2611.012",
-      "url": "https://doi.org/10.55578/jdso.2611.012",
-      "abstract": "Business development decisions require resource commitments under uncertain opportunity quality, giving managerial judgment a central role in investment evaluation. This study develops an agency model to examine how managerial overconfidence shapes optimal incentive intensity and monitoring intensity. A behavioral parameter captures the manager's overestimation of opportunity value, while the board anticipates the investment response and selects both control instruments. Equilibrium analysis examines how biased beliefs, environmental uncertainty, effort costs, and monitoring costs influence control choices. Overconfidence raises perceived investment returns and increases managerial effort for given control choices. Comparative statics suggest that stronger bias reduces optimal incentive intensity and increases optimal monitoring intensity. Inflated expectations provide investment motivation and reduce the need for financial rewards. Monitoring reduces evaluation error losses outside the compensation measure. Numerical illustrations show lower optimal incentive shares and higher monitoring intensity as overconfidence increases. These findings connect managerial cognition with endogenous control design and clarify how behavioral and informational conditions shape business development decisions. The model distinguishes the motivational effects of overconfidence from evaluation losses outside compensation measures and characterizes the optimal control response to each effect.",
-      "summary": "Business development decisions require resource commitments under uncertain opportunity quality, giving managerial judgment a central role in investment evaluation. Numerical illustrations show lower optimal incentive shares and higher monitoring intensity as overconfidence increases. These findings connect managerial cognition with endogenous control design and clarify how behavioral and informational conditions shape business development decisions.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "其他潜在应用"
-      ],
-      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225996074",
-      "title": "Nutritional, Structural, Thermal and Bioactive Characterization of Drynaria quercifolia (L.) J.Sm Rhizome",
-      "authors": [
-        "J. Divya Pramitha",
-        "P. A. Raajeswari"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Asian Journal of Dairy and Food Research",
-      "doi": "https://doi.org/10.18805/ajdfr.dr-2533",
-      "url": "https://doi.org/10.18805/ajdfr.dr-2533",
-      "abstract": "Background: Drynaria quercifolia (L.) J.Sm. (Polypodiaceae) is an ethnomedicinally significant pteridophyte traditionally associated with anti-inflammatory, antioxidant, anticancer and anti-rheumatic properties owing to its diverse bioactive constituents. Methods: This study comprehensively characterized Drynaria quercifolia Rhizome Powder (DQRP) by evaluating its nutritional composition, fatty acids, bioactive constituents, anti-nutritional factors, structural and thermal characteristics. Result: DQRP exhibited a favourable nutritional composition, with considerable protein, soluble and insoluble fibre and carbohydrate content, together with notable levels of vitamin C and vitamin E. Fatty acid analysis revealed palmitic acid and linoleic acid as the major fatty acid methyl esters. DQRP also exhibited appreciable flavonoid, phenolic and terpenoid content, while anti-nutritional factors were present at levels comparable to those reported for other plant-based foods. Structural analysis (FTIR) indicated bands characteristic of functional groups associated with alcohols, phenols, carboxylic acids and aromatic compounds, while thermal analysis showed moderate thermal stability. FESEM revealed an irregular, fibrous and layered morphology indicative of a porous structure that may be favourable for food applications. These findings represent a preliminary investigation of DQRP as a potential ingredient source for future functional food formulation studies.",
-      "summary": "Fatty acid analysis revealed palmitic acid and linoleic acid as the major fatty acid methyl esters. Structural analysis (FTIR) indicated bands characteristic of functional groups associated with alcohols, phenols, carboxylic acids and aromatic compounds, while thermal analysis showed moderate thermal stability. FESEM revealed an irregular, fibrous and layered morphology indicative of a porous structure that may be favourable for food applications.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "食品与脂质",
-        "热安全与失效分析"
-      ],
-      "application_hint": "可关注脂肪结晶、相变、氧化稳定性与加工窗口。 可关注分解起始、反应顺序、放热风险与寿命预测。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225996259",
-      "title": "Thiazole-functionalized copolymer‑mediated interfacial engineering towards high‑performance SBR/Kaolin composites",
-      "authors": [
-        "Mengyue Liu",
-        "Lei Huang",
-        "Peisheng Liu",
-        "Weihao Ge",
-        "Yixin Xiang"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Journal of Materials Science Materials in Engineering",
-      "doi": "https://doi.org/10.1186/s40712-026-00642-3",
-      "url": "https://doi.org/10.1186/s40712-026-00642-3",
-      "abstract": "Abstract To address the pronounced particle agglomeration and poor interfacial compatibility of kaolin in elastomer systems, poly(isoprene- co -4-methyl-5-vinylthiazole) (PIPMVT) was synthesized via free-radical polymerization. Based on performance optimization, the copolymer with an MVT : IP feed molar ratio of 20 : 80 and an M n of 14 kDa was identified as optimal, and modified kaolin (PM-Kaolin) was prepared by spray-coating PIPMVT onto the kaolin surface. During the thermo-vulcanization process, the isoprene double bonds in the copolymer can graft onto the rubber backbone. Meanwhile, the thiazole units interact with the kaolin surface and act synergistically with the isoprene segments, thereby forming an interfacial mediator between kaolin and styrene-butadiene rubber (SBR). The effects of PIPMVT on the vulcanization characteristics, mechanical properties, filler dispersion, and viscoelastic behavior of SBR composites were systematically investigated. The results demonstrated that PIPMVT significantly improved the dispersion of kaolin and its interfacial compatibility within the SBR matrix, effectively suppressing filler agglomeration. At a loading of 50 phr, the tensile strength of the SBR/PM-Kaolin composite reached 11.50 MPa, representing a 51.3% increase over the unmodified system. Dynamic mechanical analysis further reveals that the modified composite exhibits improved viscoelastic stability. Significant improvements in stress relaxation were observed.",
-      "summary": "Abstract To address the pronounced particle agglomeration and poor interfacial compatibility of kaolin in elastomer systems, poly(isoprene- co -4-methyl-5-vinylthiazole) (PIPMVT) was synthesized via free-radical polymerization. The results demonstrated that PIPMVT significantly improved the dispersion of kaolin and its interfacial compatibility within the SBR matrix, effectively suppressing filler agglomeration. Dynamic mechanical analysis further reveals that the modified composite exhibits improved viscoelastic stability.",
-      "techniques": [
-        "DMA"
-      ],
-      "categories": [
-        "高分子与复合材料"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225997540",
-      "title": "Conformation-selective inhibition and destabilisation of MERS-CoV papain-like protease by the flavonol fisetin: an integrated in vitro and in silico study",
-      "authors": [
-        "Ahmed L. Alaofi",
-        "Mudassar Shahid"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Frontiers in Chemistry",
-      "doi": "https://doi.org/10.3389/fchem.2026.1908412",
-      "url": "https://doi.org/10.3389/fchem.2026.1908412",
-      "abstract": "Background Middle East respiratory syndrome coronavirus (MERS-CoV) continues to cause sporadic zoonotic infections with a case-fatality rate of approximately 35%, with recent 2025 surveillance confirming ongoing activity internationally. No specific antivirals or vaccines have been approved. Viral papain-like protease (PLpro) is essential for polyprotein processing making it a high-priority biochemical lead. Fisetin has been tested in clinical trials for its senolytic and anti-inflammatory activity and has demonstrated inhibitory activity against other coronavirus enzymes. However, it has not been evaluated as inhibitor for MERS-CoV PLpro. This study investigates fisetin as a novel MERS-CoV PLpro inhibitor. Methods Recombinant MERS-CoV PLpro was expressed in E. coli BL21 (DE3) and purified by Ni-NTA chromatography. Fisetin’s inhibitory potency was quantified by fluorogenic protease assay (Z-RLRGG-AMC substrate) and thermal shift assay (TSA). The binding interface was characterised by 100 ns all-atom MD simulations from both closed and open PLpro conformations, and independently cross-validated by AI co-folding using Boltz-2. Results Fisetin inhibited MERS-CoV PLpro with an IC 50 of 40.58 µM. TSA revealed concentration-dependent destabilisation (ΔTm −7.66 to −20.09 °C), a signature distinct from our previously characterised inhibitors. Contact frequency analysis localised stable fisetin engagement to a catalytic-domain pocket (residues 164–209; frequency 0.71–1.00) enclosed, while open conformation showed only diffuse surface sampling. Boltz-2 independently placed fisetin at the same pocket, with five of six predicted contacts overlapping the MD set (Jaccard 0.545; Spearman ρ = 0.43, p < 10 −15 ). Conclusion Fisetin is a dietary-derived MERS-CoV PLpro inhibitor engaging a catalytic-domain pocket distinct from the binding regions identified for our previously characterised inhibitors. Available human safety and pharmacokinetic data support further investigation of fisetin, particularly through cellular antiviral validation, formulation optimization, and combination studies.",
-      "summary": "Background Middle East respiratory syndrome coronavirus (MERS-CoV) continues to cause sporadic zoonotic infections with a case-fatality rate of approximately 35%, with recent 2025 surveillance confirming ongoing activity internationally. TSA revealed concentration-dependent destabilisation (ΔTm −7.66 to −20.09 °C), a signature distinct from our previously characterised inhibitors. Contact frequency analysis localised stable fisetin engagement to a catalytic-domain pocket (residues 164–209; frequency 0.71–1.00) enclosed, while open conformation showed only diffuse surface sampling.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "热安全与失效分析",
-        "食品与脂质"
-      ],
-      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。 可关注脂肪结晶、相变、氧化稳定性与加工窗口。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225997637",
-      "title": "Engineering Surface Reconstruction of Perovskite Oxides through Vanadium Doping and Alkalinity Regulation for Enhanced Oxygen Evolution",
-      "authors": [
-        "Guohang Duan",
-        "Zhengsen Wang",
-        "Minjing Zhao",
-        "Kaiyue Zhu",
-        "Weishen Yang"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "ACS Materials Au",
-      "doi": "https://doi.org/10.1021/acsmaterialsau.6c00189",
-      "url": "https://doi.org/10.1021/acsmaterialsau.6c00189",
-      "abstract": "Abstract Lattice oxygen participation in perovskite electrocatalysts can significantly enhance oxygen evolution reaction (OER) activity, yet it often compromises long-term durability due to severe surface reconstruction and bulk degradation. Here, we deliberately engineer surface reconstruction to reconcile activity and stability by preconstructing a highly active and robust (oxy)hydroxide layer on a perovskite oxide. A vanadium-doped perovskite, SrFe0.25Co0.25Ni0.18V0.02Mo0.3O3 (SFCNM-V0.02), is rationally designed, in which V-doping facilitates rapid OH–-induced reconstruction. Preimmersion in concentrated KOH accelerates the formation of a dense and stable amorphous (oxy)hydroxide layer that suppresses bulk dissolution while serving as the dominant catalytic active phase. Consequently, SFCNM-V0.02 delivers a low overpotential of 265 mV at 10 mA cm–2 and exceptional operational stability exceeding 1100 h in 1 M KOH. Furthermore, by correlating the degree of surface reconstruction with catalytic activity, we analyzed the origin of the pH-dependent variation observed in this work, which provides useful implications for appropriately evaluating pH-dependent behaviors in electrocatalysis. This work demonstrates that controlled surface reconstruction fundamentally governs OER performance in perovskite oxides and provides practical design principles for durable, high-efficiency OER electrocatalysts.",
-      "summary": "Abstract Lattice oxygen participation in perovskite electrocatalysts can significantly enhance oxygen evolution reaction (OER) activity, yet it often compromises long-term durability due to severe surface reconstruction and bulk degradation. Consequently, SFCNM-V0.02 delivers a low overpotential of 265 mV at 10 mA cm–2 and exceptional operational stability exceeding 1100 h in 1 M KOH. This work demonstrates that controlled surface reconstruction fundamentally governs OER performance in perovskite oxides and provides practical design principles for durable, high-efficiency OER electrocatalysts.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "电子与封装",
-        "热安全与失效分析"
-      ],
-      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注分解起始、反应顺序、放热风险与寿命预测。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225998362",
-      "title": "An in vitro study of cyclic fatigue resistance and bending performance of three heat-treated nickel-titanium endodontic systems at physiological temperature",
-      "authors": [
-        "Baidaa M. Zeidan",
-        "Maha Musaed Yahya",
-        "Abeer Abdulridha Abass",
-        "Jameel M. A. Sulaiman",
-        "Njwan Fadhel Shehab"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Romanian Journal of Stomatology",
-      "doi": "https://doi.org/10.37897/rjs.2026.4.1",
-      "url": "https://doi.org/10.37897/rjs.2026.4.1",
-      "abstract": "Objective. To evaluate and compare the cyclic fatigue resistance and bending resistance of three heat-treated nickel-titanium systems (2Shape, Reciproc Blue, and EdgeFile X7) at a physiological intracanal temperature (37°C). Methods. Eighty-four unused NiTi instruments were tested, with a total of 28 instruments allocated to each of the three systems. Fourteen independent instruments from each system – 2Shape (25/.06), Reciproc Blue (25/.08), and EdgeFile X7 (25/.06) – were used for each test. Bending resistance testing was conducted according to ISO 3630-1 using a universal testing machine (Instron, Canton, MA, USA) with a 45° deflection protocol at 37°C. Cyclic fatigue resistance was evaluated in a stainless-steel artificial canal with a 45° angle of curvature, a 3-mm radius of curvature, a 1.5 mm canal diameter, and a 3.5 mm curved segment. The canal was immersed in a thermally controlled water bath. Time to fracture was recorded for the reciprocating system, and NCF was calculated for the continuous-rotation systems. Data were analyzed using one-way ANOVA followed by post hoc tests (α = 0.05). Effect size was recorded. Results. Significant differences were observed among the tested groups (p < 0.05). EdgeFile X7 demonstrated the highest cyclic fatigue resistance, while Reciproc Blue showed the greatest bending resistance. Fragment length did not differ significantly among the groups (p > 0.05). Effect size analysis indicated a strong influence of instrument design and heat-treatment technology on mechanical behavior. Conclusion. The mechanical performance of the tested heat-treated NiTi instruments at 37°C is influenced by both metallurgical phase composition and geometric design. EdgeFile X7 demonstrated higher resistance to cyclic fatigue at simulated intracanal temperature, while Reciproc Blue exhibited higher bending resistance, likely associated with its greater taper and metal mass.",
-      "summary": "EdgeFile X7 demonstrated the highest cyclic fatigue resistance, while Reciproc Blue showed the greatest bending resistance. The mechanical performance of the tested heat-treated NiTi instruments at 37°C is influenced by both metallurgical phase composition and geometric design. EdgeFile X7 demonstrated higher resistance to cyclic fatigue at simulated intracanal temperature, while Reciproc Blue exhibited higher bending resistance, likely associated with its greater taper and metal mass.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "食品与脂质",
-        "电子与封装"
-      ],
-      "application_hint": "可关注脂肪结晶、相变、氧化稳定性与加工窗口。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225998476",
-      "title": "Preparation of Ether-free Polycarbazole-Based Anion Exchange Membranes and Regulation of Cations on Membrane Properties and Fuel Cell Performance",
-      "authors": [
-        "Cong Zheng",
-        "Xing Wei",
-        "Jin Wang",
-        "Bo Song",
-        "Weijia Fan",
-        "Yi Yan",
-        "Qiuyu Zhang"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Industrial & Engineering Chemistry Research",
-      "doi": "https://doi.org/10.1021/acs.iecr.6c04195",
-      "url": "https://doi.org/10.1021/acs.iecr.6c04195",
-      "abstract": "Abstract Quaternized ether-free aromatic polymers from superacid-catalyzed polycondensation are excellent candidates for high-performance anion exchange membranes (AEMs). Most current studies mainly focus on cation-modified carbon-aromatic AEMs. However, the structure–property relationship of cation-functionalized heteroaromatic polyarylene systems is still insufficiently understood. This work develops a series of carbazole-based ether-free AEMs with different side-chain quaternary ammonium (QA) cations, including conventional trimethylammonium, charge-delocalized imidazolium, and N-cyclic piperidinium and quinuclidinium. All membranes share the same polycarbazole backbone. Thus, the side-chain cation structure primarily determines membrane comprehensive performance. QPC-TMA with trimethylammonium groups exhibits the highest hydroxide conductivity at 80 °C, owing to its high ion exchange capacity and well-developed microphase separation. In comparison, QPC-QUI with bulky quinuclidinium groups shows outstanding alkaline and oxidative stability under harsh aging conditions. It shows least conductivity loss (2.65% loss for 1080 h) and weight loss (0.81% loss for 72 h).In fuel cell tests, the QPC-QUI-based AEM achieves a peak power density of 998 mW cm–2, which is higher than QPC-TMA (928 mW cm–2). This work proves that rational cation structural design of ether-free heteroaromatic polymers is a reliable strategy to prepare high-conductivity and durable AEMs for electrochemical energy applications.",
-      "summary": "Abstract Quaternized ether-free aromatic polymers from superacid-catalyzed polycondensation are excellent candidates for high-performance anion exchange membranes (AEMs). In comparison, QPC-QUI with bulky quinuclidinium groups shows outstanding alkaline and oxidative stability under harsh aging conditions. This work proves that rational cation structural design of ether-free heteroaromatic polymers is a reliable strategy to prepare high-conductivity and durable AEMs for electrochemical energy applications.",
-      "techniques": [
-        "TMA"
-      ],
-      "categories": [
-        "高分子与复合材料",
-        "电子与封装"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225998921",
-      "title": "Molecular identification and spatial distribution of cutaneous leishmaniasis cases in Markazi Province, central Iran, using ITS1 PCR RFLP and GIS",
-      "authors": [
-        "Bahareh Yousefi",
-        "Mostafa Gholamrezaei",
-        "Gilda Eslami",
-        "Ahmad Ali Hanafi‐Bojd",
-        "Mahmood Vakili"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Scientific Reports",
-      "doi": "https://doi.org/10.1038/s41598-026-79832-0",
-      "url": "https://doi.org/10.1038/s41598-026-79832-0",
-      "abstract": "Abstract Cutaneous leishmaniasis (CL) remains a considerable public health concern in Iran. This study aimed to characterize Leishmania spp. among available diagnostic specimens and describe the spatial distribution of cases reported in the Markazi Province during 2021–2022. In this cross-sectional study, all 210 microscopically confirmed CL cases were analyzed using a total census sampling method. A subset of 42 cases with available diagnostic smears was evaluated by internal transcribed spacer 1-polymerase chain reaction-restriction fragment length polymorphism (ITS1-PCR-RFLP) for species identification, followed by sequencing of four representative amplicons. Spatial distribution of the 42 molecularly characterized cases was mapped using a Geographic Information System (GIS; ArcGIS 10) based on recorded coordinates. Among all 210 cases, CL was more frequent in males (57.1%) with the highest proportion in the 40–49-year age group (20.5%). Lesions were predominantly ulcerative with exudate and localized to the extremities. All 42 molecularly analyzed samples were identified as Leishmania major , though this convenient subset may not fully represent the overall species composition across the entire province. Phylogenetic analysis confirmed that the sequenced isolates clustered within the L. major clade. GIS-based descriptive mapping indicated that analyzed cases were localized primarily in Saveh and Mahallat counties. These findings provide an updated baseline for CL in Markazi Province; however, systematic molecular surveys and vector-reservoir investigations are needed to fully delineate species distribution and transmission dynamics across all counties.",
-      "summary": "Abstract Cutaneous leishmaniasis (CL) remains a considerable public health concern in Iran. In this cross-sectional study, all 210 microscopically confirmed CL cases were analyzed using a total census sampling method. GIS-based descriptive mapping indicated that analyzed cases were localized primarily in Saveh and Mahallat counties.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "高分子与复合材料",
-        "电子与封装"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225999150",
-      "title": "High condition index and distinct biochemical profiles in triploid Crassostrea gigas cultured at a high-energy open-water site",
-      "authors": [
-        "Hye-Mee Lee",
-        "Hee-Jung Lee",
-        "Young-Uk Kim",
-        "Si Eun Noh",
-        "Jinxia Long",
-        "H.M.V. Udayantha",
-        "S.D.N.K. Bathige",
-        "Kyung-Il Park"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Aquaculture Reports",
-      "doi": "https://doi.org/10.1016/j.aqrep.2026.103920",
-      "url": "https://doi.org/10.1016/j.aqrep.2026.103920",
-      "abstract": "High-energy open-water (HEO) sites are increasingly being explored as alternatives to conventional coastal oyster farms, yet their suitability for triploid Pacific oysters remains poorly documented. This study compared the physiological condition and tissue biochemical composition of a single cohort of triploid Crassostrea gigas cultured for 7 months at three Korean grow-out environments: an independently moored HEO site located approximately 1.3 km from an operating offshore wind farm, a sheltered subtidal bay, and an intertidal flat exposed to regular emersion. Biometric observations were made on 30 oysters from three culture units per site and are reported descriptively. Biochemical analyses were based on three pooled composites per site, one from each culture unit. Oysters sampled from the HEO site showed smaller mean shell size and whole weight but greater mean soft tissue mass and the highest mean condition index (29.2%), compared with 13.9–15.0% at the coastal sites. Proximate composition differed among the three sites, with HEO oysters showing higher mean crude fat, ash, and carbohydrate fractions but a lower mean crude protein concentration. Within the diethyl ether extract, oleic acid and DHA showed their highest mean relative proportions at HEO, whereas EPA and ARA showed their highest mean relative proportions at the intertidal Gochang site. These findings provide initial site-specific evidence that independently moored HEO culture is compatible with high tissue condition in triploid oysters, and that tissue biochemical composition at this site differed from that of the two coastal sites. However, because site, culture system, and environmental conditions varied simultaneously, the findings should not be interpreted as an isolated test of hydrodynamic exposure or proximity to the offshore wind farm.",
-      "summary": "High-energy open-water (HEO) sites are increasingly being explored as alternatives to conventional coastal oyster farms, yet their suitability for triploid Pacific oysters remains poorly documented. Proximate composition differed among the three sites, with HEO oysters showing higher mean crude fat, ash, and carbohydrate fractions but a lower mean crude protein concentration. Within the diethyl ether extract, oleic acid and DHA showed their highest mean relative proportions at HEO, whereas EPA and ARA showed their highest mean relative proportions at the intertidal Gochang site.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "医药与生物材料",
-        "高分子与复合材料"
-      ],
-      "application_hint": "可关注晶型、相容性、变性、冻干或材料稳定性。 可关注配方比较、结构—性能关系、固化和老化评价。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7226002327",
-      "title": "Influence of biodegradable microplastic alteration during composting and drying/rewetting cycles on soil physicochemical properties",
-      "authors": [
-        "Melissa Bakhos",
-        "Cornélia Rumpel",
-        "Dominique Patureau",
-        "Isabelle Kowalewski",
-        "Philippe Biron",
-        "Axel Felbacq",
-        "Marie‐France Dignac"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Frontiers in Soil Science",
-      "doi": "https://doi.org/10.3389/fsoil.2026.1958556",
-      "url": "https://doi.org/10.3389/fsoil.2026.1958556",
-      "abstract": "Biodegradable microplastics (MPs) may enter soils either as pristine materials during agricultural plastic use or through organic fertilizers after partial degradation during composting. Their impacts on soil properties may be influenced by climatic conditions. The aim of this study was to investigate how (i) MP degradation state (pristine or composted) and (ii) physical stress cycles (alternating freeze–thaw, drying–rewetting) influence soil properties. To this end, one Cambisol was exposed in controlled conditions to three types of MPs at a concentration of 1% (w/w), with four soil incubation replicates: a conventional polyethylene (PE) film, and two biodegradable films, a poly(butylene adipate terephthalate) and starch (PBAT/starch) film, and an ethylcellulose-based (EC-based) film. MPs were introduced either as pristine or after composting, then visible fragments were removed after a 59-day incubation period, to evaluate the effects of incubation on soil physical properties after removal of visible plastic fragments, rather than their physical presence. However, some leachates or small plastic fragments may still be present. Incubation was conducted either under constant conditions or under alternating physical stress cycles. Soil physicochemical and aggregation properties were measured and SOC composition analyzed using Rock-Eval ® pyrolysis. Soil responses varied primarily according to plastic type and degradation state. No significant effects on the measured properties were observed during the 59-day incubation with PE MPs, whether pristine or composted, whereas state-dependent responses were observed for biodegradable MPs. Pristine PBAT/starch and EC-based MPs changed soil pH and electrical conductivity, and increased mean weight diameter (MWD). Composting attenuated several of these effects, particularly for PBAT/starch. For EC-based MPs, composting attenuated responses for mean weight diameter and SOC content, whereas pH and electrical conductivity showed opposite trends between pristine and composted MP treatments. Alternating physical stress cycles selectively modulated specific soil properties in a treatment- and plastic composition-dependent manner, with effects mainly observed for MWD, soil pH, and electrical conductivity.",
-      "summary": "Biodegradable microplastics (MPs) may enter soils either as pristine materials during agricultural plastic use or through organic fertilizers after partial degradation during composting. The aim of this study was to investigate how (i) MP degradation state (pristine or composted) and (ii) physical stress cycles (alternating freeze–thaw, drying–rewetting) influence soil properties. For EC-based MPs, composting attenuated responses for mean weight diameter and SOC content, whereas pH and electrical conductivity showed opposite trends between pristine and composted MP treatments.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "循环利用与可持续材料",
-        "食品与脂质"
-      ],
-      "application_hint": "可关注回收料鉴别、组成定量、热解路线和批次稳定性。 可关注脂肪结晶、相变、氧化稳定性与加工窗口。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7226002576",
-      "title": "Energy expenditure, body composition, and nutrient adequacy in personnel of a Chilean Antarctic expedition: an occupational comparison",
-      "authors": [
-        "Juan Carlos Bórquez",
-        "Rocío Vega",
-        "Lorena Ojeda",
-        "Scarlett Gallardo",
-        "María Jiménez",
-        "Carlos Sepulveda",
-        "Rodrigo Troncoso",
-        "Francisco Díaz‐Castro"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Frontiers in Nutrition",
-      "doi": "https://doi.org/10.3389/fnut.2026.1999751",
-      "url": "https://doi.org/10.3389/fnut.2026.1999751",
-      "abstract": "Background Antarctic expeditions expose personnel to extreme environmental conditions that may compromise nutritional status, energy metabolism, and body composition. This exploratory study characterized these parameters in Chilean Antarctic personnel and assessed dietary macro- and micronutrient adequacy. Methods Twenty participants (14 men, 6 women; median age 41 [IQR 35–46] years) deployed for at least 15 days to Escudero and Yelcho stations (November 2024–March 2025) were assessed before and after deployment. Resting metabolic rate (RMR) and respiratory quotient (RQ) were measured by indirect calorimetry, body composition by bioelectrical impedance analysis (BIA), handgrip strength by dynamometry, and dietary intake by 24-h recall compared with Dietary Reference Intakes. Solar radiation was obtained from the INACH sensor network. Results RMR, body composition, and handgrip strength did not change after the expedition. RQ showed a nominal increase (median 0.74 to 0.80) that was not significant after correction for multiple comparisons. At baseline, 45% of participants were obese and 65% had excess body fat. Energy, protein, and lipid intakes were close to reference values, whereas intakes of vitamin D (median 5% of the reference value; all participants below it), folate, fiber, vitamin C, and carbohydrate were below reference values. Daily solar radiation at Escudero had a median of 147 W/m 2 and fell by more than half between December and March. Conclusion Chilean Antarctic personnel showed a high risk of inadequate intake of several micronutrients, particularly vitamin D, together with a high prevalence of baseline adiposity. Because vitamin D status was not measured biochemically, these findings indicate risk rather than confirmed deficiency. They support biochemical monitoring, preventive vitamin D supplementation protocols, and improved food provisioning for Antarctic personnel.",
-      "summary": "Background Antarctic expeditions expose personnel to extreme environmental conditions that may compromise nutritional status, energy metabolism, and body composition. Conclusion Chilean Antarctic personnel showed a high risk of inadequate intake of several micronutrients, particularly vitamin D, together with a high prevalence of baseline adiposity. Because vitamin D status was not measured biochemically, these findings indicate risk rather than confirmed deficiency.",
-      "techniques": [
-        "DSC"
-      ],
-      "categories": [
-        "食品与脂质",
-        "高分子与复合材料"
-      ],
-      "application_hint": "可关注脂肪结晶、相变、氧化稳定性与加工窗口。 可关注配方比较、结构—性能关系、固化和老化评价。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7226005835",
-      "title": "Feasibility and safety of dual-wavelength 980/1470 nm laser for laparoscopic fenestration of hepatic cysts: a preliminary clinical study",
-      "authors": [
-        "Gaoqi Liu",
-        "路倚文 Lu Yiwen",
-        "王善佩",
-        "Feng Ma",
-        "Meng Zhao",
-        "Le Jiang",
-        "Rongqian Wu",
-        "Yi Lyu"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Frontiers in Surgery",
-      "doi": "https://doi.org/10.3389/fsurg.2026.1983684",
-      "url": "https://doi.org/10.3389/fsurg.2026.1983684",
-      "abstract": "Background Laparoscopic fenestration and drainage is the standard treatment for symptomatic hepatic cysts. Conventional high-frequency electrocautery and ultrasonic scalpels have inherent limitations in simultaneously achieving efficient cutting and hemostasis, complete epithelial ablation, and preservation of intrahepatic vascular structures, leading to thermal injury, incomplete cyst wall treatment, and recurrence. The 980/1470 nm dual-wavelength laser leverages differential photothermal absorption by hemoglobin and water to enable layered, targeted therapy, offering a novel approach to optimizing minimally invasive hepatic cyst treatment, though clinical evidence remains limited. This study explores the feasibility, safety, and early efficacy of 980/1470 nm dual-wavelength laser in laparoscopic hepatic cyst fenestration, summarizes its technical essentials, and reports a preliminary single-port laparoscopic application of this laser system as an illustrative case. Methods A retrospective analysis was conducted of 10 patients who underwent laparoscopic hepatic cyst fenestration and drainage using 980/1470 nm dual-wavelength laser between May 2024 and September 2026. Intraoperatively, the 980/1470 nm dual-wavelength laser was used for cyst fenestration, combined with 1470 nm laser for precise superficial epithelial ablation of the cyst wall. Preoperative demographics, laser parameters, operative time, intraoperative blood loss, postoperative hospital stay, and complications were analyzed. Short-term imaging follow-up was performed to assess cyst recurrence and cavity healing. Results Ten patients were enrolled, all of whom underwent successful laparoscopic surgery, including one case performed with a flexible single-port laparoscope. Postoperative pathology confirmed biliary hepatic cysts in all patients. Intraoperative blood loss was minimal, surgical trauma and stress were low, and no severe complications such as bile leakage, intra-abdominal hemorrhage, or infection occurred. All patients recovered uneventfully. Short-term imaging at a mean follow-up of 3 months demonstrated cyst cavity reduction or closure in all patients. Conclusion In this small pilot cohort, 980/1470 nm dual-wavelength laser laparoscopic fenestration and drainage appeared feasible and safe, with no severe perioperative complications and favorable short-term imaging outcomes; the single-port application described here represents a single illustrative case. Given the small sample size, absence of a comparator group, and short follow-up, these findings are preliminary and require confirmation in larger controlled studies with longer-term surveillance.",
-      "summary": "Background Laparoscopic fenestration and drainage is the standard treatment for symptomatic hepatic cysts. Methods A retrospective analysis was conducted of 10 patients who underwent laparoscopic hepatic cyst fenestration and drainage using 980/1470 nm dual-wavelength laser between May 2024 and September 2026. Conclusion In this small pilot cohort, 980/1470 nm dual-wavelength laser laparoscopic fenestration and drainage appeared feasible and safe, with no severe perioperative complications and favorable short-term imaging outcomes; the single-port application described here represents a single illustrative case.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "热安全与失效分析",
-        "电子与封装"
-      ],
-      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7226007209",
-      "title": "Normalized RGB imaging and transfer learning predict surface moisture at exposed earthen sites",
-      "authors": [
-        "Manli Sun",
-        "Kai Deng",
-        "Weijia Mao",
-        "Chuxin Liang"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "npj Heritage Science",
-      "doi": "https://doi.org/10.1038/s40494-026-03110-5",
-      "url": "https://doi.org/10.1038/s40494-026-03110-5",
-      "abstract": "Abstract Repeated assessment of moisture content is essential for the preventive conservation of open-air earthen sites, yet conventional contact-based methods cannot readily provide dense spatial coverage. This study proposes a non-destructive method that predicts surface moisture content from chromatic features. A laboratory reference model was first developed using normalized RGB features (R_norm, G_norm, B_norm) that are insensitive to illuminance variation, and the model was then adapted to complex field lighting conditions through transfer learning. The transferred model yielded high prediction accuracy for the silty clay and silt tested in this study under conditions of low surface roughness (PEDI ≤0.3). Within the tested conditions, this workflow enables low-cost, non-contact assessment of surface moisture content and offers a practical tool for the field investigation and preventive conservation of open-air earthen sites.",
-      "summary": "Abstract Repeated assessment of moisture content is essential for the preventive conservation of open-air earthen sites, yet conventional contact-based methods cannot readily provide dense spatial coverage. This study proposes a non-destructive method that predicts surface moisture content from chromatic features. A laboratory reference model was first developed using normalized RGB features (R_norm, G_norm, B_norm) that are insensitive to illuminance variation, and the model was then adapted to complex field lighting conditions through transfer learning.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "热安全与失效分析"
-      ],
-      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
