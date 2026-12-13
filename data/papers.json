@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -145,6 +145,28 @@
         "医药与生物材料"
       ],
       "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注晶型、相容性、变性、冻干或材料稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7250732235",
+      "title": "A comprehensive review of nanomaterials: Their synthesis, properties and applications",
+      "authors": [
+        "Aeshah Salem"
+      ],
+      "publication_date": "2027-01-15",
+      "journal": "Experimental and Theoretical NANOTECHNOLOGY",
+      "doi": "https://doi.org/10.56053/11.1.37",
+      "url": "https://doi.org/10.56053/11.1.37",
+      "abstract": "Nanotechnology operates at the intersection of chemistry, physics, biology, and engineering, exploiting unique chemical and physical properties that emerge when materials are restricted to the nanoscale ( ). This review presents an integrative framework unifying the dimensional classification, synthetic strategies, characterization workflows, and application domains of nanostructures. We categorize nanomaterials by spatial confinement into zero-dimensional (0D), one-dimensional (1D), two-dimensional (2D), and three-dimensional (3D) architectures, alongside their chemical groupings across carbon-based, metallic, metal-oxide, semiconductor, and hybrid systems. Synthetic methodologies are critically evaluated across top-down physical breakdown, bottom-up chemical assembly, radiation-induced processing, biological/green routes, sonochemical/photochemical methods, and hybrid processing, emphasizing reaction mechanics, yield, and scale-up constraints. Furthermore, we establish a multi-technique characterization workflow mapping techniques directly to structural, electronic, optical, vibrational, and thermal properties. Finally, we discuss key performance parameters across biomedical, electronic, energy, environmental, and industrial sectors while addressing safety protocols, environmental fate, ecotoxicity, and industrial commercialization bottlenecks.",
+      "summary": "Nanotechnology operates at the intersection of chemistry, physics, biology, and engineering, exploiting unique chemical and physical properties that emerge when materials are restricted to the nanoscale ( ). Synthetic methodologies are critically evaluated across top-down physical breakdown, bottom-up chemical assembly, radiation-induced processing, biological/green routes, sonochemical/photochemical methods, and hybrid processing, emphasizing reaction mechanics, yield, and scale-up constraints. Finally, we discuss key performance parameters across biomedical, electronic, energy, environmental, and industrial sectors while addressing safety protocols, environmental fate, ecotoxicity, and industrial commercialization bottlenecks.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "电子与封装",
+        "食品与脂质"
+      ],
+      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注脂肪结晶、相变、氧化稳定性与加工窗口。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -985,7 +1007,7 @@
         "O. S. Zubkova",
         "V. N. Kuchin",
         "Anton Stanislavovich Mazur",
-        "Пягай Игорь Николаевич"
+        "Igor N. Pyagay"
       ],
       "publication_date": "2027-01-01",
       "journal": "International Journal of Engineering",
@@ -7698,35 +7720,6 @@
         "电子与封装"
       ],
       "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225987823",
-      "title": "Mechanical Properties Evolution and Aging Mechanism of NBR Sealing Materials Under Multiple Environmental Factors in Ultra-High Voltage Converter Station",
-      "authors": [
-        "Jiahui Chen",
-        "Qian Peng",
-        "Huadong Liu",
-        "Xingtao Xiao",
-        "Xiaotao Fu",
-        "Hanlin Wen",
-        "Zhicheng Huang",
-        "Fangqiang Wang"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Polymers",
-      "doi": "https://doi.org/10.3390/polym18222851",
-      "url": "https://doi.org/10.3390/polym18222851",
-      "abstract": "Nitrile butadiene rubber (NBR) is commonly served as a sealing element for oil-tight seals in ultra-high voltage converter stations. Due to the harsh environmental conditions in these stations, NBR is frequently exposed to thermal oxidation, ultraviolet radiation, and low temperatures, as well as the effects of the sealed medium. This work focuses on evaluating the impacts of various environmental conditions on the mechanical characteristics of NBR and analyzes the underlying mechanisms. Stress distribution under the combined action of force, heat and hypothetical electric field is analyzed with the aid of ABAQUS simulation; the aging test only investigates single factors without verifying the multi-field coupling mechanism, and the conclusions are only for qualitative reference of the simulation. The service life of NBR is effectively predicted based on the compression set decay curve. Analysis of TGA measurements reveals the gradual loss of incorporated additives upon aging, accompanied by a reduction in the thermal stability of aged NBR. Results from crosslinking density tests, FTIR, and XPS analyses demonstrate that oxidation crosslinking progressively increases as thermal-oxidative aging proceeds, the rise in C–C and C–H content is associated with the degradation of C=C bonds, oxygen-containing functional groups (carboxyl, hydroxyl, and carbonyl) are generated during the thermal-oxidative aging of NBR, and the cleavage of C–S bonds leads to the formation of S=O species.",
-      "summary": "Nitrile butadiene rubber (NBR) is commonly served as a sealing element for oil-tight seals in ultra-high voltage converter stations. Analysis of TGA measurements reveals the gradual loss of incorporated additives upon aging, accompanied by a reduction in the thermal stability of aged NBR. Results from crosslinking density tests, FTIR, and XPS analyses demonstrate that oxidation crosslinking progressively increases as thermal-oxidative aging proceeds, the rise in C–C and C–H content is associated with the degradation of C=C bonds, oxygen-containing functional groups (carboxyl, hydroxyl, and carbonyl) are generated during the thermal-oxidative aging of NBR, and the cleavage of C–S bonds leads to the formation of S=O species.",
-      "techniques": [
-        "TGA"
-      ],
-      "categories": [
-        "热安全与失效分析",
-        "高分子与复合材料"
-      ],
-      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。 可关注配方比较、结构—性能关系、固化和老化评价。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
