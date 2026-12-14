@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -2348,16 +2348,16 @@
       "journal": "Industrial Chemistry and Materials",
       "doi": "https://doi.org/10.1039/d5im00385g",
       "url": "https://doi.org/10.1039/d5im00385g",
-      "abstract": "Chemical inhibition of the disulphide metathesis demonstrates highly promising results for the recycling of sulphur crosslinked natural rubber composites.",
-      "summary": "Chemical inhibition of the disulphide metathesis demonstrates highly promising results for the recycling of sulphur crosslinked natural rubber composites.",
+      "abstract": "Natural rubber (NR) has been widely vulcanised for most practical engineering applications using sulphur for the last 180 years, however, the crosslinked network significantly inhibits recyclability. Minimising reduction in performance after recycling is essential in developing a more circular economy within the rubber industry. Previously, this research group exploited controlled inhibition of the disulphide metathesis, through addition of copper(ii) methacrylate (CuMA) to the compound, enabling significant recyclability of rubber waste in conventionally vulcanised (CV) NR networks. CV networks predominantly contain poly- and di-sulphide crosslinks, however, in practice, a greater proportion of rubber products are made exploiting the more thermally stable efficient vulcanising (EV) or semi-efficient vulcanising (SEV) sulphur crosslinking systems. This work demonstrates that by optimising the CuMA concentration, inhibition of the disulphide metathesis works well with the most widely exploited SEV system. A CuMA concentration of 0.62 phr enabled excellent recyclability, providing excellent mechanical properties in materials post recycling up to very large recycled rubber content. It is demonstrated the system also achieves high recyclability using a model SEV tyre compound including 50 phr carbon black filler. This discovery opens the opportunity to recycle the 15 million tonnes of elastomer materials within tyre waste produced globally each year. Keywords: Recycling; Sustainability; Disulphide bonds; Chemical inhibitors; Selective breakdown; Natural rubber.",
+      "summary": "Natural rubber (NR) has been widely vulcanised for most practical engineering applications using sulphur for the last 180 years, however, the crosslinked network significantly inhibits recyclability. Minimising reduction in performance after recycling is essential in developing a more circular economy within the rubber industry. It is demonstrated the system also achieves high recyclability using a model SEV tyre compound including 50 phr carbon black filler.",
       "techniques": [
         "热分析"
       ],
       "categories": [
-        "高分子与复合材料",
-        "循环利用与可持续材料"
+        "循环利用与可持续材料",
+        "高分子与复合材料"
       ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注回收料鉴别、组成定量、热解路线和批次稳定性。",
+      "application_hint": "可关注回收料鉴别、组成定量、热解路线和批次稳定性。 可关注配方比较、结构—性能关系、固化和老化评价。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
