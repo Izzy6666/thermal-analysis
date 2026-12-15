@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -2773,6 +2773,61 @@
         "电子与封装"
       ],
       "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W4402423804",
+      "title": "Discovery of resistance-resilient quinoline papain-like protease inhibitors through topology-constrained molecular generative design",
+      "authors": [
+        "Yongzhi Lu",
+        "Ting Ran",
+        "Qi Yang",
+        "Guihua Zhang",
+        "Jiayi Chen",
+        "Peiqi Zhou",
+        "Wenqi Li",
+        "Mingyuan Xu"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "The Innovation Drug Discovery",
+      "doi": "https://doi.org/10.59717/j.xinn-drugdisc.2026.100053",
+      "url": "https://doi.org/10.59717/j.xinn-drugdisc.2026.100053",
+      "abstract": "Background The rapid emergence of drug-resistant SARS-CoV-2 variants poses a persistent challenge to current antiviral strategies. Mutations in key viral targets, including RNA-dependent RNA polymerase (RdRp), main protease (3CLpro), and papain-like protease (PLpro), have been shown to markedly reduce the efficacy of approved therapeutics, highlighting the urgent need for next-generation antivirals capable of overcoming resistance. Methods Here, we report the discovery of a novel class of PLpro inhibitors through an Artificial Intelligence-Driven Drug Discovery (AIDD) strategy based on a topology-constrained molecular generative model (Tree-Invent) integrated with structure-guided optimization. Results Scaffold hopping from a previously reported lead enabled the identification of a quinoline-based chemical series with substantially improved metabolic stability and antiviral potency. Structure-guided optimization yielded compound 16, which exhibited potent enzymatic inhibition of PLpro (IC50 = 10.5 nM), robust antiviral activity against multiple SARS-CoV-2 variants, including Omicron BA.5 and XBB.1, and favorable pharmacokinetic properties following oral administration. Notably, compound 16 retained substantial inhibitory activity against the clinically relevant drug-resistant mutant PLpro E167K (IC50 = 480.2 nM; Ki = 439.3 nM), a mutant against which previously reported inhibitors show markedly reduced potency, but it was essentially inactive against the Y268N mutant (IC50 > 10 μM). In a SARS-CoV-2 infection mouse model, oral administration of compound 16 significantly reduced pulmonary viral titers, demonstrating in vivo antiviral efficacy. Conclusions Collectively, this study establishes an AI-enabled strategy for rapid antiviral discovery and identifies compound 16 as a promising lead compound that retains activity against E167K while highlighting the need for further scaffold optimization to overcome Y268N-mediated resistance.",
+      "summary": "Background The rapid emergence of drug-resistant SARS-CoV-2 variants poses a persistent challenge to current antiviral strategies. Results Scaffold hopping from a previously reported lead enabled the identification of a quinoline-based chemical series with substantially improved metabolic stability and antiviral potency. Notably, compound 16 retained substantial inhibitory activity against the clinically relevant drug-resistant mutant PLpro E167K (IC50 = 480.2 nM; Ki = 439.3 nM), a mutant against which previously reported inhibitors show markedly reduced potency, but it was essentially inactive against the Y268N mutant (IC50 > 10 μM).",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "高分子与复合材料",
+        "医药与生物材料"
+      ],
+      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注晶型、相容性、变性、冻干或材料稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7161749057",
+      "title": "Metastable Cu 1− x CrTe 2 (x ≈ 0.3) – completing the copper chromium delafossite series through soft chemistry",
+      "authors": [
+        "Kai Daniel Röseler",
+        "Geo Sciarini",
+        "Felix Eder",
+        "Samuel Moody",
+        "Vladimir Pomjakushin",
+        "Fabian O. von Rohr"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Journal of Materials Chemistry C",
+      "doi": "https://doi.org/10.1039/d6tc01967f",
+      "url": "https://doi.org/10.1039/d6tc01967f",
+      "abstract": "We report the synthesis of metastable Cu 1− x CrTe 2, the missing member of the CuCr X 2 series, via low-temperature cation-exchange reactions. It orders antiferromagnetically below T N = 239 K.",
+      "summary": "We report the synthesis of metastable Cu 1− x CrTe 2, the missing member of the CuCr X 2 series, via low-temperature cation-exchange reactions. It orders antiferromagnetically below T N = 239 K.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "其他潜在应用"
+      ],
+      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -7664,62 +7719,6 @@
         "电子与封装"
       ],
       "application_hint": "可关注晶型、相容性、变性、冻干或材料稳定性。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225984123",
-      "title": "Response Surface Optimization of Reduced‐ DMF Binary Solvents and Apparent Curing Kinetics of BMI /Epoxy/ DDS Resin Systems for Fiber‐Reinforced Composites",
-      "authors": [
-        "Anan Lu",
-        "Chunhui Zhang",
-        "Hongjia Xiang",
-        "Mengmeng Yao",
-        "Jiayao He",
-        "Xintao Zhao",
-        "Chao Wang"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Journal of Applied Polymer Science",
-      "doi": "https://doi.org/10.1002/app.71793",
-      "url": "https://doi.org/10.1002/app.71793",
-      "abstract": "ABSTRACT In the manufacture of fiber‐reinforced composites, bismaleimide (BMI)/epoxy resin (EP) systems are attractive matrix materials because they combine the heat resistance of BMI with the processability of EP, although their practical use is limited by reliance on highly polar amide solvents and complex curing behavior. In this work, a reduced‐DMF DMF/ethanol binary solvent system and the apparent curing kinetics of BMI/EP/DDS resin systems were investigated using Box–Behnken response surface methodology and differential scanning calorimetry (DSC). A DMF fraction of 88% was sufficient to maintain stable homogeneous solutions within the investigated composition range. Increasing EP content shifted the characteristic curing temperatures to higher values and broadened the curing‐temperature window from 40.1°C to 54.4°C, while the Kissinger activation energy increased from 91.96 to 97.76 kJ/mol. The Kissinger and Ozawa methods gave consistent apparent activation‐energy trends, indicating that the curing behavior could not be described as a simple superposition of independently curing BMI and EP components. Based on an apparent n th order kinetic model, isothermal curing windows were proposed for the three formulations. These results provide guidance for reduced‐DMF solution preparation and curing‐process design of BMI/EP/DDS resin systems for fiber‐reinforced composites.",
-      "summary": "ABSTRACT In the manufacture of fiber‐reinforced composites, bismaleimide (BMI)/epoxy resin (EP) systems are attractive matrix materials because they combine the heat resistance of BMI with the processability of EP, although their practical use is limited by reliance on highly polar amide solvents and complex curing behavior. In this work, a reduced‐DMF DMF/ethanol binary solvent system and the apparent curing kinetics of BMI/EP/DDS resin systems were investigated using Box–Behnken response surface methodology and differential scanning calorimetry (DSC). These results provide guidance for reduced‐DMF solution preparation and curing‐process design of BMI/EP/DDS resin systems for fiber‐reinforced composites.",
-      "techniques": [
-        "DSC"
-      ],
-      "categories": [
-        "高分子与复合材料"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225987181",
-      "title": "Waste-Derived Oil Palm Mesocarp Fiber in LLDPE Biocomposites: Low-Loading Mechanical and Moisture Response",
-      "authors": [
-        "Muhammad Irfan Nuryanta",
-        "Rahmat Doni Widodo",
-        "A Mujaki",
-        "Hendrix Noviyanto Firmansyah",
-        "Rizky Ajie Aprilianto",
-        "Betti Ses Eka Polonia",
-        "Edi Purnomo",
-        "Urip Agus Salim"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Fibers",
-      "doi": "https://doi.org/10.3390/fib14110134",
-      "url": "https://doi.org/10.3390/fib14110134",
-      "abstract": "Waste-derived oil palm mesocarp fiber (OPMF) has potential as a lignocellulosic reinforcement for thermoplastic composites. The same trend in strength, stiffness, and moisture-related properties does not always hold at relatively low fiber loadings. This study examined these property changes in linear low-density polyethylene (LLDPE) biocomposites. Composites containing 0, 5, 10, and 15 wt% alkali-treated OPMF were produced by hot compression molding. Tensile and flexural properties, density, 24 h water absorption, and water contact angle were evaluated, supported by scanning electron microscopy (SEM), Fourier-transform infrared spectroscopy (FTIR), and differential scanning calorimetry (DSC). The 5 wt% composite showed the highest mean tensile and flexural strengths of 16.16 ± 1.14 MPa and 29.33 ± 3.57 MPa, while the highest apparent tensile modulus (521.25 ± 38.84 MPa) and flexural modulus (0.888 ± 0.122 GPa) occurred at 10 wt%. Water absorption increased from 0.06 ± 0.01% to 1.19 ± 0.12%, while the contact angle decreased from 97.78 ± 2.04° to 65.18 ± 5.21°. Strength, stiffness, and moisture response followed different loading-dependent trends, indicating a composition-dependent strength–stiffness–moisture trade-off within the investigated range.",
-      "summary": "Waste-derived oil palm mesocarp fiber (OPMF) has potential as a lignocellulosic reinforcement for thermoplastic composites. The 5 wt% composite showed the highest mean tensile and flexural strengths of 16.16 ± 1.14 MPa and 29.33 ± 3.57 MPa, while the highest apparent tensile modulus (521.25 ± 38.84 MPa) and flexural modulus (0.888 ± 0.122 GPa) occurred at 10 wt%. Strength, stiffness, and moisture response followed different loading-dependent trends, indicating a composition-dependent strength–stiffness–moisture trade-off within the investigated range.",
-      "techniques": [
-        "DSC"
-      ],
-      "categories": [
-        "高分子与复合材料",
-        "电子与封装"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
