@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -167,6 +167,181 @@
         "食品与脂质"
       ],
       "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注脂肪结晶、相变、氧化稳定性与加工窗口。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7252425602",
+      "title": "Central Composite Design Based Optimization of Faropenem-Loaded Functionalized Carbon Nanotubes for Enhanced Antibacterial Activity",
+      "authors": [
+        "Vedanshu Malviya",
+        "Snehal S Manekar",
+        "Ketakee Nichat",
+        "Pratiksha Makode"
+      ],
+      "publication_date": "2027-01-10",
+      "journal": "Indian Journal of Pharmaceutical Education and Research",
+      "doi": "https://doi.org/10.5530/ijper.20270174",
+      "url": "https://doi.org/10.5530/ijper.20270174",
+      "abstract": "Background: More intelligent delivery of antimicrobials is required. The antibiotic Faropenem is a broad spectrum penem antibiotic, which is not very stable and has to be given several times a day. This study uses functionalized Multi-Walled Carbon Nanotubes (MWCNTs) as nanocarriers to improve the delivery of Faropenem a broad-spectrum antibiotic that typically suffers from poor stability and requires frequent daily dosing. Using the Central Composite Design (CCD) method, the researchers systematically optimized the formulation to enhance the drug’s antibacterial effectiveness. Materials and Methods: Three factor CCD (CNT concentration, drug:CNT ratio, sonication time) was used for loading MWCNTs with Faropenem, and the carboxyl functionalized MWCNTs were loaded with Faropenem. The drug loading efficiency, particle size, zeta potential, in vitro release kinetics and antibacterial activity against S. aureus and E. coli were evaluated in 20 batches. Optimized formulation was further characterized by FTIR, DSC, XRD and stability studies. Results: Drug loading efficiency ranged from 45.8±2.0% to 86.4±1.3%, with the optimized batch (FCNT10) achieving 78.5±1.5% loading, 255.3±2.8 nm particle size, -43.42±1.3 mV zeta potential, and 82.9±1.4% yield. The formulation exhibited Korsmeyer Peppas kinetics with an anomalous transport (n=0.544±0.011) and resulted in the release of 67.5±1.5% of the drug after 24 hr. The zones of inhibition against S. aureus and E. coli were enhanced significantly (28.6±1.1 mm and 24.3±1.0 mm, respectively, vs. 18.4±0.9 mm and 16.2±0.8 mm, respectively, for pure faropenem). TEM revealed uniform drug adsorption along the intact nanotubes. No changes were observed in the formulation after 90 days of refrigeration (4°C). Conclusion: The optimized faropenem-loaded functionalized MWCNT formulation demonstrated enhanced antibacterial activity and sustained drug release under in vitro conditions. These findings suggest that functionalized carbon nanotubes represent a promising platform for controlled antibiotic delivery; however, further biocompatibility and in vivo investigations are required before clinical translation.",
+      "summary": "Background: More intelligent delivery of antimicrobials is required. Using the Central Composite Design (CCD) method, the researchers systematically optimized the formulation to enhance the drug’s antibacterial effectiveness. These findings suggest that functionalized carbon nanotubes represent a promising platform for controlled antibiotic delivery; however, further biocompatibility and in vivo investigations are required before clinical translation.",
+      "techniques": [
+        "DSC"
+      ],
+      "categories": [
+        "高分子与复合材料",
+        "电子与封装"
+      ],
+      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7252428871",
+      "title": "Design, Optimization, and Biopharmaceutical Evaluation of Solid Lipid Nanoparticles for Oral Delivery of Remogliflozin Etabonate",
+      "authors": [
+        "Vedanshu Malviya",
+        "Shrikant Pande"
+      ],
+      "publication_date": "2027-01-10",
+      "journal": "Indian Journal of Pharmaceutical Education and Research",
+      "doi": "https://doi.org/10.5530/ijper.20275549",
+      "url": "https://doi.org/10.5530/ijper.20275549",
+      "abstract": "Background: Remogliflozin etabonate is an SGLT2 inhibitor used in the management of type 2 diabetes mellitus. However, its clinical utility is limited by poor systemic availability after oral administration, significant hepatic first-pass metabolism, and a brief elimination half-life, which necessitates a twice-daily dosing schedule. Solid Lipid Nanoparticles (SLNs) can improve its absorption and sustain drug release. Materials and Methods: SLNs were prepared by hot-melt emulsification ultrasonication using a face-centered central composite design. Independent variables were glyceryl monostearate (2-6%), Poloxamer 188 (0.5-2%), and Phospholipid 90G (0.5-2.5%). The SLNs were tested for particle size, entrapment efficiency, drug loading, in vitro release, and in vivo pharmacokinetics/pharmacodynamics in alloxan-induced diabetic rats. The optimised formulation was characterised by FTIR, DSC, XRD, SEM, and stability studies. Results: The optimised SLN (RESLN15) showed particle size 288.7±6.5 nm, PDI 0.266±0.015, zeta potential -40.66±2.8 mV, entrapment efficiency 76.2±2.6%, and drug loading 7.31±0.22%. In vitro release was sustained (96.2% at 24 hr) following Higuchi kinetics (anomalous transport). Absolute oral bioavailability increased from 55.2±3.1% to 68.1±3.8%, corresponding to a 12.9 percentage-point increase (23.4% relative improvement of SLN) (p=0.007), with prolonged t½ (5.48±0.52 hr vs. 2.96±0.31 hr, p<0.001) and MRT (7.68±0.68 hr vs. 4.33±0.42 hr, p<0.001). In the pharmacodynamic study, Glucose levels in the blood went down, which persisted for a longer duration in SLN-treated rats compared to the blood glucose levels in pure drug-treated rats (24 hr: 238±16 vs. 278±20 mg/dL, p=0.012). Stability at 25ºC, 60%RH and 4ºC for 6 months was acceptable (all parameters p>0.05 vs. initial). Conclusion: Remogliflozin etabonate-loaded SLNs successfully enhanced oral bioavailability and sustained antidiabetic effect, supporting once daily dosing.",
+      "summary": "Background: Remogliflozin etabonate is an SGLT2 inhibitor used in the management of type 2 diabetes mellitus. Materials and Methods: SLNs were prepared by hot-melt emulsification ultrasonication using a face-centered central composite design. Results: The optimised SLN (RESLN15) showed particle size 288.7±6.5 nm, PDI 0.266±0.015, zeta potential -40.66±2.8 mV, entrapment efficiency 76.2±2.6%, and drug loading 7.31±0.22%.",
+      "techniques": [
+        "DSC"
+      ],
+      "categories": [
+        "医药与生物材料",
+        "高分子与复合材料"
+      ],
+      "application_hint": "可关注晶型、相容性、变性、冻干或材料稳定性。 可关注配方比较、结构—性能关系、固化和老化评价。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7252430542",
+      "title": "Silymarin Nanosuspensions for Alcoholic Fatty Liver Disease: Formulation and in vitro Assessment",
+      "authors": [
+        "Vishal Chikurambhotlam Satish",
+        "Adimoolam Geethalakshmi",
+        "Hindustan Abdul Ahad"
+      ],
+      "publication_date": "2027-01-10",
+      "journal": "Indian Journal of Pharmaceutical Education and Research",
+      "doi": "https://doi.org/10.5530/ijper.20272871",
+      "url": "https://doi.org/10.5530/ijper.20272871",
+      "abstract": "Objectives: The research is centered on the development of nanosuspensions to enhance the solubility of silymarin. The nanosuspensions have been successfully formulated using solvent precipitation and antisolvent precipitation techniques for the treatment of alcoholic fatty liver disease, employing various concentrations of SLS, PVP K 30 and solvents to formulate nanosuspension. Materials and Methods: Six Formulations of Silymarin Nanosuspensions were prepared using Solvent Precipitation with PVP K 30 and PEG 400 and Antisolvent Precipation was formulated with Sodium Lauryl Suplahte and Isopropyl Alcholol. The Formulations are evaluated for Particle Size analysis, PDI, Zeta Potential, X-ray Diffraction, DSC and in vitro drug release. The optimal batches were selected based on particle size analysis. Results: Particle size analysis was studied and found that particles were in Nano range 100-398 nm for both the methods, which was effect to adding stabiliser in the formulation. Silymarin nanosuspensions had low effect of shielding due to the presence of hydrophilic polymer chains used indicates about zeta potential. The values of Drug content are 96±13.11% (in Solvent precipitation) 65±0.2 (in Antisolvent Precipitation method). Scanning electron microscopy results showed that the formation of a hydrophobic corona contained average non-aggregated particles. Conclusion: Thus, In vitro Dissolution studies revealed dissolution rate was increased in nanosuspension compared to pure Silymarin.",
+      "summary": "Objectives: The research is centered on the development of nanosuspensions to enhance the solubility of silymarin. Results: Particle size analysis was studied and found that particles were in Nano range 100-398 nm for both the methods, which was effect to adding stabiliser in the formulation. Scanning electron microscopy results showed that the formation of a hydrophobic corona contained average non-aggregated particles.",
+      "techniques": [
+        "DSC"
+      ],
+      "categories": [
+        "高分子与复合材料",
+        "食品与脂质"
+      ],
+      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注脂肪结晶、相变、氧化稳定性与加工窗口。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7252438918",
+      "title": "Fabrication and Optimization of Dual Drug-Loaded Itraconazole-Quercetin PCL/PVP Electrospun Nanofibers for Post-Surgical Skin Cancer Therapy",
+      "authors": [
+        "Priya Palanisamy",
+        "Allimalarkodi Shanmugham",
+        "Venkatesh Aditiyaa Narayana",
+        "Sambath kumar Ramanadhan"
+      ],
+      "publication_date": "2027-01-10",
+      "journal": "Indian Journal of Pharmaceutical Education and Research",
+      "doi": "https://doi.org/10.5530/ijper.20270038",
+      "url": "https://doi.org/10.5530/ijper.20270038",
+      "abstract": "Objectives: The objective of the study was to design, optimize, and evaluate dual drug-loaded itraconazole and quercetin PCL/PVP nanofibers for sustained localized delivery in the post-surgical management of skin cancers. Residual tumour cells, oxidative stress, and delayed wound healing are challenges in the post-surgical management of skin cancer. Itraconazole is a triazole antifungal drug that has anti-angiogenic and Hedgehog signaling inhibitory activity, and quercetin is a flavonoid that has antioxidant and pro-apoptotic activity. Both drugs are poorly soluble in water, and have low oral bioavailability making a nanofiber-based drug delivery system suitable for targeted anticancer therapy. Materials and Methods: A Box-Behnken Design was used to optimize nanofiber fabrication using a PCL/PVP blend in chloroform/DMF solution, with voltage, flow rate, and PCL:PVP ratio as independent variables, and fiber diameter, encapsulation efficiency, and cumulative drug release as dependent variables. Characterization of optimized formulation was done by FTIR, DSC, XRD and SEM and it’s in vitro drug release, release kinetics, physical stability, antioxidant activity, and cytotoxicity against A431 cells was evaluated. Results: The optimized formulation (voltage 17.0 kV, flow rate 0.25 mL/h, PCL: PVP 2.29) yielded bead-free, uniform nanofibers with a fiber diameter of 389.8±35.0 nm, encapsulation efficiency of 93.95% (itraconazole) and 92.89% (quercetin), and cumulative drug release of 88.00% (itraconazole) and 87.50% (quercetin) at 8 hr, following the Korsmeyer-Peppas model with non-Fickian (anomalous) transport (n=0.61 and 0.58, respectively). FTIR, DSC, and XRD confirmed amorphous drug dispersion with no chemical incompatibility. The formulation showed a water contact angle of 89.49±0.29° (mildly hydrophilic), potent antioxidant activity (DPPH IC50=158.3 µL), significant cytotoxicity against A431 cells (IC50=520 µg/mL, 24 hr), and remained physically stable for 45 days under both room-temperature and refrigerated storage. Conclusion: The dual drug loaded electrospun ITZ/QCT PCL/PVP nanofibrous platform shows synergistic anticancer, antioxidant and stability properties making it a potential localized topical therapy for post-surgical skin cancer management.",
+      "summary": "Objectives: The objective of the study was to design, optimize, and evaluate dual drug-loaded itraconazole and quercetin PCL/PVP nanofibers for sustained localized delivery in the post-surgical management of skin cancers. Characterization of optimized formulation was done by FTIR, DSC, XRD and SEM and it’s in vitro drug release, release kinetics, physical stability, antioxidant activity, and cytotoxicity against A431 cells was evaluated. Conclusion: The dual drug loaded electrospun ITZ/QCT PCL/PVP nanofibrous platform shows synergistic anticancer, antioxidant and stability properties making it a potential localized topical therapy for post-surgical skin cancer management.",
+      "techniques": [
+        "DSC"
+      ],
+      "categories": [
+        "高分子与复合材料",
+        "电子与封装"
+      ],
+      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7252466077",
+      "title": "Nitrofurantoin-Succinic Acid Cocrystals: Improved Solubility and Dissolution Profile",
+      "authors": [
+        "Sandip Mohan Honmane",
+        "Omkar Rajendra Gouraje",
+        "Pavan Namadeo Pukale",
+        "Onkar Shantilal Shinde",
+        "Nikita Dhanaji Sawant",
+        "Koustubh Thorawade",
+        "Shital T. Jadhav",
+        "Yuvraj Dilip Dange"
+      ],
+      "publication_date": "2027-01-10",
+      "journal": "Indian Journal of Pharmaceutical Education and Research",
+      "doi": "https://doi.org/10.5530/ijper.20274299",
+      "url": "https://doi.org/10.5530/ijper.20274299",
+      "abstract": "Background: The limited aqueous solubility of numerous active pharmaceutical ingredients, particularly those categorized under the Biopharmaceutical Classification System (BCS) Class II and IV, poses a substantial obstacle to oral drug delivery and bioavailability. Aim: This study explored the potential of pharmaceutical cocrystals to enhance the solubility and dissolution profile of Nitrofurantoin (NF), a BCS Class II antibacterial agent widely used for urinary tract infections. Materials and Methods: Succinic Acid (SA), a pharmaceutically acceptable co-former, was selected to prepare NF cocrystals using the solvent evaporation method at varying stoichiometric ratios (1:1, 1:2, 1:3, and 2:1). Preformulation studies, including organoleptic evaluation, melting point determination, Ultraviolet (UV) analysis, and solubility testing, were conducted to assess the impact of cocrystallization. Comprehensive solid-state characterization using Fourier-Transform Infrared (FTIR) spectroscopy, Differential Scanning Calorimetry (DSC), and X-ray Powder Diffraction (XRPD) confirmed the formation of a new crystalline phase. Results: The NF: SA (1:2) formulation exhibited the most significant improvement, achieving a solubility of 644 µg/mL, representing a more than threefold increase over the pure drug (195 µg/mL), and 99.84% drug release within 45 min compared to 51.41% for NF alone. The characterization data indicated hydrogen bonding interactions, peak shifts, and reduced crystallinity, suggesting partial amorphization and the development of a distinct solid form. Conclusion: The optimized NF-SA (1:2) cocrystal formulation offers a promising approach for improving the oral bioavailability of NF and may be extended to other APIs with similar biopharmaceutical limitations.",
+      "summary": "Background: The limited aqueous solubility of numerous active pharmaceutical ingredients, particularly those categorized under the Biopharmaceutical Classification System (BCS) Class II and IV, poses a substantial obstacle to oral drug delivery and bioavailability. Materials and Methods: Succinic Acid (SA), a pharmaceutically acceptable co-former, was selected to prepare NF cocrystals using the solvent evaporation method at varying stoichiometric ratios (1:1, 1:2, 1:3, and 2:1). The characterization data indicated hydrogen bonding interactions, peak shifts, and reduced crystallinity, suggesting partial amorphization and the development of a distinct solid form.",
+      "techniques": [
+        "DSC"
+      ],
+      "categories": [
+        "医药与生物材料",
+        "食品与脂质"
+      ],
+      "application_hint": "可关注晶型、相容性、变性、冻干或材料稳定性。 可关注脂肪结晶、相变、氧化稳定性与加工窗口。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7252468116",
+      "title": "Development and Evaluation of Piperine-Loaded Phytosomal Gel for Improved Antifungal Activity Against Candida albicans",
+      "authors": [
+        "Radha V Kale",
+        "Koshish B. Gabhane",
+        "Nilesh B. Banarase",
+        "Vikrant L. Salode"
+      ],
+      "publication_date": "2027-01-10",
+      "journal": "Indian Journal of Pharmaceutical Education and Research",
+      "doi": "https://doi.org/10.5530/ijper.20270248",
+      "url": "https://doi.org/10.5530/ijper.20270248",
+      "abstract": "Background: Phytosomes have recently emerged as a promising nano-vesicular drug delivery system for improving the therapeutic utilisation of herbal extracts and isolated phytoconstituents. Compared with conventional dosage forms, phytosomal systems offer several advantages including enhanced skin permeation, improved bioavailability, reduced dose requirement, lower toxicity and minimised skin irritation. Objectives: The present study proposed the development of a piperine-loaded phytosomal gel as a nano-drug delivery system against Candida albicans, one of the most commonly encountered pathogenic yeasts associated with various skin-related fungal infections. Materials and Methods: Piperine-loaded phytosomes were prepared using the solvent evaporation technique employing soya lecithin and cholesterol as the main vesicleforming components. The prepared phytosomal formulations were evaluated for particle size, PDI, zeta potential, entrapment efficiency and drug content to identify the optimised batch. The optimised formulation was characterised using FT-IR, DSC, PXRD, FEG-SEM and Cryo-HRTEM analysis. Further, the optimised phytosomal formulation was incorporated into a Carbopol 934 based gel and evaluated for antifungal activity against C. albicans using the Kirby-Bauer disc diffusion method. Results: The study successfully demonstrated the formation of nanosized phytosomal vesicles with an average size of approximately 200 nm along with desirable physicochemical characteristics and possible conversion of crystalline piperine into an amorphous state. Furthermore, antifungal studies indicated significantly improved inhibitory activity of the piperine-loaded phytosomal gel against C. albicans. Conclusion: The piperine-loaded phytosomal gel may be regarded as a promising therapeutic strategy for the treatment of fungal infections.",
+      "summary": "Materials and Methods: Piperine-loaded phytosomes were prepared using the solvent evaporation technique employing soya lecithin and cholesterol as the main vesicleforming components. albicans using the Kirby-Bauer disc diffusion method. Results: The study successfully demonstrated the formation of nanosized phytosomal vesicles with an average size of approximately 200 nm along with desirable physicochemical characteristics and possible conversion of crystalline piperine into an amorphous state.",
+      "techniques": [
+        "DSC"
+      ],
+      "categories": [
+        "医药与生物材料"
+      ],
+      "application_hint": "可关注晶型、相容性、变性、冻干或材料稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7252482683",
+      "title": "Development, Characterization, and in vitro Evaluation of a Novel Valsartan-Phospholipid Complex for Enhanced Solubility and Dissolution",
+      "authors": [
+        "Sandeep Rathor",
+        "Manish Pal Singh",
+        "Sunil Kumar",
+        "Hardik Kumar"
+      ],
+      "publication_date": "2027-01-10",
+      "journal": "Indian Journal of Pharmaceutical Education and Research",
+      "doi": "https://doi.org/10.5530/ijper.20275660",
+      "url": "https://doi.org/10.5530/ijper.20275660",
+      "abstract": "Background: To enhance the aqueous solubility and thus oral bioavailability of a poorly water-soluble drug, valsartan, valsartan-phospholipid complex was formulated by solvent-evaporation method. Materials and Methods: The complexes were characterized by Differential Scanning Calorimetry (DSC), Infrared Spectroscopy (IR), Powder X-ray Diffraction (PXRD), and in vitro dissolution. Results: The DSC, IR and PXRD data confirmed the formation of phospholipid complex. Furthermore, the results indicated hydrogen bond formation between valsartan and valsartan-phospholipid complex molecules play an important role in the formation of valsartan-phospholipid complex without the formation of a new compound. The water solubility of valsartan in the complexes was improved from 32.89, 28.92 to 26.94, 19.67 mg/mL (by solvent-evaporation method respectively). As a result of it, the improved dissolution was shown in the prepared complexes suggesting improved bioavailability of the drug. Conclusion: This research concludes that the phospholipid complexes have possibilities in enhancing the therapeutic efficacy valsartan-phospholipid complex which may be due to its improved aqueous solubility, dissolution behavior and thus bioavailability.",
+      "summary": "Background: To enhance the aqueous solubility and thus oral bioavailability of a poorly water-soluble drug, valsartan, valsartan-phospholipid complex was formulated by solvent-evaporation method. Furthermore, the results indicated hydrogen bond formation between valsartan and valsartan-phospholipid complex molecules play an important role in the formation of valsartan-phospholipid complex without the formation of a new compound. As a result of it, the improved dissolution was shown in the prepared complexes suggesting improved bioavailability of the drug.",
+      "techniques": [
+        "DSC"
+      ],
+      "categories": [
+        "食品与脂质",
+        "医药与生物材料"
+      ],
+      "application_hint": "可关注脂肪结晶、相变、氧化稳定性与加工窗口。 可关注晶型、相容性、变性、冻干或材料稳定性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -2819,8 +2994,8 @@
       "journal": "Journal of Materials Chemistry C",
       "doi": "https://doi.org/10.1039/d6tc01967f",
       "url": "https://doi.org/10.1039/d6tc01967f",
-      "abstract": "We report the synthesis of metastable Cu 1− x CrTe 2, the missing member of the CuCr X 2 series, via low-temperature cation-exchange reactions. It orders antiferromagnetically below T N = 239 K.",
-      "summary": "We report the synthesis of metastable Cu 1− x CrTe 2, the missing member of the CuCr X 2 series, via low-temperature cation-exchange reactions. It orders antiferromagnetically below T N = 239 K.",
+      "abstract": "In the layered copper chromium dichalcogenide series CuCrX 2, the oxide, the sulfide, and the selenide analogues have been reported, but the telluride CuCrTe2 has remained unsynthesized so far. Here, we report the synthesis of Cu-deficient Cu1-x CrTe2 (x ≈ 0.3), which forms only within a narrow temperature window near 90 °C by solvothermal cation exchange of K1-x CrTe2 (x ≈ 0.3) and CuBr. Cu1-x CrTe2 undergoes a magnetostructural transition to an antiferromagnetic state at T N = 239 K, a Néel temperature that is high relative to other ACrTe2 phases and comparable to that of ferromagnetic, fully-deintercalated CrTe2. Cu1-x CrTe2 is metastable and decomposes at temperatures as low as 200 °C to form spinel CuCr2Te4. These results highlight the importance of low-temperature topochemical routes for accessing metastable Cu(i)-containing tellurides that are inaccessible by conventional solid-state synthesis.",
+      "summary": "In the layered copper chromium dichalcogenide series CuCrX 2, the oxide, the sulfide, and the selenide analogues have been reported, but the telluride CuCrTe2 has remained unsynthesized so far. Cu1-x CrTe2 is metastable and decomposes at temperatures as low as 200 °C to form spinel CuCr2Te4. These results highlight the importance of low-temperature topochemical routes for accessing metastable Cu(i)-containing tellurides that are inaccessible by conventional solid-state synthesis.",
       "techniques": [
         "热分析"
       ],
@@ -2828,6 +3003,59 @@
         "其他潜在应用"
       ],
       "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7138900351",
+      "title": "Mesoscopic modeling of dynamic Tetra-PEG hydrogel networks",
+      "authors": [
+        "Pietro Miotti",
+        "Lucien Cousin",
+        "Mark W. Tibbitt",
+        "Igor V. Pivkin"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Soft Matter",
+      "doi": "https://doi.org/10.1039/d6sm00463f",
+      "url": "https://doi.org/10.1039/d6sm00463f",
+      "abstract": "We introduce a mesoscopic model of dynamic Tetra-PEG hydrogel networks based on a hybrid dissipative particle dynamics/Monte Carlo (DPD/MC) approach. Polymer chains are described by finite extensible nonlinear elastic (FENE) potential, while reversible cross-links are modeled with Morse potential and Monte Carlo bond exchange governed by Bell's force-dependent kinetics. After systematic calibration against theory and experiments, the model reproduces the characteristic Maxwell-like viscoelastic response of these networks. In particular, the relaxation time follows the expected scaling, τR ∝ τb (p - pgel), and the simulated storage moduli agree with experimental rheology. The mesoscopic resolution allows for graph-based topological analysis, where Tetra-PEG molecules and cross-links are represented as nodes and edges, providing access to bond distributions, fraction of dangling chains, and size of percolating clusters that are challenging to measure experimentally. Comparison with permanent-network predictions further suggests that dynamic bond exchange can affect bond distributions and delay the formation of a system-spanning cluster. This model bridges macromolecular bond kinetics and macroscopic mechanical properties, providing a complementary tool for rational design of dynamic polymer networks.",
+      "summary": "We introduce a mesoscopic model of dynamic Tetra-PEG hydrogel networks based on a hybrid dissipative particle dynamics/Monte Carlo (DPD/MC) approach. Comparison with permanent-network predictions further suggests that dynamic bond exchange can affect bond distributions and delay the formation of a system-spanning cluster. This model bridges macromolecular bond kinetics and macroscopic mechanical properties, providing a complementary tool for rational design of dynamic polymer networks.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "高分子与复合材料",
+        "医药与生物材料"
+      ],
+      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注晶型、相容性、变性、冻干或材料稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7172244977",
+      "title": "Local B-site chemistry controls oxygen-vacancy energetics in Ca–Ce–Ti–Mn perovskites for thermochemical hydrogen production",
+      "authors": [
+        "Manish Kumar",
+        "Natalia Ali",
+        "Matthew David Witman",
+        "Shang Zhai",
+        "James E. Miller",
+        "Ivan Ermanoski",
+        "Ellen B. Stechel",
+        "Robert B. Wexler"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Journal of Materials Chemistry A",
+      "doi": "https://doi.org/10.1039/d6ta06895b",
+      "url": "https://doi.org/10.1039/d6ta06895b",
+      "abstract": "Oxygen-vacancy formation energies in Ca–Ce–Ti–Mn perovskites depend mainly on short-range B-site order, falling 1.0–1.5 eV with two Mn neighbors instead of two Ti; the statistics of these environments explain redox differences between compositions.",
+      "summary": "Oxygen-vacancy formation energies in Ca–Ce–Ti–Mn perovskites depend mainly on short-range B-site order, falling 1.0–1.5 eV with two Mn neighbors instead of two Ti; the statistics of these environments explain redox differences between compositions.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "电子与封装"
+      ],
+      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -7483,242 +7711,6 @@
         "高分子与复合材料"
       ],
       "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7162639840",
-      "title": "Machine learning-based experimental access to photon-by-photon arrival times in scintillation detectors",
-      "authors": [
-        "Yuya Onishi",
-        "Ryosuke Ota",
-        "Fumio Hashimoto",
-        "Kibo Ote",
-        "Go Akamatsu",
-        "Hideaki Tashima",
-        "Taiga Yamaya"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Physics in Medicine and Biology",
-      "doi": "https://doi.org/10.1088/1361-6560/aeb796",
-      "url": "https://doi.org/10.1088/1361-6560/aeb796",
-      "abstract": "Abstract Objective . Scintillation detectors with excellent timing resolution enable more precise localization of radiation sources in positron emission tomography, leading to substantial improvements in diagnostic capability for diseases such as cancer and dementia. At the timing precision required for such applications at the picosecond scale, detector performance is governed by the dynamics of scintillation photons generated within the detector and their subsequent detection processes. However, detector signals have conventionally been treated only as collective responses of many photons due to structural constraints inherent to photodetectors. In this study, we overcome this fundamental limitation using deep learning framework. Approach . The proposed method estimates photon-by-photon arrival times directly from detector waveforms without requiring any modification to the detector structure; the method operates on an event-by-event basis without ground-truth labels by integrating an unsupervised learning framework with a physically informed detector-response model. Main results . Through comprehensive validation combining Monte Carlo simulation and experimental measurements across various detector configurations, we experimentally demonstrate improved timing resolution, visualized depth-of-interaction-dependent photon transport, and classified Cherenkov and scintillation photons based on the estimated photon-level timing information using a unified deep learning-based framework. Significance . These results provide experimental access to photon dynamics, bridging the gap between theoretical modeling and experimental observation, and they open a new data-driven pathway for discovery in detector physics and optimization.",
-      "summary": "At the timing precision required for such applications at the picosecond scale, detector performance is governed by the dynamics of scintillation photons generated within the detector and their subsequent detection processes. Through comprehensive validation combining Monte Carlo simulation and experimental measurements across various detector configurations, we experimentally demonstrate improved timing resolution, visualized depth-of-interaction-dependent photon transport, and classified Cherenkov and scintillation photons based on the estimated photon-level timing information using a unified deep learning-based framework. These results provide experimental access to photon dynamics, bridging the gap between theoretical modeling and experimental observation, and they open a new data-driven pathway for discovery in detector physics and optimization.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "电子与封装"
-      ],
-      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7164989033",
-      "title": "Ultrasonic cryoporometry: determining pore-size distributions from acoustic measurements",
-      "authors": [
-        "Günel Nabiyeva",
-        "A. L. Kolesnikov",
-        "Gennady Yu. Gor"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Adsorption",
-      "doi": "https://doi.org/10.1007/s10450-026-00716-w",
-      "url": "https://doi.org/10.1007/s10450-026-00716-w",
-      "abstract": "Abstract The standard experimental approaches for determining pore size distribution (PSD) are gas adsorption (e.g., nitrogen porosimetry) and mercury intrusion porosimetry. While widely used, these methods have limitations: gas adsorption experiments often require high-temperature heating and are less sensitive in macropores, whereas mercury intrusion is destructive and involves hazardous materials. Therefore, there is always a demand for alternative methods for characterization of porous materials. Thermodynamics of fluids confined in nanopores depend on the pore size. In particular, both the capillary condensation pressure and the freezing/melting point are shifted relative to their bulk values due to confinement. Capillary condensation is the basis of gas adsorption porosimetry, while the melting/freezing temperature shift can also be used for PSD determination through the Gibbs—Thomson equation, which links the transition temperature to the pore radius. This is the main idea of thermoporometric methods such as differential scanning calorimetry (DSC) based thermoporometry, and nuclear magnetic resonance (NMR) cryoporometry. Both techniques, however, typically require complex and costly instrumentation. Ultrasonic measurements provide an alternative route to probe phase transitions in porous materials. In ultrasonic pulse-transmission technique, speed of an ultrasonic wave depends on the density and elastic moduli of the composite system. When a fluid confined within nanopores freezes, the shear modulus of the composite increases, and the difference between the liquid-like and solid-like states reflects the contribution of the confined phase to the overall modulus. In this work, we analyze literature ultrasonic data for fluids (heptane, nonane, argon) confined in nanoporous media using a phenomenological model by Denoyel and Pellenq for phase transitions under confinement. We demonstrate that the temperature-dependent ultrasonic response provides information on the fraction of solidified fluid and, consequently, used to extract the pore size distribution. Our results suggest that ultrasonic data on porous materials can be used for determining PSD, providing an alternative to the methods based on NMR or DSC.",
-      "summary": "Abstract The standard experimental approaches for determining pore size distribution (PSD) are gas adsorption (e.g., nitrogen porosimetry) and mercury intrusion porosimetry. We demonstrate that the temperature-dependent ultrasonic response provides information on the fraction of solidified fluid and, consequently, used to extract the pore size distribution. Our results suggest that ultrasonic data on porous materials can be used for determining PSD, providing an alternative to the methods based on NMR or DSC.",
-      "techniques": [
-        "DSC"
-      ],
-      "categories": [
-        "高分子与复合材料"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7166593711",
-      "title": "Impact of repeated temperature cycling on the low-concentration CO2 adsorption capacity of grafted silica-amine",
-      "authors": [
-        "Charlotte M. Wentz",
-        "Sean McGivern",
-        "Maxwell D. Mevorah",
-        "Zois Tsinas",
-        "Jeffrey A. Manion",
-        "Amanda Forster"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Adsorption",
-      "doi": "https://doi.org/10.1007/s10450-026-00718-8",
-      "url": "https://doi.org/10.1007/s10450-026-00718-8",
-      "abstract": "Abstract The use of short-chain ethyleneimines (SCEI) and polyethyleneimines (PEI) as CO 2 sorbents has been extensively studied as a potential means of capturing carbon dioxide directly from the atmosphere. Previous work on such sorbents has focused on concentrated sources of CO 2 , such as found in combustion exhaust streams, as well as 400 µLL − 1 CO 2 concentrations more typical of the atmosphere. In this study, we examine changes in the adsorption properties and physical, chemical, and morphological changes induced in grafted SCEI, specifically diethyleneimine and triethyleneimine chains grafted onto two high surface- area silica supports, MCM-41 and SBA-15, when subjected to large numbers of thermal cycles in dry, CO 2 -free air. Emphasis is placed on the adsorption at 400 µLL − 1 CO 2 at 25 ◦C to study the potential suitability of similar grafted imine-containing systems for use as direct air capture (DAC) sorbents. For comparison, we also examine changes in the adsorption capacity at CO 2 concentrations of 5%, which are more typical of combustion exhaust. Notably, the low-concentration capacity is found to generally decrease faster than the capacity at the higher concentration with increased thermal cycling. All sorbents were found to decrease in adsorption capacity after a large number of cycles; however, DAS-derived sorbents were in general more robust. Moreover, the decrease in the CO 2 adsorption capacity at 25 ◦C before and after thermal cycling was found to vary significantly with the adsorptive concentration.",
-      "summary": "Abstract The use of short-chain ethyleneimines (SCEI) and polyethyleneimines (PEI) as CO 2 sorbents has been extensively studied as a potential means of capturing carbon dioxide directly from the atmosphere. All sorbents were found to decrease in adsorption capacity after a large number of cycles; however, DAS-derived sorbents were in general more robust. Moreover, the decrease in the CO 2 adsorption capacity at 25 ◦C before and after thermal cycling was found to vary significantly with the adsorptive concentration.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "其他潜在应用"
-      ],
-      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7171703759",
-      "title": "Time-Reversal Invariant Topological Photonic Alloy",
-      "authors": [
-        "Feng Ruili",
-        "Tiantao Qu",
-        "Xianbin Wu",
-        "Xiaoxuan Shi",
-        "He Mujun",
-        "Zhang Lei",
-        "Chen Jun"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "ACS Photonics",
-      "doi": "https://doi.org/10.1021/acsphotonics.6c01940",
-      "url": "https://doi.org/10.1021/acsphotonics.6c01940",
-      "abstract": "Abstract Conventional approaches generate quantum spin Hall (QSH) and quantum valley Hall (QVH) effects by breaking spatial inversion symmetry across the entire photonic crystal. Modulating the bulk transmission gaps within such periodic frameworks has traditionally relied on the global modification of structural parameters throughout the lattice, which often presents substantial challenges for device reconfigurability and postfabrication adaptability. While recent advances have begun to explore localized tuning mechanisms to overcome these limitations, in this work, we demonstrate a fundamentally distinct mechanism for generating topology: the random, local breaking of crystalline spatial symmetries in a reciprocal photonic alloy. Using a photonic alloy platform based on random substitutional disorder in a parallel-plate metal waveguide, we show that disorder-driven local breaking of z-direction mirror and in-plane symmetries can open topological gaps to trigger QSH and QVH phase transitions, respectively. Importantly, this symmetry-engineered disorder manifests exclusively as diagonal perturbations, inherently suppressing backscattering in interspin/valley channels and thereby supporting robust helical edge states and valley kink states. Rigorous topological characterization via an improved, mode-mixing-free reflection-phase winding method reveals a striking size-dependent scaling behavior in both configurations, where the threshold doping concentration required to trigger the topological phase transition asymptotically vanishes in the thermodynamic limit. By enabling flexible, on-demand bulk gap engineering simply through random doping tuning─rather than relying on magnetic constituents or global structural reconfigurations─this photonic alloy platform not only deepens understanding of disorder-induced topological physics but also offers a scalable, highly efficient design strategy for integrated topological optical communications.",
-      "summary": "Abstract Conventional approaches generate quantum spin Hall (QSH) and quantum valley Hall (QVH) effects by breaking spatial inversion symmetry across the entire photonic crystal. Using a photonic alloy platform based on random substitutional disorder in a parallel-plate metal waveguide, we show that disorder-driven local breaking of z-direction mirror and in-plane symmetries can open topological gaps to trigger QSH and QVH phase transitions, respectively. Rigorous topological characterization via an improved, mode-mixing-free reflection-phase winding method reveals a striking size-dependent scaling behavior in both configurations, where the threshold doping concentration required to trigger the topological phase transition asymptotically vanishes in the thermodynamic limit.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "电子与封装"
-      ],
-      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7212030652",
-      "title": "Alchemy: Bounded Enumeration and Interactive Exploration of Small-Molecule Radical Reaction Networks",
-      "authors": [
-        "Le Minh Vu",
-        "Priya Sharmesh",
-        "Mega Kar",
-        "Truyen Tran",
-        "Sherif Abdulkader Tawfik"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Journal of Chemical Information and Modeling",
-      "doi": "https://doi.org/10.1021/acs.jcim.6c02462",
-      "url": "https://doi.org/10.1021/acs.jcim.6c02462",
-      "abstract": "Abstract Automated construction of chemical reaction networks is limited by the combinatorial growth of possible molecules, intermediates, and formal transformations. We present alchemy, an open-source Python workflow for systematic enumeration and interactive exploration of small-molecule radical reaction networks. Within an explicitly bounded graph space, alchemy generates connected, neutral C/N/H molecular graphs with single, double, or triple bonds and specified radical counts; RDKit sanitization and canonicalization then remove graph-invalid and duplicate records. Formal reaction candidates are constructed without learned reaction templates by combining bond-dissociation records into rearrangement and transfer stoichiometries. Parallel generation, persistent disk-backed storage, and Kuzu graph representation make the resulting formal network searchable. An independent brute-force control recovers exactly the same 416 neutral molecular graphs as alchemy in a three-heavy-atom C/N/H space. In a trimethylamine case study limited to at most five heavy atoms and one unpaired electron per reaction side, the workflow generated 41,735 unique molecular graphs and a seed-0 bounded sample of 60,035 first-generation reaction records. The reaction construction is not complete because high-frequency shared fragments are handled by a documented deterministic sampling cap. An optional PaiNN molecular-energy model is distributed with the software, but its closed-shell QM9 benchmark does not validate the open-shell species considered here, and its output is not used to rank, filter, or interpret the case-study records. Alchemy therefore, provides a reproducible route to bounded reaction-space construction and downstream graph inspection.",
-      "summary": "Abstract Automated construction of chemical reaction networks is limited by the combinatorial growth of possible molecules, intermediates, and formal transformations. Parallel generation, persistent disk-backed storage, and Kuzu graph representation make the resulting formal network searchable. Alchemy therefore, provides a reproducible route to bounded reaction-space construction and downstream graph inspection.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "其他潜在应用"
-      ],
-      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7223410518",
-      "title": "Tailoring Gas Transport Properties in MOF-Based Mixed Matrix Membranes: The Role of Filler Morphology and Surface Functionalization",
-      "authors": [
-        "Carmen Rizzuto",
-        "Francesca Nerli",
-        "Virginia Guiotto",
-        "Francesca Nardelli",
-        "Lucia Calucci",
-        "Valentina Crocellà",
-        "Marco Lessi",
-        "Marco Taddei"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "ACS Omega",
-      "doi": "https://doi.org/10.1021/acsomega.6c04432",
-      "url": "https://doi.org/10.1021/acsomega.6c04432",
-      "abstract": "Abstract The development of high-performance mixed-matrix membranes (MMMs) for gas separations relies on precise control of filler morphology and optimized polymer–filler interactions. In this study, we elucidate how crystal size, morphology, and surface functionalization of the perfluorinated metal–organic framework (MOF) F4_MIL-140A(Ce) influence the gas transport properties of MMMs based on Pebax 1657 and Matrimid 9725 matrices. Through systematic modulation of reaction conditions, we synthesized submicrometric F4_MIL-140A(Ce) particles with tailored size and aspect ratio, achieving improved dispersion and interfacial contact within the polymer phases. A postsynthetic grafting strategy using stearic acid further enhanced the compatibility of the MOF with the polymer matrix without altering crystallinity, pore accessibility, or CO2 adsorption behavior, as confirmed by powder X-ray diffraction, scanning electron microscopy, and sorption analyses. MMMs prepared with the surface-functionalized MOF displayed improved polymer–filler adhesion, minimized interfacial voids, and significantly enhanced gas transport properties. In particular, the Pebax 1657-based MMMs approached the 2008 Robeson upper bound for CO2/N2 separation, primarily driven by increased CO2 solubility, which increased the CO2 permeability by 62% (from 76 to 123 Barrer) and the CO2/N2 selectivity by 28% (from 58 to 74). In contrast, Matrimid 9725 MMMs exhibited substantial improvements in H2/N2 and O2/N2 selectivity (i.e., from 93 to 108 and from 6.6 to 7.7, respectively), because of enhanced diffusivity. The insights presented in this work provide a rational framework for engineering MOF–polymer interfaces and advancing membrane-based gas separation and CO2 capture technologies.",
-      "summary": "Abstract The development of high-performance mixed-matrix membranes (MMMs) for gas separations relies on precise control of filler morphology and optimized polymer–filler interactions. A postsynthetic grafting strategy using stearic acid further enhanced the compatibility of the MOF with the polymer matrix without altering crystallinity, pore accessibility, or CO2 adsorption behavior, as confirmed by powder X-ray diffraction, scanning electron microscopy, and sorption analyses. The insights presented in this work provide a rational framework for engineering MOF–polymer interfaces and advancing membrane-based gas separation and CO2 capture technologies.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "高分子与复合材料"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225861866",
-      "title": "Anion manipulation for breaking through 3.0 V of aluminium–graphite batteries",
-      "authors": [
-        "Ke Guo",
-        "Zheng Huang",
-        "Wei Alex Wang",
-        "Wei‐Li Song",
-        "Shuqiang Jiao"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Nature Communications",
-      "doi": "https://doi.org/10.1038/s41467-026-79156-7",
-      "url": "https://doi.org/10.1038/s41467-026-79156-7",
-      "abstract": "Aluminium-graphite batteries offer low cost and intrinsic high safety. However, the voltage window mostly remains limited because conventional chloroaluminate ionic-liquid electrolytes with Lewis-acidic Al2Cl7−([AlCl3–AlCl4]−) anions are intrinsically moisture-sensitive and unstable beyond 2.5 V. To extend the voltage window, a polytetrafluoroethylene/AlF3 framework‑confined, fluorine-rich chloroaluminate ionic-liquid composite quasi-solid-state electrolyte cosolvated with 1,1,2,2-tetrafluoroethyl 2,2,2-trifluoroethyl ether is designed for constructing stable aluminium-graphite batteries with a cut-off voltage of 3.0 V. With the presence of AlF3, the Al2Cl7− is regulated through AlF3-associated chloroaluminate interactions, which reduces its activity and suppresses its electrochemical decomposition in the range of 2.5–3.0 V. Meanwhile, the fluorinated ether coordinates with the AlCl3 units in Al2Cl7− and promotes the formation of a fluorine-rich artificial interface on the graphite, essentially improving the electrochemical stability via alleviating electrochemical decomposition of AlCl4− up to 3.0 V. Furthermore, ion transport channels could be well maintained during large mechanical deformation induced by anion-intercalation/deintercalation of graphite interlayer. Therefore, the Al|electrolyte|graphite cells deliver discharge capacity beyond 137 mAh g−1 up to 3.0 V (specific current: 5.0 A g−1) (compared to 64 mAh g−1, charged up to 2.5 V at 5.0 A g−1) along with stable cycles beyond 35,000, demonstrating long-term high-voltage operation in rechargeable aluminium–graphite batteries. Aluminium–graphite batteries are limited by electrolyte decomposition above 2.5 V. Here, authors regulate chloroaluminate anions with a fluorine-rich, framework-confined quasi-solid-state electrolyte, enabling stable 3.0 V operation for Al | |Graphite cells.",
-      "summary": "Aluminium-graphite batteries offer low cost and intrinsic high safety. Meanwhile, the fluorinated ether coordinates with the AlCl3 units in Al2Cl7− and promotes the formation of a fluorine-rich artificial interface on the graphite, essentially improving the electrochemical stability via alleviating electrochemical decomposition of AlCl4− up to 3.0 V. Here, authors regulate chloroaluminate anions with a fluorine-rich, framework-confined quasi-solid-state electrolyte, enabling stable 3.0 V operation for Al | |Graphite cells.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "高分子与复合材料",
-        "热安全与失效分析"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注分解起始、反应顺序、放热风险与寿命预测。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225918186",
-      "title": "Integrated Reactive CO2 and NH3 Capture and Conversion to Ammonium Carbamate: Material Design toward Low-Concentration Sources",
-      "authors": [
-        "Álvaro Pereira",
-        "Sara Moreno",
-        "Sonia Vela",
-        "Jesús Lemus",
-        "Pablo Navarro",
-        "José F. Palomar"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "ACS Sustainable Chemistry & Engineering",
-      "doi": "https://doi.org/10.1021/acssuschemeng.6c08758",
-      "url": "https://doi.org/10.1021/acssuschemeng.6c08758",
-      "abstract": "Abstract Carbon dioxide (CO2) and ammonia (NH3) emissions are responsible for global warming and eutrophication, among other causes. Ionic liquids (ILs) stand out as versatile designer absorbent/catalyst materials that contribute to the capture and conversion of both gases. This work focuses on the efficient and innovative use of ILs in NH3 and CO2 integrated capture and conversion (ICC) to produce ammonium carbamate (AMC) using an efficient self-regenerating catalytic system operating at room temperature, with spontaneous product separation by precipitation. Experimental ICC tests were carried out using 10 ILs, with remarkable structural differences, and different NH3 and CO2 partial pressure and experimental times. Two different optimization routes were explored by tuning the IL material features through molecular design: (i) an NH3-driven mechanism using IL as the physical absorbent and (ii) a CO2-driven mechanism using IL as the reactive capture agent, selected to promote high CO2 chemical absorption and activation and easy IL regeneration and AMC removal. The use of an IL as a reactive capture agent strongly improves the process performance with fast ICC rates even at low NH3 and CO2 partial pressures, highlighting the CO2-driven approach as a versatile ICC technology capable of efficiently treating diluted NH3 and CO2 streams to produce value-added AMC products.",
-      "summary": "Abstract Carbon dioxide (CO2) and ammonia (NH3) emissions are responsible for global warming and eutrophication, among other causes. Two different optimization routes were explored by tuning the IL material features through molecular design: (i) an NH3-driven mechanism using IL as the physical absorbent and (ii) a CO2-driven mechanism using IL as the reactive capture agent, selected to promote high CO2 chemical absorption and activation and easy IL regeneration and AMC removal. The use of an IL as a reactive capture agent strongly improves the process performance with fast ICC rates even at low NH3 and CO2 partial pressures, highlighting the CO2-driven approach as a versatile ICC technology capable of efficiently treating diluted NH3 and CO2 streams to produce value-added AMC products.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "其他潜在应用"
-      ],
-      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7225919339",
-      "title": "Advanced biomedical materials and drug delivery systems for gastrointestinal applications: current understanding and future perspectives",
-      "authors": [
-        "Yijie Hu",
-        "Shengjie Luo",
-        "Zixin Chen",
-        "Rongkang Huang",
-        "Feng Wang",
-        "Yong Li",
-        "Jian Cai"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Molecular Biomedicine",
-      "doi": "https://doi.org/10.1186/s43556-026-00654-7",
-      "url": "https://doi.org/10.1186/s43556-026-00654-7",
-      "abstract": "The gastrointestinal (GI) tract is a major site of ulcerative, inflammatory, and neoplastic diseases. It also functions as an important interface in systemic metabolic regulation. The effectiveness of current treatments is often limited by poor drug stability and short residence times in the GI tract, insufficient exposure at the target site, and unnecessary systemic exposure. These limitations are compounded by regional pH changes, digestive enzymes, mucus turnover, peristaltic clearance, immune surveillance, and microbial metabolism. Advanced biomedical materials, including mucoadhesive hydrogels, stimuli-responsive nanoplatforms, metal-organic frameworks (MOFs), and extracellular matrix (ECM)-derived scaffolds, are increasingly being developed to protect cargo, prolong mucosal residence, enable site-selective release, support tissue repair, and modulate immune or microbial processes. However, selecting a suitable material and delivery strategy for different GI diseases remains challenging. This review examines physiological barriers to drug delivery in the GI tract, classifies advanced biomaterials and delivery systems by therapeutic function and platform type, and evaluates their applications across GI diseases with attention to administration routes, target sites, therapeutic outcomes, and clinical translation. Finally, we discuss future priorities for route-specific material design, human-relevant evaluation, and the safe development of advanced delivery systems. This review aims to provide a practical reference for selecting appropriate biomaterials and delivery systems for GI disease treatment and for guiding their further development toward clinical use.",
-      "summary": "The gastrointestinal (GI) tract is a major site of ulcerative, inflammatory, and neoplastic diseases. This review examines physiological barriers to drug delivery in the GI tract, classifies advanced biomaterials and delivery systems by therapeutic function and platform type, and evaluates their applications across GI diseases with attention to administration routes, target sites, therapeutic outcomes, and clinical translation. This review aims to provide a practical reference for selecting appropriate biomaterials and delivery systems for GI disease treatment and for guiding their further development toward clinical use.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "医药与生物材料",
-        "电子与封装"
-      ],
-      "application_hint": "可关注晶型、相容性、变性、冻干或材料稳定性。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
