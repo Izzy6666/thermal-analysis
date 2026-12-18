@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -2227,7 +2227,7 @@
         "Ian Morgan"
       ],
       "publication_date": "2027-01-01",
-      "journal": "Environmental Science Advances",
+      "journal": "Environmental Science: Advances",
       "doi": "https://doi.org/10.1039/d6va00140h",
       "url": "https://doi.org/10.1039/d6va00140h",
       "abstract": "Wastewater gene loads of five carbapenemase genes were measured at five sites from June 2023–June 2024. Gene loads showed more variation between sites than seasons and the effects of environmental factors were examined.",
@@ -2283,7 +2283,7 @@
         "Anne V. Handschy"
       ],
       "publication_date": "2027-01-01",
-      "journal": "Environmental Science Atmospheres",
+      "journal": "Environmental Science: Atmospheres",
       "doi": "https://doi.org/10.1039/d6ea00156d",
       "url": "https://doi.org/10.1039/d6ea00156d",
       "abstract": "The Consumer products, Lights, Environmental Air cleaning in Normal conditions (CLEAN) study was an experimental field campaign in a residence in Boulder, Colorado USA focused on indoor air quality and chemistry.",
@@ -3056,6 +3056,62 @@
         "电子与封装"
       ],
       "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7167491778",
+      "title": "In Situ Assembly of Active Therapeutics through Albumin-mediated Metal Transfer",
+      "authors": [
+        "Manu Sánchez",
+        "Esteban Zingales",
+        "Luisa D’Anna",
+        "Itziar Souto-Riobó",
+        "Jessica Walker",
+        "Alessio Terenzi",
+        "Susana Carregal‐Romero",
+        "Carlos Sánchez-Cano"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Inorganic Chemistry Frontiers",
+      "doi": "https://doi.org/10.1039/d6qi02652d",
+      "url": "https://doi.org/10.1039/d6qi02652d",
+      "abstract": "Forming active therapeutic agents in situ can be a promising strategy to obtain safer and more effective treatments. However, achieving controlled formation of a drug in complex biological settings requires...",
+      "summary": "Forming active therapeutic agents in situ can be a promising strategy to obtain safer and more effective treatments. However, achieving controlled formation of a drug in complex biological settings requires...",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "医药与生物材料"
+      ],
+      "application_hint": "可关注晶型、相容性、变性、冻干或材料稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7169833313",
+      "title": "A fluorogenic push–pull monomer that lights up radical polymerizations, from kinetic screens to living and synthetic cells",
+      "authors": [
+        "Qianxin Zhang",
+        "Eleonora Ornati",
+        "Gözde Deveci",
+        "Iuliia Ushakova",
+        "Milan Zengeler",
+        "Tobias A. Hoffmann",
+        "Kaloian Koynov",
+        "Amin Reyhani"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Chemical Science",
+      "doi": "https://doi.org/10.1039/d6sc07884b",
+      "url": "https://doi.org/10.1039/d6sc07884b",
+      "abstract": "Radical polymerizations are among the most widely used methods of polymer synthesis and have become versatile tools for decorating living cells with bioorthogonal macromolecules and for building artificial cells. Yet...",
+      "summary": "Radical polymerizations are among the most widely used methods of polymer synthesis and have become versatile tools for decorating living cells with bioorthogonal macromolecules and for building artificial cells. Yet...",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "高分子与复合材料"
+      ],
+      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -7657,60 +7713,6 @@
         "医药与生物材料"
       ],
       "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注晶型、相容性、变性、冻干或材料稳定性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7160087353",
-      "title": "Extending reach while maintaining oversight: Clinicians' perspectives on digital mental health implementation in youth services",
-      "authors": [
-        "Arlen Rowe",
-        "Carly Hudson",
-        "Kirsty L. Zieschank",
-        "Chloe Kidd",
-        "Hannah Matthews",
-        "Sophie Massocchi",
-        "Yumiko Coffey",
-        "Alyssa R. Morse"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Internet Interventions",
-      "doi": "https://doi.org/10.1016/j.invent.2026.101026",
-      "url": "https://doi.org/10.1016/j.invent.2026.101026",
-      "abstract": "Background Digital mental health interventions (DMHIs) offer a promising means of extending care for children and adolescents, yet their integration into routine clinical services remains inconsistent. The implementation conditions clinicians identify as prerequisites for adoption carry greater relevance given the emergence of AI tools now being used by young people. This study examined the perspectives of mental health professionals (MHPs) working with children and young people to identify key implementation considerations for the development and adoption of DMHIs. Methods Nineteen focus groups were conducted with 50 mental health clinicians from a range of service settings in Queensland, Australia between May 2020 and May 2021. Data were analyzed using a mixed deductive-inductive thematic approach informed by the Consolidated Framework for Implementation Research (CFIR). Results MHPs were cautiously optimistic about DMHIs, viewing them as most valuable when implemented as supplementary rather than replacement tools. Key perceived uses included waitlist support, screening and assessment, between-session engagement, and flexible treatment pathways. However, MHPs consistently emphasized the need to preserve clinical judgement and oversight across all stages of DMHI use. Risk management, duty of care, and privacy and confidentiality were identified as critical prerequisites for implementation. Conclusions Successful DMHI implementation in child and adolescent mental health services requires flexible, clinician-centered integration approaches, robust risk management protocols, and clear organizational frameworks delineating clinician responsibility. As AI tools are adopted by young people largely outside clinical oversight, these findings offer a grounded baseline for evaluating what needs to be in place before adoption decisions are made.",
-      "summary": "Background Digital mental health interventions (DMHIs) offer a promising means of extending care for children and adolescents, yet their integration into routine clinical services remains inconsistent. Data were analyzed using a mixed deductive-inductive thematic approach informed by the Consolidated Framework for Implementation Research (CFIR). Results MHPs were cautiously optimistic about DMHIs, viewing them as most valuable when implemented as supplementary rather than replacement tools.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "其他潜在应用"
-      ],
-      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7160135321",
-      "title": "Development of PEBA-PEMA blend membranes for the pervaporation separation of 1-butanol from aqueous solutions",
-      "authors": [
-        "Praveenkumar Denganavar",
-        "Santosh K. Choudhari",
-        "Jayachandra Krishnegowda",
-        "S.K. Nataraj",
-        "Sanna Kotrappanavar Nataraj",
-        "Ashok M. Sajjan"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Scientific Reports",
-      "doi": "https://doi.org/10.1038/s41598-026-74025-1",
-      "url": "https://doi.org/10.1038/s41598-026-74025-1",
-      "abstract": "Using the Hansen’s solubility parameters (HSPs) approach, novel polyether block amide (PEBA)-polyethyl methacrylate (PEMA) polymer blend membranes were synthesized and applied for the pervaporation (PV) separation of 1-butanol. Blending with PEMA led to an increase in surface roughness and hydrophobicity. PV performance of the blend membranes for the recovery of 1-butanol from aqueous solution (20 g/L) at 40 °C showed an improvement in separation performance with the blending of PEMA; however, a higher blending ratio (≥ 8 wt%) significantly reduced PV performance due to phase separation. The membrane (PBPM-5) containing 5 wt% of PEMA achieved the best PV separation, yielding a flux of 0.19 kgm −2 h − 1 and a separation factor of 15.5, which is a 50% enhancement in flux and a twofold increase in the separation factor as compared to the pristine PEBA membrane. An increase in PV operation temperature and feed butanol content showed simultaneous enhancement in both the separation factor and flux for the PBPM-5 membrane. Separation of butanol from multicomponent mixture resulted in lower performance indicating the presence of strong coupling effect. This work shows the PV butanol separation capability of PEBA can be significantly enhanced through the judicious blending of small amount of PEMA polymer.",
-      "summary": "Using the Hansen’s solubility parameters (HSPs) approach, novel polyether block amide (PEBA)-polyethyl methacrylate (PEMA) polymer blend membranes were synthesized and applied for the pervaporation (PV) separation of 1-butanol. PV performance of the blend membranes for the recovery of 1-butanol from aqueous solution (20 g/L) at 40 °C showed an improvement in separation performance with the blending of PEMA; however, a higher blending ratio (≥ 8 wt%) significantly reduced PV performance due to phase separation. Separation of butanol from multicomponent mixture resulted in lower performance indicating the presence of strong coupling effect.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "高分子与复合材料"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
