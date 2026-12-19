@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -275,7 +275,7 @@
         "Pavan Namadeo Pukale",
         "Onkar Shantilal Shinde",
         "Nikita Dhanaji Sawant",
-        "Koustubh Thorawade",
+        "Koustubh Mansing Thorawade",
         "Shital T. Jadhav",
         "Yuvraj Dilip Dange"
       ],
@@ -2302,7 +2302,7 @@
       "title": "Nature-inspired hyperuniform nanohole patterning for robust broadband absorption enhancement in perovskite solar cells",
       "authors": [
         "Arpan Sur",
-        "K. Nath",
+        "Kawshik Nath",
         "Ahmed Zubair"
       ],
       "publication_date": "2027-01-01",
@@ -2431,7 +2431,7 @@
       "authors": [
         "Sebastian A. Hallweger",
         "Prakriti Kayastha",
-        "Keith T. Butler",
+        "Keith Tobias Butler",
         "Gregor Kieslich"
       ],
       "publication_date": "2027-01-01",
@@ -3112,6 +3112,60 @@
         "高分子与复合材料"
       ],
       "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7138427590",
+      "title": "Valorization of Cinnamon Waste into DES-Reconstructed PVA Composite Films for Sustainable Active Packaging and Litchi Preservation",
+      "authors": [
+        "Jinpeng Pan",
+        "Dandan Zhang",
+        "张丹丹",
+        "Sui Kiat Chang",
+        "Yueming Jiang"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Sustainable Food Technology",
+      "doi": "https://doi.org/10.1039/d6fb00513f",
+      "url": "https://doi.org/10.1039/d6fb00513f",
+      "abstract": "To address the escalating ecological crisis and depletion of non-renewable petroleum resources, this study developed a sustainable packaging material by integrating deep eutectic solvent (DES)-reconstructed cinnamon waste powder (RCWP) into...",
+      "summary": "To address the escalating ecological crisis and depletion of non-renewable petroleum resources, this study developed a sustainable packaging material by integrating deep eutectic solvent (DES)-reconstructed cinnamon waste powder (RCWP) into...",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "高分子与复合材料",
+        "电子与封装"
+      ],
+      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7163337629",
+      "title": "Synergistically enhancing room-temperature phosphorescence, circularly polarized luminescence, and stimuli responsiveness through luminogen–polymer interaction engineering",
+      "authors": [
+        "Kaiwen Wu",
+        "Dan Liu",
+        "Bo Wu",
+        "Yu Xiong",
+        "Dong Wang",
+        "Zheng Zhao",
+        "Ben Zhong Tang"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Materials Horizons",
+      "doi": "https://doi.org/10.1039/d6mh01612j",
+      "url": "https://doi.org/10.1039/d6mh01612j",
+      "abstract": "Multifunctional room-temperature phosphorescence (RTP) materials hold great promise for diverse applications, but integrating high RTP performance, chiroptical activity, and stimuli responsiveness in one system remains challenging. This work presents a luminogen-polymer interaction engineering strategy for multifunctional polymer-based RTP materials. Chiral covalently locked binaphthyl organoboron emitters (R/S-BBO and R/S-BBOH) were incorporated into the poly(vinyl alcohol) (PVA) matrix to construct three systems with progressively strengthened luminogen-polymer interactions: R/S-BBO@PVA with weak noncovalent interactions, R/S-BBOH@PVA featuring enhanced hydrogen bonding, and R/S-BBOH-PVA with dynamic covalent confinement. As the luminogen-polymer interaction increases, local rigidity, network confinement, and triplet-state stability are reinforced, effectively suppressing non-radiative deactivation. Consequently, the R-BBOH-PVA system exhibits an ultralong phosphorescence lifetime of 967.51 ms, a phosphorescence quantum yield of 5.73%, and a luminescence dissymmetry factor of 3.9 × 10-3, together with resolvable circularly polarized RTP. Experimental and theoretical studies reveal that dynamic borate ester linkages simultaneously rigidify the local microenvironment, stabilize triplet excitons, and enhance spin-orbit coupling. In addition, the dynamic borate ester network endows the material with reversible ammonia/thermal responsiveness and enables triplet-sensitized Förster resonance energy transfer, leading to multicolor chiral afterglow emission and multidimensional information encryption. This study offers an effective route for precisely tuning luminogen-polymer interactions to realize high-performance, stimuli-responsive materials.",
+      "summary": "Multifunctional room-temperature phosphorescence (RTP) materials hold great promise for diverse applications, but integrating high RTP performance, chiroptical activity, and stimuli responsiveness in one system remains challenging. Experimental and theoretical studies reveal that dynamic borate ester linkages simultaneously rigidify the local microenvironment, stabilize triplet excitons, and enhance spin-orbit coupling. This study offers an effective route for precisely tuning luminogen-polymer interactions to realize high-performance, stimuli-responsive materials.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "高分子与复合材料",
+        "电子与封装"
+      ],
+      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -7659,60 +7713,6 @@
         "热安全与失效分析"
       ],
       "application_hint": "可关注脂肪结晶、相变、氧化稳定性与加工窗口。 可关注分解起始、反应顺序、放热风险与寿命预测。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7130381110",
-      "title": "Rewiring dendritic cell function with CLEC9A and DEC205 CARs",
-      "authors": [
-        "Congyi Niu",
-        "Xiaoqiu Dai",
-        "He Gao",
-        "H Zhang",
-        "Yunju Ma",
-        "Hui Wang",
-        "Zhen Xiao",
-        "Yingxi Xu"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Nature Immunology",
-      "doi": "https://doi.org/10.1038/s41590-026-02711-3",
-      "url": "https://doi.org/10.1038/s41590-026-02711-3",
-      "abstract": "Abstract Dendritic cells (DCs) are central orchestrators of anti-tumor immunity, yet their therapeutic utility has been limited by dysfunction and insufficient activation within solid tumors. Here, we report chimeric antigen receptor-engineered DCs (CAR-DCs) that potently prime T cells and reprogram the tumor microenvironment. We identify the intracellular domains of CLEC9A or DEC205 as essential for functional CAR-DC activity, enabling enhanced antigen uptake, cross-presentation, and robust cytokine production that drive strong T cell expansion and effector differentiation. Mechanistically, CARs incorporating CLEC9A or DEC205 intracellular domains triggered SYK phosphorylation and downstream signaling pathways. In both murine and humanized models, CAR-DC therapy suppressed tumor growth and promoted expansion of tumor-reactive T cells. These findings establish CAR-DCs as a scalable and clinically translatable platform for next-generation solid tumor immunotherapy.",
-      "summary": "Abstract Dendritic cells (DCs) are central orchestrators of anti-tumor immunity, yet their therapeutic utility has been limited by dysfunction and insufficient activation within solid tumors. In both murine and humanized models, CAR-DC therapy suppressed tumor growth and promoted expansion of tumor-reactive T cells. These findings establish CAR-DCs as a scalable and clinically translatable platform for next-generation solid tumor immunotherapy.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "其他潜在应用"
-      ],
-      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7154469060",
-      "title": "Inverse Design of Inorganic Compounds with Generative AI",
-      "authors": [
-        "Hannes Kneiding",
-        "Lucía Morán‐González",
-        "Nishamol Kuriakose",
-        "Ainara Nova",
-        "David Balcells"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Journal of the American Chemical Society",
-      "doi": "https://doi.org/10.1021/jacs.6c18007",
-      "url": "https://doi.org/10.1021/jacs.6c18007",
-      "abstract": "Abstract Machine learning is revolutionizing chemistry. Beyond the value of predictive models accelerating virtual screening, generative AI aims at enabling inverse design, reversing the compound-to-property prediction paradigm into property-to-compound generation. Chemists now have access to a rich AI toolbox for organic chemistry, including drug discovery. However, the application of these methods to inorganic compounds remains limited by the challenges posed by their intrinsic nature. This perspective analyzes how these challenges have been addressed, considering widely diverse systems ranging from molecules to crystals, including transition metal complexes and microporous materials. The analysis focuses on how generative AI methods have evolved toward data-representation-model pipelines that address the full complexity of inorganic compounds, including their chemical composition, geometry, symmetry, and electronic structure. Future directions, like benchmark standardization and the development of synthesizability metrics, are also discussed.",
-      "summary": "Abstract Machine learning is revolutionizing chemistry. However, the application of these methods to inorganic compounds remains limited by the challenges posed by their intrinsic nature. Future directions, like benchmark standardization and the development of synthesizability metrics, are also discussed.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "电子与封装",
-        "医药与生物材料"
-      ],
-      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注晶型、相容性、变性、冻干或材料稳定性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
