@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -117,6 +117,29 @@
         "热安全与失效分析"
       ],
       "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注分解起始、反应顺序、放热风险与寿命预测。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7252839028",
+      "title": "Climate-Resilient Livestock Infrastructure for Smallholders in Humid Subtropical Ecuador",
+      "authors": [
+        "Jennifer Flores",
+        "Luis German Puente"
+      ],
+      "publication_date": "2027-01-18",
+      "journal": "Journal of Global Innovations in Agricultural Sciences",
+      "doi": "https://doi.org/10.22194/jgias/26.2340",
+      "url": "https://doi.org/10.22194/jgias/26.2340",
+      "abstract": "Excess rainfall, high humidity and heat stress, combined with poorly drained and poorly ventilated facilities, limit livestock welfare, productivity and livelihoods in humid subtropical regions such as the Ecuadorian Amazon. This paper presents a conceptual design study of climate-resilient livestock infrastructure for smallholder dairy cattle, beef cattle, swine and poultry systems in Zamora Chinchipe Province, Ecuador, and discusses its potential implications for livelihood sustainability. A literature-informed design approach was used. A four-type infrastructure typology (Types I–IV) was defined by construction materials, roofing and drainage; design rules for thermal comfort, drainage, ventilation and waste management were derived from the heat-stress and housing literature and from animal-welfare regulations; and design features were mapped onto the five capitals of the sustainable livelihoods approach. Hybrid designs that combine durable load-bearing elements (concrete footings, galvanized roofing) with locally sourced non-structural materials are proposed for each species, with explicit design values, the basis of each value, and four original dimensioned schematics. The designs are hypotheses: they have not been built, costed or validated, no fieldwork data are reported, and the livelihood pathways are not measured. A validation agenda covering costing, structural and thermal analysis, pilot implementation and life-cycle assessment is presented. Keywords: Climate resilience, livestock infrastructure, subtropical ecosystems, rural livelihoods, animal welfare, Ecuadorian Amazon.",
+      "summary": "Excess rainfall, high humidity and heat stress, combined with poorly drained and poorly ventilated facilities, limit livestock welfare, productivity and livelihoods in humid subtropical regions such as the Ecuadorian Amazon. A four-type infrastructure typology (Types I–IV) was defined by construction materials, roofing and drainage; design rules for thermal comfort, drainage, ventilation and waste management were derived from the heat-stress and housing literature and from animal-welfare regulations; and design features were mapped onto the five capitals of the sustainable livelihoods approach. Keywords: Climate resilience, livestock infrastructure, subtropical ecosystems, rural livelihoods, animal welfare, Ecuadorian Amazon.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "电子与封装",
+        "循环利用与可持续材料"
+      ],
+      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注回收料鉴别、组成定量、热解路线和批次稳定性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -1180,7 +1203,7 @@
       "title": "Control of Acid-Base Surface Properties of Saponite by Targeted Modification with Cationic Surfactants",
       "authors": [
         "O. S. Zubkova",
-        "V. N. Kuchin",
+        "Vyacheslav Kuchin",
         "Anton Stanislavovich Mazur",
         "Igor N. Pyagay"
       ],
@@ -2172,7 +2195,7 @@
       "authors": [
         "Eun Kyu Ji",
         "Ha Yeong Jung",
-        "Kwon JaeSung"
+        "Jae Sung Kwon"
       ],
       "publication_date": "2027-01-01",
       "journal": "Dementia & Neuropsychologia",
@@ -3166,6 +3189,34 @@
         "电子与封装"
       ],
       "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。 可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7163748665",
+      "title": "Immobilization in nanocellulose matrix reallocates cyanobacterial proteome resources from growth to bioproduction",
+      "authors": [
+        "Sara Lupacchini",
+        "Emil Sporre",
+        "Nashwa L. Attallah",
+        "Vishnu Arumughan",
+        "Eero Kontturi",
+        "Hjalmar Brismar",
+        "Thaddeus C. Maloney",
+        "Elton Paul Hudson"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "RSC Sustainability",
+      "doi": "https://doi.org/10.1039/d6su00687f",
+      "url": "https://doi.org/10.1039/d6su00687f",
+      "abstract": "Immobilization and cultivation conditions shift cyanobacterial physiology from biomass accumulation to chemical production, yielding up to four-fold more sucrose per unit biomass than planktonic culture.",
+      "summary": "Immobilization and cultivation conditions shift cyanobacterial physiology from biomass accumulation to chemical production, yielding up to four-fold more sucrose per unit biomass than planktonic culture.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "电子与封装"
+      ],
+      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -7656,63 +7707,6 @@
         "热安全与失效分析"
       ],
       "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W4414925155",
-      "title": "Sublevel-selective electron spin hyperpolarization of triplet radical pairs in metal–organic frameworks",
-      "authors": [
-        "Tomoyuki Hamachi",
-        "Yuheng Huang",
-        "Hannah J. Eckvahl",
-        "Angelo Carella",
-        "Kathryn R. Peinkofer",
-        "Ryan Michael Young",
-        "Matthew D. Krzyaniak",
-        "Takuma Ito"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Nature Communications",
-      "doi": "https://doi.org/10.1038/s41467-026-79262-6",
-      "url": "https://doi.org/10.1038/s41467-026-79262-6",
-      "abstract": "Molecular spin systems are promising platforms for spin-based technologies because their electronic structures can be synthetically tailored and integrated into higher-order assemblies. Photogenerated radical pairs can exhibit spin hyperpolarization under ambient conditions, yet extending such spin dynamics from isolated molecules to structurally organized materials remains challenging. Here, we report a metal–organic framework that regulates the generation of spin-polarized radical pairs within locally well-defined donor–acceptor arrangements. N,N’-di(4-pyridyl)−1,4,5,8-naphthalenetetracarboxdiimide is introduced into a zinc tetrakis(4-carboxyphenyl)porphyrin-based framework. Dense donor–acceptor packing promotes efficient quenching of the porphyrin singlet excited state and selectively forms strongly coupled triplet radical pairs polarized in the zero-spin projection sublevel. These radical pairs exhibit narrow electron paramagnetic resonance signals and long spin-lattice relaxation times. Their spin-lattice relaxation dynamics persist in various guest solvents and vary with guest identity, demonstrating a route to chemically responsive spin materials based on porous, locally organized donor–acceptor frameworks. While molecular spin systems are promising platforms for spin-based technologies, previous studies have mainly focused on isolated molecular systems embedded in dense solid matrices. Here, the authors report a metal-organic framework approach for regulating the generation of spin-polarized radical pairs within a well-defined donor-acceptor arrangement.",
-      "summary": "Molecular spin systems are promising platforms for spin-based technologies because their electronic structures can be synthetically tailored and integrated into higher-order assemblies. While molecular spin systems are promising platforms for spin-based technologies, previous studies have mainly focused on isolated molecular systems embedded in dense solid matrices. Here, the authors report a metal-organic framework approach for regulating the generation of spin-polarized radical pairs within a well-defined donor-acceptor arrangement.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "电子与封装"
-      ],
-      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7125530760",
-      "title": "Late-Stage Fluorosulfurylation Using Sulfuryl Fluoride Bound within a Metal–Organic Framework",
-      "authors": [
-        "Emily E. Stacy",
-        "Paige Burch",
-        "Joharimanitra Randrianandraina",
-        "Marissa A. Fontaine",
-        "Mary C. Eaton",
-        "Jaehwan Kim",
-        "Lida Aeindartehran",
-        "Akash Ball"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Journal of the American Chemical Society",
-      "doi": "https://doi.org/10.1021/jacs.6c21875",
-      "url": "https://doi.org/10.1021/jacs.6c21875",
-      "abstract": "Abstract Organic S(VI) fluorides have garnered substantial interest for covalent drug discovery and chemoproteomics due to their ambient stability and unique electrophilic reactivity. Sulfuryl fluoride (SO2F2) is the ideal reagent for the synthesis of various S(VI)–F moieties, yet it is a toxic greenhouse gas, often making it incompatible with laboratory settings. Developing a strategy for handling SO2F2 that is amenable to high-throughput reaction discovery would enhance its utility in the laboratory without necessitating specialized equipment or extensive safety measures. Herein, we report a strategy to safely store reactive SO2F2 within a metal–organic framework (MOF) for its facile application to the synthesis of electrophilic, bioactive molecules. The solid SO2F2–Mg2(dobdc) reagent can be stored for at least five months with minimal gas loss due to the strong yet reversible interaction between SO2F2 and Mg2+ centers in the MOF, as confirmed by single-crystal X-ray diffraction. Using this reagent, we prepare a range of drug-like arylfluorosulfates, primary and secondary acyclic sulfamoyl fluorides, saturated N-heterocyclic sulfamoyl fluorides, and N-heteroarene sulfamoyl fluorides, the last of which cannot be accessed using sulfonium salt alternatives to SO2F2 due to the requirement for strongly basic conditions. These findings represent the first experimental study of SO2F2 adsorption within a MOF and the first use of MOFs for late-stage fluorosulfurylation, paving the way toward a general approach to carefully handling dangerous, reactive gases as solid reagents.",
-      "summary": "Abstract Organic S(VI) fluorides have garnered substantial interest for covalent drug discovery and chemoproteomics due to their ambient stability and unique electrophilic reactivity. Herein, we report a strategy to safely store reactive SO2F2 within a metal–organic framework (MOF) for its facile application to the synthesis of electrophilic, bioactive molecules. Using this reagent, we prepare a range of drug-like arylfluorosulfates, primary and secondary acyclic sulfamoyl fluorides, saturated N-heterocyclic sulfamoyl fluorides, and N-heteroarene sulfamoyl fluorides, the last of which cannot be accessed using sulfonium salt alternatives to SO2F2 due to the requirement for strongly basic conditions.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "食品与脂质",
-        "热安全与失效分析"
-      ],
-      "application_hint": "可关注脂肪结晶、相变、氧化稳定性与加工窗口。 可关注分解起始、反应顺序、放热风险与寿命预测。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
