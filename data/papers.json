@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -22,6 +22,29 @@
         "热安全与失效分析"
       ],
       "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注分解起始、反应顺序、放热风险与寿命预测。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7253060017",
+      "title": "BrainMD: explainable hybrid liquid AI for robust neurodiagnostics in low-resource areas",
+      "authors": [
+        "Kshiraja Nelapati",
+        "Meeradevi Meeradevi",
+        "Prathmesh Sayal"
+      ],
+      "publication_date": "2027-03-01",
+      "journal": "Computer Science and Information Technologies",
+      "doi": "https://doi.org/10.11591/csit.v8i1.p187-206",
+      "url": "https://doi.org/10.11591/csit.v8i1.p187-206",
+      "abstract": "Neurodiagnostic systems required a safe way to avoid unnecessary specialist computation without allowing uncertain scans to exit as normal. This study proposed BrainMD, a three-stage workflow that combined confidence-gated screening, reject-option specialist routing, pathology-specific segmentation, and evidence-preserving review for tumor, stroke, and multiple sclerosis (MS). A nine-slice MobileNetV3 screen escalated all 69 abnormal volumes in a fixed 157-subject cohort while exiting all 88 normal volumes, avoiding downstream inference for 56.1% of cases. In perceptual-group image development, raw sensitivity and specificity reached 98.9% and 94.0%; the gate intercepted all nine false-normal classifications and retained 70.4% normal exit yield. On a separate 60-subject routing test, validation-selected rejection retained the correct specialist for every subject and reduced scheduled specialist calls by 44.4%. Subject-disjoint brain tumor segmentation 2020 (BraTS20) evaluation achieved pooled whole-tumor Dice 0.895; stroke reached aggregate Dice 0.708, and sclerosis continuation improved Dice from 0.472 to 0.589. A parameter-matched experiment isolated time-constant adaptivity under fixed capacity. Source and acquisition differences constrained screening and routing generalization. Gradient-weighted class activation mapping (Grad-CAM), confidence records, and deterministic consistency checks linked each decision to reviewable evidence. The results established a reproducible operating policy that coordinated specialist computation and traceable review across three pathologies.",
+      "summary": "Neurodiagnostic systems required a safe way to avoid unnecessary specialist computation without allowing uncertain scans to exit as normal. In perceptual-group image development, raw sensitivity and specificity reached 98.9% and 94.0%; the gate intercepted all nine false-normal classifications and retained 70.4% normal exit yield. The results established a reproducible operating policy that coordinated specialist computation and traceable review across three pathologies.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "其他潜在应用"
+      ],
+      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -2351,7 +2374,7 @@
         "Martin Fleissner Sunding",
         "Donald M. Evans",
         "Gonzalo Castiella-Ona",
-        "Salah Amedi",
+        "Salah B. Amedi",
         "Vetle Øversjøen",
         "Jesil Jose",
         "Firehun Tsige Dullo"
@@ -3118,7 +3141,7 @@
         "Gözde Deveci",
         "Iuliia Ushakova",
         "Milan Zengeler",
-        "Tobias A. Hoffmann",
+        "Tobias Alexander Hoffmann",
         "Kaloian Koynov",
         "Amin Reyhani"
       ],
@@ -7679,34 +7702,6 @@
         "其他潜在应用"
       ],
       "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W4407884157",
-      "title": "The aging human brain exhibits reduced hemodynamic and cerebrospinal fluid flow waves during sleep",
-      "authors": [
-        "Sydney M. Bailes",
-        "Stephanie D. Williams",
-        "Baarbod Ashenagar",
-        "Trang Pham",
-        "Zenia Valdiviezo",
-        "Joseph Licata",
-        "Massinissa Y. Bosli",
-        "Brandon J. Dormes"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Nature Aging",
-      "doi": "https://doi.org/10.1038/s43587-026-01270-4",
-      "url": "https://doi.org/10.1038/s43587-026-01270-4",
-      "abstract": "Abstract Aging reduces the quality and quantity of sleep, and sleep disruption is predictive of neurodegeneration and cognitive decline. Sleep loss could affect brain health through disruption of cerebrospinal fluid (CSF) circulation, which is important for brain homeostasis. In young adults, large CSF flow waves appear during non-rapid eye movement sleep; however, whether sleep-dependent brain fluid physiology changes in aging is not known. Here we imaged large-scale CSF flow and hemodynamics in young (18–39 years) and older (60–84 years) adults during nighttime sleep. Sleep-dependent CSF flow was reduced in older adults, and was linked to reduced EEG slow wave power, decreased global hemodynamic oscillations and gray matter atrophy. Using sensory and vasoactive stimuli to drive CSF flow, we found that both neural and cerebrovascular changes contributed to this disruption. These results demonstrate reduced CSF flow during sleep in human aging, before disease onset, and identify parallel neural and hemodynamic mechanisms contributing to this decline.",
-      "summary": "Abstract Aging reduces the quality and quantity of sleep, and sleep disruption is predictive of neurodegeneration and cognitive decline. Using sensory and vasoactive stimuli to drive CSF flow, we found that both neural and cerebrovascular changes contributed to this disruption. These results demonstrate reduced CSF flow during sleep in human aging, before disease onset, and identify parallel neural and hemodynamic mechanisms contributing to this decline.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "热安全与失效分析"
-      ],
-      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
