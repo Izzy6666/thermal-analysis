@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -3032,7 +3032,7 @@
         "Kai Daniel Röseler",
         "Geo Sciarini",
         "Felix Eder",
-        "Samuel Moody",
+        "Samuel Harrison Moody",
         "Vladimir Pomjakushin",
         "Fabian O. von Rohr"
       ],
