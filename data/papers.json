@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -490,6 +490,31 @@
         "循环利用与可持续材料"
       ],
       "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。 可关注回收料鉴别、组成定量、热解路线和批次稳定性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7253983572",
+      "title": "From Forest Floor to Bioactive Potential: Insights into Termitomyces bulborhizus from Indonesia",
+      "authors": [
+        "N S Zahida",
+        "Ivan Permana Putra",
+        "Muhammad Eka Prastya",
+        "Oktan Dwi Nurhayat"
+      ],
+      "publication_date": "2027-01-02",
+      "journal": "HAYATI Journal of Biosciences",
+      "doi": "https://doi.org/10.4308/hjb.34.1.208-220",
+      "url": "https://doi.org/10.4308/hjb.34.1.208-220",
+      "abstract": "Termitomyces bulborhizus (Lyophyllaceae) is an obligately symbiotic edible mushroom associated with termites (Macrotermitinae) and remains underexplored in Indonesia. The current study aimed to conduct integrated taxonomy and bioprospecting of T. bulborhizus from Indonesia. This study investigated T. bulborhizus using a polyphasic approach integrating morphological taxonomy, ITS rDNA identification, proximate analysis, bioactivity evaluation, and metabolite profiling. Morphological characters and ITS rDNA sequences confirmed the identity of our specimens (BO-2005053) as T. bulborhizus. Morphology showed a perforatorium-bearing pileus, free lamellae, and a stipe with a thin bulb and well-developed pseudorhiza, with ellipsoid basidiospores; ITS analysis confirmed its placement within the T. bulborhizus clade. The species was analyzed for proximate composition and bioactivity, including antibacterial, antioxidant, and α-glucosidase inhibition. Proximate analysis revealed low lipid content (5.41 g/100 g) with high protein content (36.49 g/100 g) and crude fiber (8.21 g/100 g). The ethyl acetate extract showed antibacterial activity against Bacillus cereus ATCC 10231 with a minimum inhibitory concentration (MIC) of 4,000 µg/mL. It exhibited strong antioxidant activity against ABTS radicals (IC50 21.81 µg/mL) and α-glucosidase inhibition (IC50 51.92 µg/mL). The aqueous extract displayed antioxidant activity against DPPH and ABTS radicals (IC50 65.19 and 23.47 µg/mL). Liquid Chromatography–Tandem Mass Spectrometry (LC–MS/MS) of the ethyl acetate extract revealed several putative metabolites, including nicotinamide, nicotinic acid, isovaleric acid, Methyl 4-hydroxybenzoate and γ-linolenic acid. This study provides the first integrative report of metabolite profiling and bioactivity of T. bulborhizus from Indonesia. It highlights its potential as a source of functional food and natural bioactive compounds.",
+      "summary": "Termitomyces bulborhizus (Lyophyllaceae) is an obligately symbiotic edible mushroom associated with termites (Macrotermitinae) and remains underexplored in Indonesia. Morphology showed a perforatorium-bearing pileus, free lamellae, and a stipe with a thin bulb and well-developed pseudorhiza, with ellipsoid basidiospores; ITS analysis confirmed its placement within the T. Liquid Chromatography–Tandem Mass Spectrometry (LC–MS/MS) of the ethyl acetate extract revealed several putative metabolites, including nicotinamide, nicotinic acid, isovaleric acid, Methyl 4-hydroxybenzoate and γ-linolenic acid.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "食品与脂质",
+        "高分子与复合材料"
+      ],
+      "application_hint": "可关注脂肪结晶、相变、氧化稳定性与加工窗口。 可关注配方比较、结构—性能关系、固化和老化评价。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -3166,7 +3191,7 @@
       "authors": [
         "Jinpeng Pan",
         "Dandan Zhang",
-        "张丹丹",
+        "Liang Gong",
         "Sui Kiat Chang",
         "Yueming Jiang"
       ],
@@ -7674,34 +7699,6 @@
         "高分子与复合材料"
       ],
       "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7222026416",
-      "title": "Large-Tiny Spin-Stripe SDW Order in La 3 Ni 2 O 7 via 139 La-NQR Spectroscopy: Reconsideration Based on the Am 2 m Structure",
-      "authors": [
-        "Mitsuharu Yashima",
-        "H. Lee",
-        "T. Ino",
-        "N. Seto",
-        "Masataka Kakoi",
-        "Hiroya Sakurai",
-        "Yoshihiko Takano",
-        "Hidekazu Mukuda"
-      ],
-      "publication_date": "2026-11-13",
-      "journal": "Journal of the Physical Society of Japan",
-      "doi": "https://doi.org/10.7566/jpsj.95.123701",
-      "url": "https://doi.org/10.7566/jpsj.95.123701",
-      "abstract": "The lower-symmetry Am2m structure was recently proposed as the intrinsic ambient-pressure phase of La 3 Ni 2 O 7 based on synchrotron x-ray diffraction, whereas earlier studies investigated its properties assuming the commonly accepted Amam structure. Here, we reexamine the crystal structure in La 3 Ni 2 O 7 and the spin configuration of spin-density-wave (SDW) state via 139 La nuclear quadrupole resonance (NQR). The observation of two distinct La(2) sites in the NQR spectra is naturally accounted for by the Am2m structure without any special assumptions, whereas it cannot be reconciled within the Amam framework. Within the Am2m framework, we reanalyze the spin configuration of the SDW phase and identify it as a large-tiny spin-stripe structure, arising naturally from two inequivalent Ni sites with large and tiny magnetic moments. These results establish the itinerant nature of the SDW order at ambient pressure in La 3 Ni 2 O 7 , providing a basis for understanding its relationship to the emergence of high-T c superconductivity under high pressure.",
-      "summary": "The lower-symmetry Am2m structure was recently proposed as the intrinsic ambient-pressure phase of La 3 Ni 2 O 7 based on synchrotron x-ray diffraction, whereas earlier studies investigated its properties assuming the commonly accepted Amam structure. Within the Am2m framework, we reanalyze the spin configuration of the SDW phase and identify it as a large-tiny spin-stripe structure, arising naturally from two inequivalent Ni sites with large and tiny magnetic moments. These results establish the itinerant nature of the SDW order at ambient pressure in La 3 Ni 2 O 7 , providing a basis for understanding its relationship to the emergence of high-T c superconductivity under high pressure.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "其他潜在应用"
-      ],
-      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
