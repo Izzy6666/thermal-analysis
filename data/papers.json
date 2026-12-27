@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -3265,6 +3265,31 @@
         "电子与封装"
       ],
       "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7161831488",
+      "title": "Physicochemical Properties and Response Surface Optimization of Coconut Shell Lignin-Diesel Blends as Alternative Fuel",
+      "authors": [
+        "Eswanto Eswanto",
+        "Mohd Hamidi",
+        "Sarbani Daud",
+        "Ahmad Yusop",
+        "M. N. H. Pasaribu"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "International Journal of Engineering",
+      "doi": "https://doi.org/10.5829/ije.2027.40.07a.21",
+      "url": "https://doi.org/10.5829/ije.2027.40.07a.21",
+      "abstract": "Lignin from biomass is gaining attention as a renewable fuel additive, with coconut shell lignin (CSL) offering potential to modify diesel properties due to its aromatic structure. However, the utilization of CSL as a diesel additive is still rarely studied, especially in terms of physicochemical properties and response surface methodology (RSM) optimization. The novelty of this study lies in the physicochemical assessment and RSM-based optimization of CSL-derived fractions as biomass-based additives for diesel fuel formulation. This study aims to evaluate the physicochemical properties and optimize diesel−CSL blends. The research method used is experimental at lignin volume fractions of 0-20%. The mixtures were prepared homogeneously using a mechanical stirrer and characterized by density testing (ASTM D7042), kinematic viscosity (ASTM D7042), calorific value (ASTM D4809), cetane number (ASTM D613), and optimization using RSM. Results showed a non-monotonic density trend, where pure diesel and diesel–CSL blends exhibited a density range of 0.8327–0.8381 g/cm³, peaking at 15 vol.% CSL before decreasing to 0.8364 g/cm³ at 20 vol.% CSL. Concurrently, the kinematic viscosity consistently increased (3.6273–3.8269 mm²/s) while the heating value and cetane number decreased. RSM confirmed that the lignin fraction is the dominant factor influencing fuel properties, with an optimum condition at 5–10% by volume identified as the most suitable candidate blend region, maintaining acceptable density and kinematic viscosity while limiting the decrease in heating value and cetane number. CSL has the potential to modify the properties of diesel blends, but validation through engine performance, combustion, and emission testing remains necessary.",
+      "summary": "Lignin from biomass is gaining attention as a renewable fuel additive, with coconut shell lignin (CSL) offering potential to modify diesel properties due to its aromatic structure. This study aims to evaluate the physicochemical properties and optimize diesel−CSL blends. Results showed a non-monotonic density trend, where pure diesel and diesel–CSL blends exhibited a density range of 0.8327–0.8381 g/cm³, peaking at 15 vol.% CSL before decreasing to 0.8364 g/cm³ at 20 vol.% CSL.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "其他潜在应用"
+      ],
+      "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -7673,32 +7698,6 @@
         "高分子与复合材料"
       ],
       "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注配方比较、结构—性能关系、固化和老化评价。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7227807781",
-      "title": "Sustainable toughening of epoxy resin with liquefied corn straw: insights into plasticization and compatibility",
-      "authors": [
-        "Chunhua Lou",
-        "Jiahui Lin",
-        "Jingjing Yu",
-        "Yushuang Hou"
-      ],
-      "publication_date": "2026-11-14",
-      "journal": "Journal of Adhesion Science and Technology",
-      "doi": "https://doi.org/10.1080/01694243.2026.2758312",
-      "url": "https://doi.org/10.1080/01694243.2026.2758312",
-      "abstract": "In this study, polyethylene glycol 400 and ethylene glycol were used as the copolymerization liquidation agents, and concentrated sulfuric acid was used as the catalyst. The corn straw (CS) was liquefied at 160 °C under normal pressure. 2-methylimidazole was used as the curing agent to prepare the liquefaction product (LP)/E51 composite material. The structure of the liquefaction product was characterized by Fourier transform infrared spectroscopy and gas chromatography-mass spectrometry coupling, and the scanning electron microscope, differential scanning calorimetry, thermogravimetry and mechanical properties tests were conducted for different epoxy systems. The experimental results showed that adding different proportions of LP to E51 could improve its toughness and strength to varying degrees. When the LP addition amount was 20 wt%, the impact strength of E51 reached the maximum value of 11.14 kJ/m2, which was 499.1% higher than that of pure E51. When the LP addition amount was 15%, the tensile strength (44.61 MPa) was 300.81% higher than that of pure E51 (11.13 MPa), and the bending strength increased from 17.43 MPa (pure E51) to 98.95 MPa. The experimental results indicated that LP was a mixture of different chain-length molecules with terminal hydroxyl groups, which significantly reduced the activation energy required for the curing of the system. The toughness and mechanical strength of E51 were significantly enhanced. It is notable that the glass transition temperature (Tg) determined by DMA decreased from 174 °C to 80 °C, indicating an increase in flexibility; while the initial thermal decomposition temperature (Td5%) determined by TGA slightly decreased.",
-      "summary": "In this study, polyethylene glycol 400 and ethylene glycol were used as the copolymerization liquidation agents, and concentrated sulfuric acid was used as the catalyst. The experimental results showed that adding different proportions of LP to E51 could improve its toughness and strength to varying degrees. The experimental results indicated that LP was a mixture of different chain-length molecules with terminal hydroxyl groups, which significantly reduced the activation energy required for the curing of the system.",
-      "techniques": [
-        "DSC",
-        "TGA",
-        "DMA"
-      ],
-      "categories": [
-        "高分子与复合材料"
-      ],
-      "application_hint": "可关注配方比较、结构—性能关系、固化和老化评价。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
