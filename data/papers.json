@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
     {
@@ -3137,7 +3137,7 @@
         "Esteban Zingales",
         "Luisa D’Anna",
         "Itziar Souto-Riobó",
-        "Jessica Walker",
+        "Jessica M. Walker",
         "Alessio Terenzi",
         "Susana Carregal‐Romero",
         "Carlos Sánchez-Cano"
