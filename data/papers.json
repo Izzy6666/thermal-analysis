@@ -1,7 +1,31 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "query": "(\"thermal analysis\" OR calorimetry OR DSC OR thermogravimetric OR TGA OR \"dynamic mechanical analysis\" OR DMA OR \"thermomechanical analysis\" OR TMA) AND (battery OR polymer OR composite OR adhesive OR packaging OR recycling OR pharmaceutical OR food OR biomaterial OR \"phase change material\" OR electronics OR safety OR degradation)",
   "papers": [
+    {
+      "id": "https://openalex.org/W7106011431",
+      "title": "Spectral Clustering for Functional Data with Asymptotic Properties",
+      "authors": [
+        "Yang Ren",
+        "Jinguan Lin",
+        "Peijun Sang",
+        "Jiangyan Wang"
+      ],
+      "publication_date": "2028-01-01",
+      "journal": "Statistica Sinica",
+      "doi": "https://doi.org/10.5705/ss.202025.0153",
+      "url": "https://doi.org/10.5705/ss.202025.0153",
+      "abstract": "Traditional clustering methods are mainly developed for multivariate data and often struggle to capture the continuity and dynamics of functional data, thus neglecting key features. To address this issue, we propose a two-stage functional data spectral clustering (TSFDSC) method that can effectively cluster both dense and sparse functional data using the graph Laplacian operator. For dense functional data, they are projected onto a set of pre-determined basis functions, and then the resulting coefficients are clustered by spectral clustering, whereas for sparse functional data, functional principal component scores are used instead. By leveraging low-dimensional representations from spectral embedding, TSFDSC achieves computational efficiency. We establish asymptotic properties for the proposed procedure. Simulation studies demonstrate that TSFDSC outperforms some commonly used functional clustering methods under various settings. The effectiveness of TSFDSC is further illustrated by two real applications.",
+      "summary": "Traditional clustering methods are mainly developed for multivariate data and often struggle to capture the continuity and dynamics of functional data, thus neglecting key features. To address this issue, we propose a two-stage functional data spectral clustering (TSFDSC) method that can effectively cluster both dense and sparse functional data using the graph Laplacian operator. Simulation studies demonstrate that TSFDSC outperforms some commonly used functional clustering methods under various settings.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "热安全与失效分析"
+      ],
+      "application_hint": "可关注分解起始、反应顺序、放热风险与寿命预测。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
     {
       "id": "https://openalex.org/W7224431395",
       "title": "Potential of Anaerobic Digestate for Bioremediation and Biofertilization",
@@ -3290,6 +3314,33 @@
         "其他潜在应用"
       ],
       "application_hint": "建议结合论文摘要判断其可迁移的检测或研发场景。",
+      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
+    },
+    {
+      "id": "https://openalex.org/W7165545218",
+      "title": "An Innovative HCCB Blanket with Casing Structure for Compact Fusion Reactor",
+      "authors": [
+        "Xiaoyong Wang",
+        "Shen Qu",
+        "Ziqiang Zhao",
+        "Fengchao Zhao",
+        "Qixiang Cao",
+        "Long Zhang"
+      ],
+      "publication_date": "2027-01-01",
+      "journal": "Energy Engineering",
+      "doi": "https://doi.org/10.32604/ee.2026.084990",
+      "url": "https://doi.org/10.32604/ee.2026.084990",
+      "abstract": "The blanket system for a compact fusion demonstration reactor (DEMO) is subject to particularly stringent requirements in terms of physical performance, reliability, and engineering feasibility. To address these challenges, this paper proposes an innovative helium-cooled ceramic breeder (HCCB) blanket concept based on a concentric casing structure. The core unit of this design is a standardized concentric casing: the inner tube encapsulates the ceramic breeder (Li4SiO4), the annular gap serves as the helium coolant flow channel, and the outer region is packed with a neutron multiplier (Be). This architecture is intended to simplify manufacturing, reduce the number of welds, and improve neutron economy and spatial utilization by relocating coolant manifolds to the blanket extremities. Furthermore, an independent modular grid system is introduced to achieve functional decoupling between normal operation support and accidental pressurization (e.g., in-box loss-of-coolant accident, LOCA). This paper systematically describes the overall architecture of the blanket and presents integrated neutronics, thermal-hydraulic, and preliminary structural performance assessments. The neutronics analysis yields a system tritium breeding ratio (TBR) of approximately 1.2, satisfying the self-sufficiency requirement. Local analysis of an inboard equatorial blanket segment indicates that the operating temperatures of both structural and functional materials remain within established safety limits. The casing tubes, first wall, and box structure meet relevant structural design criteria (SDC-IC) under both normal operating loads and accidental conditions. The results demonstrate that the proposed casing-based blanket concept holds significant potential in terms of tritium breeding performance, thermal management capability, and structural safety, providing a novel reference for future fusion reactor blanket design that synergistically combines high performance with high engineering realizability.",
+      "summary": "The blanket system for a compact fusion demonstration reactor (DEMO) is subject to particularly stringent requirements in terms of physical performance, reliability, and engineering feasibility. Local analysis of an inboard equatorial blanket segment indicates that the operating temperatures of both structural and functional materials remain within established safety limits. The results demonstrate that the proposed casing-based blanket concept holds significant potential in terms of tritium breeding performance, thermal management capability, and structural safety, providing a novel reference for future fusion reactor blanket design that synergistically combines high performance with high engineering realizability.",
+      "techniques": [
+        "热分析"
+      ],
+      "categories": [
+        "电子与封装",
+        "热安全与失效分析"
+      ],
+      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注分解起始、反应顺序、放热风险与寿命预测。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     },
     {
@@ -7641,63 +7692,6 @@
         "医药与生物材料"
       ],
       "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注晶型、相容性、变性、冻干或材料稳定性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7227759122",
-      "title": "Ordered Atomic Channels Enable Ultrafast Hydrogen Spillover for Hydrogen Evolution at Industrial Current Densities",
-      "authors": [
-        "Xingming Xie",
-        "Pengcheng Liu",
-        "Shengjie Wei",
-        "Chunhao Sun",
-        "Chengjie Wang",
-        "Huawei Han",
-        "Xinyan Zhao",
-        "Yongde Long"
-      ],
-      "publication_date": "2026-11-14",
-      "journal": "Angewandte Chemie International Edition",
-      "doi": "https://doi.org/10.1002/anie.2900055",
-      "url": "https://doi.org/10.1002/anie.2900055",
-      "abstract": "ABSTRACT In proton exchange membrane water electrolysis (PEMWE), facilitating hydrogen spillover via alloy engineering is promising for boosting the hydrogen evolution reaction (HER). However, the inhomogeneous electronic structures of conventional alloy electrocatalysts induce heterogeneous energy barriers across catalytic sites, with a subset of sites featuring inordinately high barriers that hamper hydrogen spillover kinetics. Herein, we, for the first time, propose that the ordered atomic channels in the proof‐of‐concept ordered L1 2 ‐Pt 3 Fe/TiO 2 intermetallic catalyst enable ultrafast hydrogen spillover by effectively reducing excessive hydrogen migration barriers, thereby delivering industrial‐level current density. Compared with conventional catalysts, the L1 2 ordered structure renders Pt's electronic environment more uniform, drastically suppressing unfavorable high‐barrier migration pathways and facilitating efficient hydrogen spillover, with the underlying mechanism fully verified by in situ Raman spectroscopy and theoretical simulations. When applied in a practical PEMWE cell, the catalyst prepared via our newly proposed strategy achieves an ultralow cell voltage of 1.63 V at 1.0 A cm −2 , with a record‐breaking stability of over 2000 h maintained at this current density. This work provides a novel design strategy for advanced acidic HER electrocatalysts and offers fundamental insights into atomic‐level regulation of hydrogen spillover processes.",
-      "summary": "ABSTRACT In proton exchange membrane water electrolysis (PEMWE), facilitating hydrogen spillover via alloy engineering is promising for boosting the hydrogen evolution reaction (HER). When applied in a practical PEMWE cell, the catalyst prepared via our newly proposed strategy achieves an ultralow cell voltage of 1.63 V at 1.0 A cm −2 , with a record‐breaking stability of over 2000 h maintained at this current density. This work provides a novel design strategy for advanced acidic HER electrocatalysts and offers fundamental insights into atomic‐level regulation of hydrogen spillover processes.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "电子与封装"
-      ],
-      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。",
-      "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
-    },
-    {
-      "id": "https://openalex.org/W7227759333",
-      "title": "Through‐Space Hot‐Electron Transfer Between Gold Nanoclusters and MOF Boosting Photothermal Conversion",
-      "authors": [
-        "Xue‐Jing Zhai",
-        "Yu-Wei Sun",
-        "Meng‐Yu Luo",
-        "Jia–Hua Hu",
-        "Jia‐Chen Zhang",
-        "Fangfang Pan",
-        "Yubing Si",
-        "Zhan‐Wei Li"
-      ],
-      "publication_date": "2026-11-14",
-      "journal": "Angewandte Chemie International Edition",
-      "doi": "https://doi.org/10.1002/anie.2852615",
-      "url": "https://doi.org/10.1002/anie.2852615",
-      "abstract": "ABSTRACT The structural elucidation of metal nanocluster@MOF composites remains challenging due to their poor crystallinity, hindering the establishment of precise structure–property relationships. Here, we present a reverse templating strategy in which atomically precise gold nanoclusters (GNCs) to direct MOF crystallization, yielding highly crystalline GNC@MOF single crystals for single‐crystal x‐ray diffraction (SCXRD) analysis. Coarse‐grained molecular dynamics (CGMD) simulations reveal the adaptive growth of MOFs around spherical GNC template, accompanied by a complete topological transformation from rectangular to hexagonal symmetry. Combining transient absorption spectroscopy, density functional theory (DFT) calculations, and optoelectronic measurements, we reveals pronounced space interfacial electron coupling between GNCs and MOFs. This coupling facilitates directional transfer of photoexcited hot electrons from GNCs to MOFs, resulting in enhanced photothermal conversion performance. Upon 660 nm laser irradiation, Au 13 @Zn‐NDC‐MOF rapidly heats to 106.3°C within 6 s and reaches a maximum temperature of 182.0°C (∆ T = 158.1°C), outperforming discrete Au 13 clusters (∆ T = 126.3°C) under identical conditions. Au 13 @Zn‐NDC‐MOF also exhibits excellent photostability over multiple on‐off cycles. This work establishes a direct link among through‐space interfacial electron coupling, hot‐electron transfer, and enhanced photothermal behavior, providing a generalizable platform for the rational design of high‐performance MNC@MOF materials for solar energy conversion and photocatalysis.",
-      "summary": "ABSTRACT The structural elucidation of metal nanocluster@MOF composites remains challenging due to their poor crystallinity, hindering the establishment of precise structure–property relationships. This coupling facilitates directional transfer of photoexcited hot electrons from GNCs to MOFs, resulting in enhanced photothermal conversion performance. This work establishes a direct link among through‐space interfacial electron coupling, hot‐electron transfer, and enhanced photothermal behavior, providing a generalizable platform for the rational design of high‐performance MNC@MOF materials for solar energy conversion and photocatalysis.",
-      "techniques": [
-        "热分析"
-      ],
-      "categories": [
-        "电子与封装",
-        "高分子与复合材料"
-      ],
-      "application_hint": "可关注固化、Tg、热膨胀、界面应力与器件可靠性。 可关注配方比较、结构—性能关系、固化和老化评价。",
       "source_note": "题录与摘要来自 OpenAlex；概括为程序抽取式摘要，不使用 AI。"
     }
   ]
